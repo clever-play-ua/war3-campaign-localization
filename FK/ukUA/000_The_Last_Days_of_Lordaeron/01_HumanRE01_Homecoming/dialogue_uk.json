@@ -1,0 +1,1336 @@
+{
+ "map": "HumanRE01",
+ "locale": "ukUA",
+ "note": "Story subtitles: every SetDialogueTextKey/SetDialogueSpeakerNameKey string of the map script (conversation.json misses a few), by war3map.wts STRING id. Written into every _Locales war3map.wts by tools/fk_build.py --uk. Quest texts (kind quest, after the dialogue): titles, descriptions, requirements and the quest messages.",
+ "strings": {
+  "2839": {
+   "en": "At attention, guardsmen. Prince Arthas has returned from Northrend! With any luck, he has brought home a cure for the plague.",
+   "uk": "Вартові, струнко! Принц Артас повернувся з Нортренду! Якщо пощастить, він привіз ліки від чуми.",
+   "kind": "line",
+   "dialogue_id": "HRE01-C010-010-LANDEN"
+  },
+  "2840": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2835": {
+   "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Then at least his little sailing trip will have been worth it. I don't see why we all have to fawn over his every action.[/\"Squint\"]",
+   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Що ж, тоді його морська прогулянка бодай не була марною. Не розумію, чому ми всі мусимо запобігати перед ним за кожен його крок.[/\"Squint\"]",
+   "kind": "line",
+   "dialogue_id": "HRE01-C010-020-GAREK"
+  },
+  "2836": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3412": {
+   "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.55]Lieutenant Bandarion, we swore an oath to serve the house of Menethil.[/\"Angry\"] [\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.55 easeout=0.45]Now let's prepare the city to welcome our prince home.[/\"Happy\"]",
+   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.55]Лейтенанте Бандаріоне, ми присягали служити дому Менетілів.[/\"Angry\"] [\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.55 easeout=0.45]А тепер готуймо місто до зустрічі нашого принца.[/\"Happy\"]",
+   "kind": "line",
+   "dialogue_id": "HRE01-C010-030-LANDEN"
+  },
+  "3413": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2845": {
+   "en": "Of course, Captain Landen. I'd hate to disappoint the prince.",
+   "uk": "Звісно, капітане Ландене. Не хотілося б розчарувати принца.",
+   "kind": "line",
+   "dialogue_id": "HRE01-C010-040-GAREK"
+  },
+  "2846": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2980": {
+   "en": "You’re a better guardsman than you let on, Garek. You could make captain yourself if you took things seriously.",
+   "uk": "Ти кращий вартовий, ніж прикидаєшся, Гареку. Ти й сам міг би стати капітаном, якби ставився до справи серйозніше.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T010-LANDEN"
+  },
+  "2981": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2969": {
+   "en": "Are you that eager for me to replace you?",
+   "uk": "Вам так кортить, щоб я вас замінив?",
+   "kind": "line",
+   "dialogue_id": "HRE01-T020-GAREK"
+  },
+  "2970": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2974": {
+   "en": "Of course. I’d love to finally retire.",
+   "uk": "Аякже. Я б залюбки нарешті пішов на спочинок.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T030-LANDEN"
+  },
+  "2975": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2985": {
+   "en": "Showering the prince with flowers seems like a little much to me.",
+   "uk": "Як на мене, засипати принца квітами — це вже трохи занадто.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T040-GAREK"
+  },
+  "2986": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3199": {
+   "en": "This is an event that calls for celebration, Garek. The people deserve to rejoice.",
+   "uk": "Така подія варта свята, Гареку. Люди заслуговують на радість.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T050-LANDEN"
+  },
+  "3200": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3181": {
+   "en": "Is it true? Prince Arthas has finally returned? About time!",
+   "uk": "Це правда? Принц Артас нарешті повернувся? Давно пора!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T060-GUARDSMAN"
+  },
+  "3182": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "3219": {
+   "en": "Does anyone know why the prince sailed for Northrend at all? What could he possibly want up there?",
+   "uk": "Хтось знає, навіщо принц узагалі плив до Нортренду? Що йому там знадобилося?",
+   "kind": "line",
+   "dialogue_id": "HRE01-T070-GUARDSMAN"
+  },
+  "3220": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "3372": {
+   "en": "I heard Prince Arthas disbanded the paladin order before he left. Why would he do that?",
+   "uk": "Кажуть, перед від'їздом принц Артас розпустив орден паладинів. Навіщо він це зробив?",
+   "kind": "line",
+   "dialogue_id": "HRE01-T080-GUARDSMAN"
+  },
+  "3373": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "2760": {
+   "en": "You'll have to move your cart ma'am, it's blocking the palace gates.",
+   "uk": "Пані, приберіть вашого воза, він загороджує палацову браму.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T100-GAREK"
+  },
+  "2761": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2802": {
+   "en": "But the wheel is beyond repair!",
+   "uk": "Але ж колесо вже не полагодиш!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T110-ALICIA"
+  },
+  "2803": {
+   "en": "Alicia",
+   "uk": "Алісія",
+   "kind": "speaker"
+  },
+  "2816": {
+   "en": "Don't worry, we'll find you a new one.",
+   "uk": "Не хвилюйтеся, ми знайдемо вам нове.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T120-LANDEN"
+  },
+  "2817": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2998": {
+   "en": "Gold well spent. We could just push the cart out of the prince’s way.",
+   "uk": "Гарно витрачене золото. А могли б просто відкотити воза з дороги принца.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T130-GAREK"
+  },
+  "2999": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3000": {
+   "en": "Then it would still be broken. Our job is to help people, not push them aside.",
+   "uk": "Тоді він так і лишився б зламаним. Наша справа — допомагати людям, а не відштовхувати їх.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T140-LANDEN"
+  },
+  "3001": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3205": {
+   "en": "Oh, thank you! Please take this token of gratitude.",
+   "uk": "Ой, дякую! Прийміть, будь ласка, на знак вдячності.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T150-ALICIA"
+  },
+  "3206": {
+   "en": "Alicia",
+   "uk": "Алісія",
+   "kind": "speaker"
+  },
+  "3215": {
+   "en": "Stop! Thief!",
+   "uk": "Стій! Злодій!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T160-MERCHANT"
+  },
+  "3216": {
+   "en": "Eugene",
+   "uk": "Юджин",
+   "kind": "speaker"
+  },
+  "3217": {
+   "en": "After him!",
+   "uk": "За ним!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T170-GAREK"
+  },
+  "3218": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3035": {
+   "en": "I won’t let Prince Arthas return to a city riddled with crime.",
+   "uk": "Я не дозволю, щоб принц Артас повернувся до міста, де панує злочинність.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T180-LANDEN"
+  },
+  "3036": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3191": {
+   "en": "I saw it! Prince Arthas purged Stratholme! He killed them all!",
+   "uk": "Я бачив! Принц Артас вичистив Стратгольм! Він убив їх усіх!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T190-LUCA"
+  },
+  "3192": {
+   "en": "Luca",
+   "uk": "Лука",
+   "kind": "speaker"
+  },
+  "3195": {
+   "en": "We'd better check that out.",
+   "uk": "Краще перевірмо, що там.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T200-GAREK"
+  },
+  "3196": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3016": {
+   "en": "Move along!",
+   "uk": "Розходьтеся!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T210-GAREK"
+  },
+  "3017": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3021": {
+   "en": "You can sober up at home or in a cell. Your choice.",
+   "uk": "Можеш протверезіти вдома або в камері. Вибирай.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T220-LANDEN"
+  },
+  "3022": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3207": {
+   "en": "I know what I saw!",
+   "uk": "Я знаю, що бачив!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T230-LUCA"
+  },
+  "3208": {
+   "en": "Luca",
+   "uk": "Лука",
+   "kind": "speaker"
+  },
+  "3008": {
+   "en": "Can you believe what he was saying?",
+   "uk": "Ви чули, що він верзе?",
+   "kind": "line",
+   "dialogue_id": "HRE01-T240-GAREK"
+  },
+  "3009": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3010": {
+   "en": "Baseless rumors. No one really knows what happened in Stratholme, but I’m sure Prince Arthas did all he could for his subjects.",
+   "uk": "Безпідставні чутки. Ніхто насправді не знає, що сталося в Стратгольмі, але я певен, що принц Артас зробив для своїх підданих усе, що міг.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T250-LANDEN"
+  },
+  "3011": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2989": {
+   "en": "Well, that was a hard day’s work. I’m sure our dear prince will appreciate it.",
+   "uk": "Ну й важкий видався день. Певен, наш любий принц це оцінить.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T260-GAREK"
+  },
+  "2990": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2976": {
+   "en": "Sounds like Prince Arthas has arrived. Let’s report to our post.",
+   "uk": "Схоже, принц Артас прибув. Повертаймося на пост.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T270-LANDEN"
+  },
+  "2977": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3443": {
+   "en": "... Garek.",
+   "uk": "... Гареку.",
+   "kind": "line",
+   "dialogue_id": "HRE01-C020-010-LANDEN"
+  },
+  "3442": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3410": {
+   "en": "Garek!",
+   "uk": "Гареку!",
+   "kind": "line",
+   "dialogue_id": "HRE01-C020-010-LANDEN"
+  },
+  "3411": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2878": {
+   "en": "No offense, Captain, but I didn't join the city guard to sweep the streets for the royal family.",
+   "uk": "Без образ, капітане, але я вступив до міської варти не для того, щоб підмітати вулиці для королівської родини.",
+   "kind": "line",
+   "dialogue_id": "HRE01-M015-010-GAREK"
+  },
+  "2879": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2881": {
+   "en": "I want to fight in defense of Lordaeron. I want the thrill of battle and the glory of victory.",
+   "uk": "Я хочу битися за Лордерон. Хочу відчути азарт бою і славу перемоги.",
+   "kind": "line",
+   "dialogue_id": "HRE01-M015-020-GAREK"
+  },
+  "2882": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2884": {
+   "en": "Garek, I've fought enough wars to know that glory is a myth.",
+   "uk": "Гареку, я пройшов досить воєн, щоб знати: слава — це міф.",
+   "kind": "line",
+   "dialogue_id": "HRE01-M015-030-LANDEN"
+  },
+  "2885": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2887": {
+   "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Survival is the real victory, and peace is its reward. Never lose sight of that.[/\"Happy\"]",
+   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Вижити — ось справжня перемога, а мир — її нагорода. Ніколи не забувай про це.[/\"Happy\"]",
+   "kind": "line",
+   "dialogue_id": "HRE01-M015-040-LANDEN"
+  },
+  "2888": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2890": {
+   "en": "But wait... do you hear that?",
+   "uk": "Стривайте... ви це чуєте?",
+   "kind": "line",
+   "dialogue_id": "HRE01-M015-050-GAREK"
+  },
+  "2891": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3044": {
+   "en": "What the hell was that?",
+   "uk": "Що це, в біса, було?",
+   "kind": "line",
+   "dialogue_id": "HRE01-T280-GAREK"
+  },
+  "3045": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3048": {
+   "en": "I don't... Garek! Look out!",
+   "uk": "Не знаю... Гареку! Обережно!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T290-LANDEN"
+  },
+  "3049": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3314": {
+   "en": "For Lordaeron!",
+   "uk": "За Лордерон!",
+   "kind": "line",
+   "dialogue_id": "FootmanWarcry1"
+  },
+  "3315": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "3312": {
+   "en": "Begone spawn of darkness!",
+   "uk": "Згинь, поріддя темряви!",
+   "kind": "line",
+   "dialogue_id": "PriestYesAttack1"
+  },
+  "3313": {
+   "en": "Priest",
+   "uk": "Жрець",
+   "kind": "speaker"
+  },
+  "3310": {
+   "en": "To arms!",
+   "uk": "До зброї!",
+   "kind": "line",
+   "dialogue_id": "FootmanYesAttack3"
+  },
+  "3311": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "3336": {
+   "en": "Get 'em!",
+   "uk": "Бий їх!",
+   "kind": "line",
+   "dialogue_id": "BanditYesAttack3"
+  },
+  "3337": {
+   "en": "Assassin",
+   "uk": "Убивця",
+   "kind": "speaker"
+  },
+  "3340": {
+   "en": "Our plans come to pass! Death claims you all!",
+   "uk": "Наші задуми здійснюються! Смерть забере вас усіх!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T470-BLIGHTWEAVER"
+  },
+  "3341": {
+   "en": "Blightweaver",
+   "uk": "Чумотворець",
+   "kind": "speaker"
+  },
+  "3346": {
+   "en": "Tremble before the Scourge!",
+   "uk": "Тремтіть перед Плеттю!",
+   "kind": "line",
+   "dialogue_id": "NecromancerYesAttack2"
+  },
+  "3347": {
+   "en": "Necromancer",
+   "uk": "Некромант",
+   "kind": "speaker"
+  },
+  "3344": {
+   "en": "How long I have waited this day!",
+   "uk": "Як довго я чекав цього дня!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T480-BLIGHTWEAVER"
+  },
+  "3345": {
+   "en": "Blightweaver",
+   "uk": "Чумотворець",
+   "kind": "speaker"
+  },
+  "3051": {
+   "en": "The door's locked!",
+   "uk": "Двері замкнені!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T300-GAREK"
+  },
+  "3052": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3056": {
+   "en": "We need another way in. Hurry!",
+   "uk": "Треба шукати інший вхід. Швидше!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T310-LANDEN"
+  },
+  "3057": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3223": {
+   "en": "This kingdom shall fall, and from the ashes will arise a new order, that will shake the very foundations of the world!",
+   "uk": "Це королівство впаде, і з попелу постане новий порядок, що похитне самі основи світу!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T320-ARTHAS"
+  },
+  "3224": {
+   "en": "Arthas",
+   "uk": "Артас",
+   "kind": "speaker"
+  },
+  "3239": {
+   "en": "So the rumors were true... Prince Arthas has lost his mind!",
+   "uk": "Отже, чутки були правдою... Принц Артас збожеволів!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T330-GAREK"
+  },
+  "3240": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2893": {
+   "en": "King Terenas! No!",
+   "uk": "Королю Теренасе! Ні!",
+   "kind": "line",
+   "dialogue_id": "HRE01-M020-010-LANDEN"
+  },
+  "2894": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3068": {
+   "en": "The undead! Captain, we have to join the battle!",
+   "uk": "Нежить! Капітане, ми мусимо вступити в бій!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T340-GAREK"
+  },
+  "3069": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3070": {
+   "en": "What happened here?!",
+   "uk": "Що тут сталося?!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T350-LANDEN"
+  },
+  "3071": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3078": {
+   "en": "It--It was Prince Arthas, sir! He killed the king! His own father!",
+   "uk": "Це... Це був принц Артас, пане! Він убив короля! Власного батька!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T360-THRONEROOMGUARD"
+  },
+  "3149": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "3073": {
+   "en": "He’s in league with these monsters?!",
+   "uk": "Він у змові з цими потворами?!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T370-GAREK"
+  },
+  "3074": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3348": {
+   "en": "At long last, the Cult of the Damned will lay waste to Lordaeron!",
+   "uk": "Нарешті Культ проклятих спустошить Лордерон!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T380-LORDVILEOR"
+  },
+  "3349": {
+   "en": "Lord Vileor",
+   "uk": "Лорд Вайлеор",
+   "kind": "speaker"
+  },
+  "3079": {
+   "en": "Is there no end to them? We need a way out of here!",
+   "uk": "Їм що, кінця немає? Треба вибиратися звідси!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T390-GAREK"
+  },
+  "3080": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3426": {
+   "en": "Uther the Lightbringer!",
+   "uk": "Утер Світлоносець!",
+   "kind": "line",
+   "dialogue_id": "HRE01-C030-010-LANDEN"
+  },
+  "3427": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3430": {
+   "en": "Guardsmen! Are you hurt?",
+   "uk": "Вартові! Ви поранені?",
+   "kind": "line",
+   "dialogue_id": "HRE01-C030-020-UTHER"
+  },
+  "3431": {
+   "en": "Uther",
+   "uk": "Утер",
+   "kind": "speaker"
+  },
+  "3434": {
+   "en": "No, sir...",
+   "uk": "Ні, пане...",
+   "kind": "line",
+   "dialogue_id": "HRE01-C030-030-GAREK"
+  },
+  "3435": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3440": {
+   "en": "But King Terenas...",
+   "uk": "Але король Теренас...",
+   "kind": "line",
+   "dialogue_id": "HRE01-C030-040-LANDEN"
+  },
+  "3441": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3422": {
+   "en": "My king...",
+   "uk": "Мій королю...",
+   "kind": "line",
+   "dialogue_id": "HRE01-C030-050-UTHER"
+  },
+  "3423": {
+   "en": "Uther",
+   "uk": "Утер",
+   "kind": "speaker"
+  },
+  "2902": {
+   "en": "Lord Uther, what is happening out there?",
+   "uk": "Лорде Утере, що там відбувається?",
+   "kind": "line",
+   "dialogue_id": "HRE01-M030-010-LANDEN"
+  },
+  "2903": {
+   "en": "Uther",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2905": {
+   "en": "[\"Sad\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]The city is overrun with cultists and the undead. Arthas has betrayed us all![/\"Sad\"]",
+   "uk": "[\"Sad\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Місто заполонили сектанти й нежить. Артас зрадив нас усіх![/\"Sad\"]",
+   "kind": "line",
+   "dialogue_id": "HRE01-M030-020-UTHER"
+  },
+  "2906": {
+   "en": "Uther",
+   "uk": "Утер",
+   "kind": "speaker"
+  },
+  "2908": {
+   "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]What?![/\"Surprised\"]",
+   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Що?![/\"Surprised\"]",
+   "kind": "line",
+   "dialogue_id": "HRE01-M030-030-GAREK"
+  },
+  "2909": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2911": {
+   "en": "I was too late to save Terenas, but I will bring his traitorous son to justice.",
+   "uk": "Я не встиг урятувати Теренаса, але я притягну його сина-зрадника до відповіді.",
+   "kind": "line",
+   "dialogue_id": "HRE01-M030-040-UTHER"
+  },
+  "2912": {
+   "en": "Uther",
+   "uk": "Утер",
+   "kind": "speaker"
+  },
+  "2914": {
+   "en": "The two of you rally the city guard and rescue as many civilians as possible.",
+   "uk": "Ви двоє — зберіть міську варту й урятуйте якомога більше містян.",
+   "kind": "line",
+   "dialogue_id": "HRE01-M030-050-UTHER"
+  },
+  "2915": {
+   "en": "Uther",
+   "uk": "Утер",
+   "kind": "speaker"
+  },
+  "2917": {
+   "en": "We regroup at Andorhal. Light guide you both.",
+   "uk": "Зберемося в Андоралі. Хай Світло веде вас обох.",
+   "kind": "line",
+   "dialogue_id": "HRE01-M030-060-UTHER"
+  },
+  "2918": {
+   "en": "Uther",
+   "uk": "Утер",
+   "kind": "speaker"
+  },
+  "3088": {
+   "en": "Captain... what do we do?",
+   "uk": "Капітане... що нам робити?",
+   "kind": "line",
+   "dialogue_id": "HRE01-T400-GAREK"
+  },
+  "3089": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3086": {
+   "en": "There’s an old evacuation route through the sewers. Let’s hope it’s still intact.",
+   "uk": "Через стоки веде старий шлях евакуації. Сподіваймося, він ще цілий.",
+   "kind": "line",
+   "dialogue_id": "HRE01-T410-LANDEN"
+  },
+  "3087": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3175": {
+   "en": "Arthas! That traitor!",
+   "uk": "Артас! Зрадник!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T420-GAREK"
+  },
+  "3176": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3041": {
+   "en": "Leave him for Uther! We need to keep moving!",
+   "uk": "Залиш його Утерові! Нам треба рухатися далі!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T430-LANDEN"
+  },
+  "3042": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2920": {
+   "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]By the Light...[/\"Surprised\"]",
+   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Во ім'я Світла...[/\"Surprised\"]",
+   "kind": "line",
+   "dialogue_id": "HRE01-M040-010-LANDEN"
+  },
+  "2921": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2923": {
+   "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]This can't be happening... How could Arthas damn his own kingdom?![/\"Surprised\"]",
+   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Не може бути... Як Артас міг приректи власне королівство?![/\"Surprised\"]",
+   "kind": "line",
+   "dialogue_id": "HRE01-M040-020-GAREK"
+  },
+  "2924": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2926": {
+   "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]We have to fight back! We have to drive out these monsters and reclaim our home![/\"Angry\"]",
+   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ми мусимо дати відсіч! Мусимо вигнати цих потвор і повернути собі дім![/\"Angry\"]",
+   "kind": "line",
+   "dialogue_id": "HRE01-M040-030-GAREK"
+  },
+  "2927": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2930": {
+   "en": "Garek, listen to me. The city is lost, but it can be rebuilt. What matters is protecting its people.",
+   "uk": "Гареку, послухай мене. Місто втрачене, але його можна відбудувати. Головне — захистити його людей.",
+   "kind": "line",
+   "dialogue_id": "HRE01-M040-040-LANDEN"
+  },
+  "2931": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2933": {
+   "en": "I... I understand. Let's get to the sewers.",
+   "uk": "Я... Я розумію. Ходімо до стоків.",
+   "kind": "line",
+   "dialogue_id": "HRE01-M040-050-GAREK"
+  },
+  "2934": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3279": {
+   "en": "Captain Landen! Lieutenant Bandarion!",
+   "uk": "Капітане Ландене! Лейтенанте Бандаріоне!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T500-GUARD1"
+  },
+  "3280": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "3281": {
+   "en": "With us, guardsmen!",
+   "uk": "За нами, вартові!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T510-GAREK"
+  },
+  "3282": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3293": {
+   "en": "Thank the Light! There are more survivors trapped on the other side of the palace!",
+   "uk": "Хвала Світлу! По той бік палацу в пастці ще є вцілілі!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T520-SURVIVOR"
+  },
+  "3294": {
+   "en": "Villager",
+   "uk": "Містянин",
+   "kind": "speaker"
+  },
+  "3297": {
+   "en": "We’ll do our best to save them. Stay here while we clear a path!",
+   "uk": "Ми зробимо все, щоб їх урятувати. Залишайтеся тут, поки ми розчищаємо шлях!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T530-LANDEN"
+  },
+  "3298": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3277": {
+   "en": "Guardsmen! We’ve got yer back!",
+   "uk": "Вартові! Ми вас прикриємо!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T540-RIFLEMAN"
+  },
+  "3278": {
+   "en": "Rifleman",
+   "uk": "Стрілець",
+   "kind": "speaker"
+  },
+  "3144": {
+   "en": "None shall survive!",
+   "uk": "Ніхто не виживе!",
+   "kind": "line",
+   "dialogue_id": "NecromancerYesAttack3"
+  },
+  "3145": {
+   "en": "Necromancer",
+   "uk": "Некромант",
+   "kind": "speaker"
+  },
+  "3275": {
+   "en": "Must feed!",
+   "uk": "Треба жерти!",
+   "kind": "line",
+   "dialogue_id": "GhoulWhat4"
+  },
+  "3276": {
+   "en": "Ghoul",
+   "uk": "Гуль",
+   "kind": "speaker"
+  },
+  "3283": {
+   "en": "Over here! We need help!",
+   "uk": "Сюди! Нам потрібна допомога!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T560-GUARD3"
+  },
+  "3284": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "3285": {
+   "en": "The area’s secure for now. Hold this position and wait for our signal!",
+   "uk": "Тут поки безпечно. Утримуйте позицію й чекайте на наш сигнал!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T570-LANDEN"
+  },
+  "3286": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2866": {
+   "en": "Almost there! The evacuation route is just ahead!",
+   "uk": "Майже дісталися! Шлях евакуації попереду!",
+   "kind": "line",
+   "dialogue_id": "HRE01-C040-010-LANDEN"
+  },
+  "2867": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2875": {
+   "en": "Rend and tear!",
+   "uk": "Рвати й шматувати!",
+   "kind": "line",
+   "dialogue_id": "AbominationYes3"
+  },
+  "2876": {
+   "en": "Fudge",
+   "uk": "Фадж",
+   "kind": "speaker"
+  },
+  "2869": {
+   "en": "That abomination stands between us and the sewers.",
+   "uk": "Це поганище стоїть між нами і стоками.",
+   "kind": "line",
+   "dialogue_id": "HRE01-C040-030-LANDEN"
+  },
+  "2870": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2872": {
+   "en": "Not for long.",
+   "uk": "Ненадовго.",
+   "kind": "line",
+   "dialogue_id": "HRE01-C040-040-GAREK"
+  },
+  "2873": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "3383": {
+   "en": "The way is clear! Gather the survivors!",
+   "uk": "Шлях вільний! Збирайте вцілілих!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T590-LANDEN"
+  },
+  "3384": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2936": {
+   "en": "Captain Landen! We've secured the exit tunnels!",
+   "uk": "Капітане Ландене! Ми зачистили тунелі до виходу!",
+   "kind": "line",
+   "dialogue_id": "HRE01-M050-010-GUARD2"
+  },
+  "2937": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "2939": {
+   "en": "Well done, guardsmen! Everyone into the sewers!",
+   "uk": "Чудова робота, вартові! Усі до стоків!",
+   "kind": "line",
+   "dialogue_id": "HRE01-M050-020-LANDEN"
+  },
+  "2940": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2942": {
+   "en": "Go with the survivors! We'll buy you some time!",
+   "uk": "Ідіть з уцілілими! Ми виграємо вам трохи часу!",
+   "kind": "line",
+   "dialogue_id": "HRE01-M050-030-GUARD2"
+  },
+  "2943": {
+   "en": "City Guard",
+   "uk": "Міський вартовий",
+   "kind": "speaker"
+  },
+  "2945": {
+   "en": "For Lordaeron.",
+   "uk": "За Лордерон.",
+   "kind": "line",
+   "dialogue_id": "HRE01-M050-040-LANDEN"
+  },
+  "2946": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "3350": {
+   "en": "Rend and tear!",
+   "uk": "Рвати й шматувати!",
+   "kind": "line",
+   "dialogue_id": "HRE01-ABOMINATIONYES3"
+  },
+  "3351": {
+   "en": "Fudge",
+   "uk": "Фадж",
+   "kind": "speaker"
+  },
+  "3389": {
+   "en": "What is this? What are you doing, my son?",
+   "uk": "Що це? Що ти робиш, мій сину?",
+   "kind": "line",
+   "dialogue_id": "HRE01-M015-060-TERENAS"
+  },
+  "3390": {
+   "en": "King Terenas",
+   "uk": "Король Теренас",
+   "kind": "speaker"
+  },
+  "3387": {
+   "en": "Succeeding you, Father...",
+   "uk": "Успадковую твій трон, батьку...",
+   "kind": "line",
+   "dialogue_id": "HRE01-M015-070-ARTHAS"
+  },
+  "3388": {
+   "en": "Arthas",
+   "uk": "Артас",
+   "kind": "speaker"
+  },
+  "3251": {
+   "en": "All shall bow to the Lich King!",
+   "uk": "Усі схиляться перед Королем-Лічем!",
+   "kind": "line",
+   "dialogue_id": "HRE01-T490-NECROMANCER"
+  },
+  "3252": {
+   "en": "Necromancer",
+   "uk": "Некромант",
+   "kind": "speaker"
+  },
+  "1671": {
+   "en": "Patrol the City",
+   "uk": "Патрулювання міста",
+   "kind": "quest"
+  },
+  "1672": {
+   "en": "Prince Arthas is soon to return! Deliver roses to the terrace so that the citizens of Lordaeron may celebrate his arrival. Ensure that the streets are in good order while on patrol.",
+   "uk": "Принц Артас ось-ось повернеться! Принесіть троянди на терасу, щоб жителі Лордерону могли урочисто зустріти його. Під час патрулювання стежте, щоб на вулицях був лад.",
+   "kind": "quest"
+  },
+  "1673": {
+   "en": "Bring roses to the terrace",
+   "uk": "Принесіть троянди на терасу",
+   "kind": "quest"
+  },
+  "1674": {
+   "en": "Garek and Landen must survive",
+   "uk": "Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "1675": {
+   "en": "|cffffcc00MAIN QUEST|r\nPatrol the City\n  - Bring roses to the terrace\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nПатрулювання міста\n  - Принесіть троянди на терасу\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "1918": {
+   "en": "Reach the Palace",
+   "uk": "Дістаньтеся до палацу",
+   "kind": "quest"
+  },
+  "1928": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nPatrol the City\n  - |cff808080Bring roses to the terrace (Completed)|r\n  - |cff808080Provide a new wheel for Alicia's cart (Completed)|r\n  - Enter the Palace\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nПатрулювання міста\n  - |cff808080Принесіть троянди на терасу (Завершено)|r\n  - |cff808080Знайдіть нове колесо для воза Алісії (Завершено)|r\n  - Увійдіть до палацу\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "1902": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nPatrol the City",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nПатрулювання міста",
+   "kind": "quest"
+  },
+  "1904": {
+   "en": "  - |cff808080Bring roses to the terrace (Completed)|r",
+   "uk": "  - |cff808080Принесіть троянди на терасу (Завершено)|r",
+   "kind": "quest"
+  },
+  "1903": {
+   "en": "  - Bring roses to the terrace",
+   "uk": "  - Принесіть троянди на терасу",
+   "kind": "quest"
+  },
+  "1906": {
+   "en": "  - |cff808080Provide a new wheel for Alicia's cart (Completed)|r",
+   "uk": "  - |cff808080Знайдіть нове колесо для воза Алісії (Завершено)|r",
+   "kind": "quest"
+  },
+  "1905": {
+   "en": "  - Provide a new wheel for Alicia's cart",
+   "uk": "  - Знайдіть нове колесо для воза Алісії",
+   "kind": "quest"
+  },
+  "1916": {
+   "en": "  - Garek and Landen must survive",
+   "uk": "  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "1924": {
+   "en": "Provide a new wheel for Alicia's cart",
+   "uk": "Знайдіть нове колесо для воза Алісії",
+   "kind": "quest"
+  },
+  "1927": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nPatrol the City\n  - Bring roses to the terrace\n  - Provide a new wheel for Alicia's cart\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nПатрулювання міста\n  - Принесіть троянди на терасу\n  - Знайдіть нове колесо для воза Алісії\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "1683": {
+   "en": "|cffffcc00MAIN QUEST COMPLETED|r\nPatrol the City",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nПатрулювання міста",
+   "kind": "quest"
+  },
+  "2198": {
+   "en": "Return of the Prince",
+   "uk": "Повернення принца",
+   "kind": "quest"
+  },
+  "2199": {
+   "en": "The Cult of the Damned has infiltrated the palace and something terrible has transpired in the throne room.",
+   "uk": "Культ проклятих проник до палацу, і в тронній залі сталося щось жахливе.",
+   "kind": "quest"
+  },
+  "2200": {
+   "en": "Enter the throne room",
+   "uk": "Увійдіть до тронної зали",
+   "kind": "quest"
+  },
+  "2201": {
+   "en": "Garek and Landen must survive",
+   "uk": "Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2197": {
+   "en": "|cffffcc00MAIN QUEST|r\nReturn of the Prince\n  - Enter the throne room\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nПовернення принца\n  - Увійдіть до тронної зали\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "3453": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nReturn of the Prince\n  - |cff808080Enter the throne room (Completed)|r\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nПовернення принца\n  - |cff808080Увійдіть до тронної зали (Завершено)|r\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2297": {
+   "en": "Defeat the Cultists",
+   "uk": "Переможіть сектантів",
+   "kind": "quest"
+  },
+  "2300": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nReturn of the Prince\n  - |cff808080Enter the throne room (Completed)|r\n  - Defeat the Cultists\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nПовернення принца\n  - |cff808080Увійдіть до тронної зали (Завершено)|r\n  - Переможіть сектантів\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2196": {
+   "en": "|cffffcc00MAIN QUEST COMPLETED|r\nReturn of the Prince",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nПовернення принца",
+   "kind": "quest"
+  },
+  "2226": {
+   "en": "The Death of Lordaeron",
+   "uk": "Загибель Лордерону",
+   "kind": "quest"
+  },
+  "2227": {
+   "en": "Prince Arthas has betrayed his kingdom and has slain his father King Terenas. You must follow Lord Uther's orders and escape the city with as many survivors as you can rescue.",
+   "uk": "Принц Артас зрадив своє королівство й убив свого батька, короля Теренаса. Виконайте наказ лорда Утера: вирвіться з міста й виведіть якомога більше вцілілих.",
+   "kind": "quest"
+  },
+  "2228": {
+   "en": "Escape the Palace",
+   "uk": "Втечіть із палацу",
+   "kind": "quest"
+  },
+  "2229": {
+   "en": "Garek and Landen must survive",
+   "uk": "Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2231": {
+   "en": "|cffffcc00MAIN QUEST|r\nThe Death of Lordaeron\n  - Escape the Palace\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nЗагибель Лордерону\n  - Втечіть із палацу\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2238": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nThe Death of Lordaeron\n  - |cff808080Escape the Palace (Completed)|r\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nЗагибель Лордерону\n  - |cff808080Втечіть із палацу (Завершено)|r\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2239": {
+   "en": "Cross the bridge",
+   "uk": "Перейдіть міст",
+   "kind": "quest"
+  },
+  "2240": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nThe Death of Lordaeron\n  - |cff808080Escape the Palace (Completed)|r\n  - Cross the bridge\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nЗагибель Лордерону\n  - |cff808080Втечіть із палацу (Завершено)|r\n  - Перейдіть міст\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2243": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nThe Death of Lordaeron\n  - |cff808080Escape the Palace (Completed)|r\n  - |cff808080Cross the bridge (Completed)|r\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nЗагибель Лордерону\n  - |cff808080Втечіть із палацу (Завершено)|r\n  - |cff808080Перейдіть міст (Завершено)|r\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2246": {
+   "en": "Defeat the Abomination",
+   "uk": "Переможіть поганище",
+   "kind": "quest"
+  },
+  "2245": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nThe Death of Lordaeron\n  - |cff808080Escape the Palace (Completed)|r\n  - |cff808080Cross the bridge (Completed)|r\n  - Defeat the Abomination\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nЗагибель Лордерону\n  - |cff808080Втечіть із палацу (Завершено)|r\n  - |cff808080Перейдіть міст (Завершено)|r\n  - Переможіть поганище\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "3454": {
+   "en": "|cffffcc00MAIN QUEST COMPLETED|r\nThe Death of Lordaeron",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nЗагибель Лордерону",
+   "kind": "quest"
+  },
+  "3446": {
+   "en": "Bad Omen",
+   "uk": "Лиха прикмета",
+   "kind": "quest"
+  },
+  "3447": {
+   "en": "A drunkard is attracting a large crowd, spreading vile rumors about Prince Arthas committing atrocities in Stratholme. Such obscene slander will not be tolerated on the day of the prince’s triumphant return.",
+   "uk": "П'яничка збирає довкола себе натовп і розпускає мерзенні чутки, ніби принц Артас чинив звірства в Стратгольмі. У день тріумфального повернення принца такого паскудного наклепу не потерплять.",
+   "kind": "quest"
+  },
+  "3448": {
+   "en": "Confront the drunkard",
+   "uk": "Вгамуйте п'яничку",
+   "kind": "quest"
+  },
+  "3449": {
+   "en": "|cffffcc00OPTIONAL QUEST|r\nBad Omen\n  - Confront the drunkard",
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ|r\nЛиха прикмета\n  - Вгамуйте п'яничку",
+   "kind": "quest"
+  },
+  "2562": {
+   "en": "|cffffcc00OPTIONAL QUEST COMPLETED|r\nBad Omen",
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nЛиха прикмета",
+   "kind": "quest"
+  },
+  "2253": {
+   "en": "Trapped!",
+   "uk": "У пастці!",
+   "kind": "quest"
+  },
+  "2254": {
+   "en": "More civilians are trapped down the street. Find them and get them to safety.",
+   "uk": "Далі вулицею в пастці ще є містяни. Знайдіть їх і виведіть у безпечне місце.",
+   "kind": "quest"
+  },
+  "2255": {
+   "en": "Save the trapped villagers",
+   "uk": "Урятуйте містян із пастки",
+   "kind": "quest"
+  },
+  "2256": {
+   "en": "|cffffcc00OPTIONAL QUEST|r\nTrapped!\n  - Save the trapped villagers",
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ|r\nУ пастці!\n  - Урятуйте містян із пастки",
+   "kind": "quest"
+  },
+  "2257": {
+   "en": "|cffffcc00OPTIONAL QUEST COMPLETED|r\nTrapped!",
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nУ пастці!",
+   "kind": "quest"
+  },
+  "2258": {
+   "en": "|cffffcc00OPTIONAL QUEST FAILED|r\nTrapped!",
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ ПРОВАЛЕНО|r\nУ пастці!",
+   "kind": "quest"
+  }
+ }
+}

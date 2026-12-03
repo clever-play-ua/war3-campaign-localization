@@ -1,0 +1,1308 @@
+{
+ "map": "HumanRE02",
+ "locale": "ukUA",
+ "note": "Story subtitles: every SetDialogueTextKey/SetDialogueSpeakerNameKey string of the map script (conversation.json misses a few), by war3map.wts STRING id. Written into every _Locales war3map.wts by tools/fk_build.py --uk. Quest texts (kind quest, after the dialogue): titles, descriptions, requirements and the quest messages.",
+ "strings": {
+  "2189": {
+   "en": "Damn it! How could this have happened? The city lies in ashes...",
+   "uk": "Дідько! Як таке могло статися? Місто лежить у попелі...",
+   "kind": "line",
+   "dialogue_id": "HRE02-C010-010-GAREK"
+  },
+  "2190": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2192": {
+   "en": "We have to stay focused. These people are counting on us to lead them to safety.",
+   "uk": "Нам треба зосередитися. Ці люди розраховують, що ми виведемо їх у безпечне місце.",
+   "kind": "line",
+   "dialogue_id": "HRE02-C010-020-LANDEN"
+  },
+  "2193": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2195": {
+   "en": "They were counting on us to keep them safe. And we failed.",
+   "uk": "Вони розраховували, що ми їх захистимо. І ми їх підвели.",
+   "kind": "line",
+   "dialogue_id": "HRE02-C010-030-GAREK"
+  },
+  "2196": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2198": {
+   "en": "Look, survivors!",
+   "uk": "Гляньте, вцілілі!",
+   "kind": "line",
+   "dialogue_id": "HRE02-C010-040-RIFLEMAN"
+  },
+  "2199": {
+   "en": "Rifleman",
+   "uk": "Стрілець",
+   "kind": "speaker"
+  },
+  "2766": {
+   "en": "Sir, we were separated from our unit and got lost down here.",
+   "uk": "Пане, ми відбилися від свого загону й заблукали тут.",
+   "kind": "line",
+   "dialogue_id": "HRE02-C010-050-FOOTMAN"
+  },
+  "2767": {
+   "en": "Footman",
+   "uk": "Піхотинець",
+   "kind": "speaker"
+  },
+  "2204": {
+   "en": "We’re headed for the exit tunnel. Help us protect the civilians and we can all get out of here alive.",
+   "uk": "Ми йдемо до тунелю на вихід. Допоможіть нам захистити містян, і ми всі виберемося звідси живими.",
+   "kind": "line",
+   "dialogue_id": "HRE02-C010-060-LANDEN"
+  },
+  "2205": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2207": {
+   "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Look at all of this! How long have these cultist rats been skulking in the sewers?[/\"Angry\"]",
+   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ви тільки погляньте! Скільки ж часу ці сектантські щури ховалися у стоках?[/\"Angry\"]",
+   "kind": "line",
+   "dialogue_id": "HRE02-M010-010-GAREK"
+  },
+  "2208": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2210": {
+   "en": "They must have been planning this coup for years. Our friends and neighbors...",
+   "uk": "Вони, мабуть, роками готували цей переворот. Наші друзі й сусіди...",
+   "kind": "line",
+   "dialogue_id": "HRE02-M010-020-LANDEN"
+  },
+  "2211": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2213": {
+   "en": "To know this rot has been festering beneath our feet all this time...",
+   "uk": "Подумати лише, що ця гниль увесь цей час ятрилася просто в нас під ногами...",
+   "kind": "line",
+   "dialogue_id": "HRE02-M010-030-GAREK"
+  },
+  "2214": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2216": {
+   "en": "We’ll leave the civilians here while we secure the path ahead.",
+   "uk": "Залишимо містян тут, а самі розчистимо шлях попереду.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M010-040-LANDEN"
+  },
+  "2217": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2219": {
+   "en": "Lock the gates until we return. And if we don’t...",
+   "uk": "Замкніть ворота, доки ми не повернемося. А якщо не повернемося...",
+   "kind": "line",
+   "dialogue_id": "HRE02-M010-050-LANDEN"
+  },
+  "2220": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2222": {
+   "en": "...then Light be with you.",
+   "uk": "...то хай буде з вами Світло.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M010-060-LANDEN"
+  },
+  "2223": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2225": {
+   "en": "The city guard! I knew there had to be more survivors!",
+   "uk": "Міська варта! Я знав, що мають бути ще вцілілі!",
+   "kind": "line",
+   "dialogue_id": "HRE02-M015-010-LORDEARONSOLDIER"
+  },
+  "2226": {
+   "en": "Footman",
+   "uk": "Піхотинець",
+   "kind": "speaker"
+  },
+  "2228": {
+   "en": "We have a group of civilians with us. Can you open the gate?",
+   "uk": "З нами група містян. Можеш відчинити ворота?",
+   "kind": "line",
+   "dialogue_id": "HRE02-M015-020-LANDEN"
+  },
+  "2229": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2231": {
+   "en": "No, sir. Those damn cultists took apart the winch. You’ll need to get the cogwheels back from them.",
+   "uk": "Ні, пане. Кляті сектанти розібрали лебідку. Вам доведеться відібрати в них шестерні.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M015-030-LORDEARONSOLDIER"
+  },
+  "2232": {
+   "en": "Footman",
+   "uk": "Піхотинець",
+   "kind": "speaker"
+  },
+  "2235": {
+   "en": "Then it looks like it’s time to hunt some cultists.",
+   "uk": "Що ж, схоже, час полювати на сектантів.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M015-040-GAREK"
+  },
+  "2236": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2238": {
+   "en": "That's Baron Rivendare, Master of Stratholme!",
+   "uk": "Це ж барон Рівендер, володар Стратгольму!",
+   "kind": "line",
+   "dialogue_id": "HRE02-C020-010-GAREK"
+  },
+  "2239": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2241": {
+   "en": "[\"Scared\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]My lord! We have a group of civilians-[/\"Scared\"]",
+   "uk": "[\"Scared\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Мілорде! З нами група містян—[/\"Scared\"]",
+   "kind": "line",
+   "dialogue_id": "HRE02-C020-020-LANDEN"
+  },
+  "2242": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2244": {
+   "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]How fortunate. Your survivors will make fine additions to the Scourge.[/\"Angry\"]",
+   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Яка вдача. З ваших уцілілих вийде чудове поповнення для Плеті.[/\"Angry\"]",
+   "kind": "line",
+   "dialogue_id": "HRE02-C020-030-RIVENDARE"
+  },
+  "2245": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2247": {
+   "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]You're a filthy traitor, just like Arthas![/\"Angry\"]",
+   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ти брудний зрадник, як і Артас![/\"Angry\"]",
+   "kind": "line",
+   "dialogue_id": "HRE02-C020-040-GAREK"
+  },
+  "2248": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2250": {
+   "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Our dear prince is merely an instrument of a far greater plan. One which I helped to devise.[/\"Happy\"]",
+   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Наш любий принц — лише знаряддя куди величнішого задуму. Задуму, який я допоміг створити.[/\"Happy\"]",
+   "kind": "line",
+   "dialogue_id": "HRE02-C020-050-RIVENDARE"
+  },
+  "2251": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2253": {
+   "en": "Now this weak and pathetic kingdom will die, and from its corpse will rise an army of the damned.",
+   "uk": "Тепер це слабке й жалюгідне королівство помре, а з його трупа постане армія проклятих.",
+   "kind": "line",
+   "dialogue_id": "HRE02-C020-060-RIVENDARE"
+  },
+  "2254": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2256": {
+   "en": "These vermin are beneath me. Slaughter them and hunt down the rest of the survivors.",
+   "uk": "Ця наволоч не варта моєї уваги. Переріжте їх і вистежте решту вцілілих.",
+   "kind": "line",
+   "dialogue_id": "HRE02-C020-070-RIVENDARE"
+  },
+  "2257": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2259": {
+   "en": "Everyone head to the surface!",
+   "uk": "Усі на поверхню!",
+   "kind": "line",
+   "dialogue_id": "HRE02-M020-010-LANDEN"
+  },
+  "2260": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2262": {
+   "en": "No, Captain. You can get the survivors to Andorhal without me.",
+   "uk": "Ні, капітане. Ви доведете вцілілих до Андоралу й без мене.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M020-020-GAREK"
+  },
+  "2263": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2265": {
+   "en": "I’m not leaving here while Rivendare draws breath.",
+   "uk": "Я не піду звідси, доки Рівендер дихає.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M020-030-GAREK"
+  },
+  "2266": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2268": {
+   "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Garek, this is madness. You can't possibly-[/\"Surprised\"]",
+   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Гареку, це божевілля. Ти не можеш—[/\"Surprised\"]",
+   "kind": "line",
+   "dialogue_id": "HRE02-M020-040-LANDEN"
+  },
+  "2269": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2271": {
+   "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Justice won't find him unless someone brings it to him. If not now, then when?[/\"Angry\"]",
+   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Правосуддя саме його не наздожене — хтось мусить його звершити. Якщо не зараз, то коли?[/\"Angry\"]",
+   "kind": "line",
+   "dialogue_id": "HRE02-M020-050-GAREK"
+  },
+  "2272": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2274": {
+   "en": "Soldier, I leave these civilians in your charge.",
+   "uk": "Солдате, доручаю цих містян тобі.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M020-060-LANDEN"
+  },
+  "2275": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2277": {
+   "en": "Let’s make this quick, Lieutenant.",
+   "uk": "Покінчимо з цим швидко, лейтенанте.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M020-070-LANDEN"
+  },
+  "2278": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2693": {
+   "en": "How eagerly you sought your own death. So quick to play the hero.",
+   "uk": "Як завзято ти шукав власної смерті. Так поспішав зіграти героя.",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-010-RIVENDARE"
+  },
+  "2694": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2710": {
+   "en": "But you are no one! Merely another corpse to serve--",
+   "uk": "Але ти ніхто! Лише ще один труп, що служитиме—",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-020-RIVENDARE"
+  },
+  "2711": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2719": {
+   "en": "The barrier is down! Run!",
+   "uk": "Бар'єр зник! Тікай!",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-040-LANDEN"
+  },
+  "2720": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2728": {
+   "en": "What?! No! I’m not abandoning you!",
+   "uk": "Що?! Ні! Я вас не покину!",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-050-GAREK"
+  },
+  "2729": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2737": {
+   "en": "Forget about me! You need to get the civilians to Andorhal!",
+   "uk": "Забудь про мене! Ти маєш довести містян до Андоралу!",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-060-LANDEN"
+  },
+  "2738": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2746": {
+   "en": "Captain, I--",
+   "uk": "Капітане, я—",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-070-GAREK"
+  },
+  "2747": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2755": {
+   "en": "That’s an order, damn it!",
+   "uk": "Це наказ, хай йому біс!",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-080-LANDEN"
+  },
+  "2756": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2764": {
+   "en": "Light be with you, sir.",
+   "uk": "Хай буде з вами Світло, пане.",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-090-GAREK"
+  },
+  "2765": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2775": {
+   "en": "Go, Garek. Be who you were meant to be.",
+   "uk": "Іди, Гареку. Стань тим, ким тобі судилося бути.",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-100-LANDEN"
+  },
+  "2776": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2783": {
+   "en": "You think you can escape?! These sewers will be your tomb!",
+   "uk": "Думаєш, утечеш?! Ці стоки стануть твоєю могилою!",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-110-RIVENDARE"
+  },
+  "2784": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2786": {
+   "en": "For Lordaeron!",
+   "uk": "За Лордерон!",
+   "kind": "line",
+   "dialogue_id": "HRE02-C030-120-LANDEN"
+  },
+  "2787": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2280": {
+   "en": "Lieutenant Bandarion, you’re alive! But... where’s Captain Landen?",
+   "uk": "Лейтенанте Бандаріоне, ви живі! Але... де капітан Ланден?",
+   "kind": "line",
+   "dialogue_id": "HRE02-M030-010-LORDEARONSOLDIER"
+  },
+  "2281": {
+   "en": "Footman",
+   "uk": "Піхотинець",
+   "kind": "speaker"
+  },
+  "2288": {
+   "en": "He... he didn't make it.",
+   "uk": "Він... він не вижив.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M030-020-GAREK"
+  },
+  "2289": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2286": {
+   "en": "We need to regroup with Uther at Andorhal. Let's get moving.",
+   "uk": "Нам треба приєднатися до Утера в Андоралі. Рушаймо.",
+   "kind": "line",
+   "dialogue_id": "HRE02-M030-030-GAREK"
+  },
+  "2287": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2591": {
+   "en": "Civilians in the back. The rest of us will take point.",
+   "uk": "Містяни — позаду. Решта йде попереду.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T010-LANDEN"
+  },
+  "2592": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2599": {
+   "en": "Arthas is still laying waste to the city...",
+   "uk": "Артас досі спустошує місто...",
+   "kind": "line",
+   "dialogue_id": "HRE02-T020-GAREK"
+  },
+  "2600": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2601": {
+   "en": "If we secure a way out, perhaps more survivors can be saved.",
+   "uk": "Якщо ми забезпечимо вихід, можливо, вдасться врятувати ще когось.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T030-LANDEN"
+  },
+  "2602": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2615": {
+   "en": "Wait... Why are there so many supplies down here?",
+   "uk": "Стривайте... Чому тут стільки припасів?",
+   "kind": "line",
+   "dialogue_id": "HRE02-T230-GAREK"
+  },
+  "2616": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2617": {
+   "en": "Intruders! Slay them all!",
+   "uk": "Чужинці! Убийте їх усіх!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T240-MASTERBLIGHTWEAVER"
+  },
+  "2618": {
+   "en": "Master Blightweaver",
+   "uk": "Майстер-чумотворець",
+   "kind": "speaker"
+  },
+  "2613": {
+   "en": "What is this place?!",
+   "uk": "Що це за місце?!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T250-GAREK"
+  },
+  "2614": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2663": {
+   "en": "Too much rubble. We'll have to find another route.",
+   "uk": "Забагато уламків. Доведеться шукати інший шлях.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T330-LANDEN"
+  },
+  "2664": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2621": {
+   "en": "Looks like there's only one path forward.",
+   "uk": "Схоже, шлях уперед лише один.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T040-GAREK"
+  },
+  "2622": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2546": {
+   "en": "There will be no “path forward” for you!",
+   "uk": "Не буде вам жодного «шляху вперед»!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T050-BLIGHTWEAVER"
+  },
+  "2547": {
+   "en": "Blightweaver",
+   "uk": "Чумотворець",
+   "kind": "speaker"
+  },
+  "2521": {
+   "en": "Everyone, to arms!",
+   "uk": "Усі до зброї!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T060-LANDEN"
+  },
+  "2522": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2304": {
+   "en": "The cult must have followed us into the sewers. We need to keep moving!",
+   "uk": "Культ, мабуть, пішов за нами у стоки. Треба рухатися далі!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T070-LANDEN"
+  },
+  "2379": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2305": {
+   "en": "Thank the Light! Stay here, I'll go back to gather the survivors.",
+   "uk": "Хвала Світлу! Залишайся тут, а я повернуся по вцілілих.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T470-LANDEN"
+  },
+  "2380": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2306": {
+   "en": "Captain! I hear voices up ahead!",
+   "uk": "Капітане! Попереду чути голоси!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T420-GAREK"
+  },
+  "2381": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2307": {
+   "en": "There's the exit!",
+   "uk": "Ось і вихід!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T350-LANDEN"
+  },
+  "2382": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2308": {
+   "en": "Look out!",
+   "uk": "Обережно!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T340-GAREK"
+  },
+  "2383": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2309": {
+   "en": "That should do it. Let's move.",
+   "uk": "Має вистачити. Рушаймо.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T290-GAREK"
+  },
+  "2384": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2310": {
+   "en": "The exit tunnel should be nearby. Stay Sharp.",
+   "uk": "Тунель на вихід має бути десь поруч. Будьте пильні.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T260-LANDEN"
+  },
+  "2385": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2629": {
+   "en": "You dare interrupt my work?!",
+   "uk": "Як ви смієте переривати мою роботу?!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T270-APOTHECARYVENOMSPITE"
+  },
+  "2630": {
+   "en": "Apothecary Venomspite",
+   "uk": "Аптекар Отрутозлоб",
+   "kind": "speaker"
+  },
+  "2665": {
+   "en": "Those fumes must be the \"work\" we interrupted. We need a way to clear them out.",
+   "uk": "Ці випари, мабуть, і є та «робота», яку ми перервали. Треба якось їх розвіяти.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T280-GAREK"
+  },
+  "2666": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2315": {
+   "en": "Hmm. This should protect us from the fumes.",
+   "uk": "Хм. Це має захистити нас від випарів.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T300-GAREK"
+  },
+  "2387": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2316": {
+   "en": "Ugh! What are these things?!",
+   "uk": "Фу! Що це за тварюки?!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T310-GAREK"
+  },
+  "2388": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2492": {
+   "en": "It's an ambush!",
+   "uk": "Це засідка!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T320-GAREK"
+  },
+  "2493": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2318": {
+   "en": "What vile sorcery is this?",
+   "uk": "Що це за мерзенне чаклунство?",
+   "kind": "line",
+   "dialogue_id": "HRE02-T580-LANDEN"
+  },
+  "2390": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2319": {
+   "en": "Whatever it is, it ends now!",
+   "uk": "Хай що це, йому кінець!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T590-GAREK"
+  },
+  "2391": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2321": {
+   "en": "Rivendare! You will pay for your crimes!",
+   "uk": "Рівендере! Ти заплатиш за свої злочини!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T600-GAREK"
+  },
+  "2392": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2322": {
+   "en": "More lambs to the slaughter!",
+   "uk": "Ще більше ягнят на заклання!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T610-RIVENDARE"
+  },
+  "2323": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2633": {
+   "en": "Rivendare will reward me for this!",
+   "uk": "Рівендер мене за це винагородить!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T430-MORDO"
+  },
+  "2634": {
+   "en": "Mordo",
+   "uk": "Мордо",
+   "kind": "speaker"
+  },
+  "2328": {
+   "en": "Die, cultist scum!",
+   "uk": "Здихай, сектантський покидьку!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T440-GAREK"
+  },
+  "2393": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2334": {
+   "en": "I'll see Rivendare's head on a pike!",
+   "uk": "Я ще побачу голову Рівендера на палі!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T450-GAREK"
+  },
+  "2394": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2331": {
+   "en": "Justice will find him, Garek. We need to focus on bringing the survivors to Andorhal.",
+   "uk": "Правосуддя його наздожене, Гареку. Нам треба зосередитися на тому, щоб довести вцілілих до Андоралу.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T460-LANDEN"
+  },
+  "2395": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2332": {
+   "en": "You don't have to do this, sir.",
+   "uk": "Вам не обов'язково це робити, пане.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T480-GAREK"
+  },
+  "2396": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2333": {
+   "en": "Yes I do. I'm not letting you face Rivendare alone.",
+   "uk": "Обов'язково. Я не дозволю тобі зійтися з Рівендером сам на сам.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T490-LANDEN"
+  },
+  "2397": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2335": {
+   "en": "Captain... I'm sorry...",
+   "uk": "Капітане... Мені шкода...",
+   "kind": "line",
+   "dialogue_id": "HRE02-T630-GAREK"
+  },
+  "2398": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2336": {
+   "en": "Run all you like, little rat! I'll catch you yet!",
+   "uk": "Тікай скільки хочеш, щуреня! Я все одно тебе впіймаю!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T640-RIVENDARE"
+  },
+  "2399": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2337": {
+   "en": "Need to put some debris in his way. Breaking these support pillars should do it.",
+   "uk": "Треба завалити йому шлях. Якщо зруйнувати ці опорні стовпи, має вийти.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T650-GAREK"
+  },
+  "2400": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2338": {
+   "en": "You cannot escape your fate. All of Lordaeron will fall to the Scourge!",
+   "uk": "Від долі не втечеш. Увесь Лордерон упаде перед Плеттю!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T670-RIVENDARE"
+  },
+  "2401": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2572": {
+   "en": "Something cold and menacing lurks in this darkness.",
+   "uk": "У цій темряві чаїться щось холодне й загрозливе.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T360-GAREK"
+  },
+  "2573": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2637": {
+   "en": "Foolish mortals. You have sealed your fate!",
+   "uk": "Нерозумні смертні. Ви самі вирішили свою долю!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T370-ARAJTHESUMMONER"
+  },
+  "2638": {
+   "en": "Araj the Summoner",
+   "uk": "Арадж Закликач",
+   "kind": "speaker"
+  },
+  "2643": {
+   "en": "I will return...",
+   "uk": "Я повернуся...",
+   "kind": "line",
+   "dialogue_id": "HRE02-T380-ARAJTHESUMMONER"
+  },
+  "2644": {
+   "en": "Araj the Summoner",
+   "uk": "Арадж Закликач",
+   "kind": "speaker"
+  },
+  "2507": {
+   "en": "Foul lich...",
+   "uk": "Мерзенний ліч...",
+   "kind": "line",
+   "dialogue_id": "HRE02-T390-GAREK"
+  },
+  "2508": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2346": {
+   "en": "These spiders are huge...",
+   "uk": "Ці павуки величезні...",
+   "kind": "line",
+   "dialogue_id": "HRE02-T500-GAREK"
+  },
+  "2404": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2348": {
+   "en": "There must be a broodmother nearby.",
+   "uk": "Десь поруч має бути матка виводку.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T510-LANDEN"
+  },
+  "2405": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2349": {
+   "en": "Wretched beast!",
+   "uk": "Клята тварюка!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T560-GAREK"
+  },
+  "2406": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2350": {
+   "en": "With the broodmother dead, the swarm should scatter.",
+   "uk": "Матка мертва — рій має розбігтися.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T570-LANDEN"
+  },
+  "2407": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2351": {
+   "en": "Captain! Get me out of these webs!",
+   "uk": "Капітане! Витягніть мене з цієї павутини!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T520-GAREK"
+  },
+  "2408": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2352": {
+   "en": "She's webbed me up! I can't move!",
+   "uk": "Вона обплела мене павутиною! Я не можу поворухнутися!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T530-GAREK"
+  },
+  "2409": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2353": {
+   "en": "Garek! Cut these webs and free me!",
+   "uk": "Гареку! Розрубай павутину й звільни мене!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T540-LANDEN"
+  },
+  "2410": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2354": {
+   "en": "I'm ensnared! Free me, quickly!",
+   "uk": "Я в пастці! Звільни мене, швидше!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T550-LANDEN"
+  },
+  "2411": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2796": {
+   "en": "Over here! Let me out!",
+   "uk": "Сюди! Випустіть мене!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T120-PRISONERM"
+  },
+  "2801": {
+   "en": "Priest",
+   "uk": "Жрець",
+   "kind": "speaker"
+  },
+  "2797": {
+   "en": "The city guard! Please, help me!",
+   "uk": "Міська варта! Будь ласка, допоможіть!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T110-PRISONERM"
+  },
+  "2800": {
+   "en": "Footman",
+   "uk": "Піхотинець",
+   "kind": "speaker"
+  },
+  "2798": {
+   "en": "Help! Break open the cage!",
+   "uk": "Рятуйте! Зламайте клітку!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T130-PRISONERM"
+  },
+  "2799": {
+   "en": "Rifleman",
+   "uk": "Стрілець",
+   "kind": "speaker"
+  },
+  "2806": {
+   "en": "I'm in your debt. I'll fight by your side!",
+   "uk": "Я ваш боржник. Я битимуся пліч-о-пліч з вами!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T210-PRISONERPRIEST"
+  },
+  "2805": {
+   "en": "Priest",
+   "uk": "Жрець",
+   "kind": "speaker"
+  },
+  "2807": {
+   "en": "You have my thanks! Let's get out of here!",
+   "uk": "Дякую! Тікаймо звідси!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T140-PRISONERFOOTMAN"
+  },
+  "2808": {
+   "en": "Footman",
+   "uk": "Піхотинець",
+   "kind": "speaker"
+  },
+  "2649": {
+   "en": "I thought I would die in there! These cultists will pay!",
+   "uk": "Я думав, що там і помру! Ці сектанти поплатяться!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T190-PRISONERRIFLEMAN"
+  },
+  "2650": {
+   "en": "Rifleman",
+   "uk": "Стрілець",
+   "kind": "speaker"
+  },
+  "2651": {
+   "en": "The city's central furnace. It's still pumping heat.",
+   "uk": "Центральна міська піч. Вона досі жене жар.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T400-LANDEN"
+  },
+  "2652": {
+   "en": "Landen",
+   "uk": "Ланден",
+   "kind": "speaker"
+  },
+  "2653": {
+   "en": "To homes that Arthas turned into charnel houses. We need to shut off the flames.",
+   "uk": "У домівки, які Артас перетворив на склепи. Треба загасити полум'я.",
+   "kind": "line",
+   "dialogue_id": "HRE02-T410-GAREK"
+  },
+  "2654": {
+   "en": "Garek",
+   "uk": "Гарек",
+   "kind": "speaker"
+  },
+  "2324": {
+   "en": "Enough of this farce. I will enjoy bleeding you dry!",
+   "uk": "Досить цього фарсу. Я із задоволенням випущу з вас усю кров!",
+   "kind": "line",
+   "dialogue_id": "HRE02-T620-RIVENDARE"
+  },
+  "2325": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер",
+   "kind": "speaker"
+  },
+  "2178": {
+   "en": "Footman",
+   "uk": "Піхотинець",
+   "kind": "speaker"
+  },
+  "2179": {
+   "en": "Footman",
+   "uk": "Піхотинець",
+   "kind": "speaker"
+  },
+  "1072": {
+   "en": "The Sewers",
+   "uk": "Стоки",
+   "kind": "quest"
+  },
+  "1073": {
+   "en": "Find a way out of the Capital City through the sewers.",
+   "uk": "Знайдіть шлях зі Столиці через стоки.",
+   "kind": "quest"
+  },
+  "1096": {
+   "en": "Explore the Sewers",
+   "uk": "Дослідіть стоки",
+   "kind": "quest"
+  },
+  "1109": {
+   "en": "Garek and Landen must survive",
+   "uk": "Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2813": {
+   "en": "Obtain the missing cogwheels (0 of 3 Obtained)",
+   "uk": "Здобудьте відсутні шестерні (0 з 3 здобуто)",
+   "kind": "quest"
+  },
+  "2814": {
+   "en": "Place the cogwheels in the gate",
+   "uk": "Вставте шестерні в механізм воріт",
+   "kind": "quest"
+  },
+  "1137": {
+   "en": "|cffffcc00MAIN QUEST|r\nThe Sewers\n  - Explore the Sewers\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nСтоки\n  - Дослідіть стоки\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "2816": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r\nThe Sewers\n  - |cff808080Explore the Sewers (Completed)|r\n  - Obtain the missing cogwheels (0 of 3 Obtained)\n  - Place the cogwheels in the gate\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nСтоки\n  - |cff808080Дослідіть стоки (Завершено)|r\n  - Здобудьте відсутні шестерні (0 з 3 здобуто)\n  - Вставте шестерні в механізм воріт\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "1949": {
+   "en": "Obtain the missing cogwheels",
+   "uk": "Здобудьте відсутні шестерні",
+   "kind": "quest"
+  },
+  "1947": {
+   "en": "|cffffcc00MAIN QUEST UPDATE|r",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r",
+   "kind": "quest"
+  },
+  "1948": {
+   "en": "The Sewers",
+   "uk": "Стоки",
+   "kind": "quest"
+  },
+  "1952": {
+   "en": "  - Obtain the missing cogwheels (",
+   "uk": "  - Здобудьте відсутні шестерні (",
+   "kind": "quest"
+  },
+  "1953": {
+   "en": " of 3 Obtained)",
+   "uk": " з 3 здобуто)",
+   "kind": "quest"
+  },
+  "1125": {
+   "en": "|cffffcc00MAIN QUEST COMPLETED|r\nThe Sewers",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nСтоки",
+   "kind": "quest"
+  },
+  "1085": {
+   "en": "The Rot Within",
+   "uk": "Гниль зсередини",
+   "kind": "quest"
+  },
+  "1086": {
+   "en": "Baron Rivendare has revealed himself as a high-ranking member of the Cult of the Damned, and one of the primary architects of the Capital City’s downfall. The traitor must pay for his crimes.",
+   "uk": "Барон Рівендер виявився високопоставленим членом Культу проклятих і одним із головних винуватців падіння Столиці. Зрадник мусить заплатити за свої злочини.",
+   "kind": "quest"
+  },
+  "1087": {
+   "en": "Defeat Rivendare",
+   "uk": "Переможіть Рівендера",
+   "kind": "quest"
+  },
+  "1088": {
+   "en": "Garek and Landen must survive",
+   "uk": "Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "1089": {
+   "en": "|cffffcc00MAIN QUEST|r\nThe Rot Within\n  - Defeat Rivendare\n  - Garek and Landen must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nГниль зсередини\n  - Переможіть Рівендера\n  - Гарек і Ланден мають вижити",
+   "kind": "quest"
+  },
+  "1310": {
+   "en": "|cffffcc00MAIN QUEST COMPLETED|r\nThe Rot Within",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nГниль зсередини",
+   "kind": "quest"
+  },
+  "1130": {
+   "en": "The Final Order",
+   "uk": "Останній наказ",
+   "kind": "quest"
+  },
+  "1131": {
+   "en": "Baron Rivendare has proven to be too powerful of a foe, and Captain Landen has selflessly given his life to buy you time to escape. Find a way to the surface!",
+   "uk": "Барон Рівендер виявився надто сильним ворогом, і капітан Ланден самовіддано віддав життя, щоб дати вам час утекти. Знайдіть шлях на поверхню!",
+   "kind": "quest"
+  },
+  "1132": {
+   "en": "Bring Garek to safety",
+   "uk": "Виведіть Гарека в безпечне місце",
+   "kind": "quest"
+  },
+  "1133": {
+   "en": "Garek must survive",
+   "uk": "Гарек має вижити",
+   "kind": "quest"
+  },
+  "1138": {
+   "en": "|cffffcc00MAIN QUEST|r\nThe Final Order\n  - Bring Garek to safety\n  - Garek must survive",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nОстанній наказ\n  - Виведіть Гарека в безпечне місце\n  - Гарек має вижити",
+   "kind": "quest"
+  },
+  "1460": {
+   "en": "|cffffcc00MAIN QUEST COMPLETED|r\nThe Final Order",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nОстанній наказ",
+   "kind": "quest"
+  },
+  "1657": {
+   "en": "The Lich",
+   "uk": "Ліч",
+   "kind": "quest"
+  },
+  "1658": {
+   "en": "A lich has established a lair within the sewers, animating corpses and spreading corruption. Only its destruction will cleanse the tunnels beneath the city.",
+   "uk": "У стоках облаштував лігво ліч: він підіймає трупи й сіє скверну. Лише його знищення очистить тунелі під містом.",
+   "kind": "quest"
+  },
+  "1659": {
+   "en": "Defeat the Lich",
+   "uk": "Знищіть ліча",
+   "kind": "quest"
+  },
+  "1656": {
+   "en": "|cffffcc00OPTIONAL QUEST|r\nThe Lich\n  - Defeat the Lich",
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ|r\nЛіч\n  - Знищіть ліча",
+   "kind": "quest"
+  },
+  "1675": {
+   "en": "|cffffcc00OPTIONAL QUEST COMPLETED|r\nThe Lich",
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nЛіч",
+   "kind": "quest"
+  },
+  "1599": {
+   "en": "The Broodmother",
+   "uk": "Матка виводку",
+   "kind": "quest"
+  },
+  "1600": {
+   "en": "Spiders are infesting the sewers beneath the Capital City. Their broodmother must be slain, lest her children present even greater peril for survivors trying to escape the carnage above.",
+   "uk": "Стоки під Столицею кишать павуками. Їхню матку треба вбити, бо інакше її виводок стане ще більшою загрозою для вцілілих, які намагаються вирватися з різанини нагорі.",
+   "kind": "quest"
+  },
+  "1602": {
+   "en": "Defeat the Broodmother",
+   "uk": "Убийте матку виводку",
+   "kind": "quest"
+  },
+  "1598": {
+   "en": "|cffffcc00OPTIONAL QUEST|r\nThe Broodmother\n  - Defeat the Broodmother",
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ|r\nМатка виводку\n  - Убийте матку виводку",
+   "kind": "quest"
+  },
+  "1591": {
+   "en": "|cffffcc00OPTIONAL QUEST COMPLETED|r\nThe Broodmother",
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ ЗАВЕРШЕНО|r\nМатка виводку",
+   "kind": "quest"
+  }
+ }
+}

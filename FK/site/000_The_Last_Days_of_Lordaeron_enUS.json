@@ -5384,6 +5384,7 @@
         "esES": "Capitán de la guardia",
         "esMX": "Capitán de la guardia",
         "frFR": "Capitaine de la garde",
+        "itIT": "Capitano della Guardia",
         "koKR": "경비대장",
         "plPL": "Kapitan straży",
         "ptBR": "Capitão da Guarda",
@@ -5399,6 +5400,7 @@
         "esES": "G",
         "esMX": "G",
         "frFR": "G",
+        "itIT": "G",
         "koKR": "G",
         "plPL": "G",
         "ptBR": "G",
@@ -5414,6 +5416,7 @@
         "esES": "Landen",
         "esMX": "Landen",
         "frFR": "Landen",
+        "itIT": "Landen",
         "koKR": "랜든",
         "plPL": "Landen",
         "ptBR": "Landen",
@@ -5429,6 +5432,7 @@
         "esES": "Revivir al capitán de la guardia",
         "esMX": "Revivir Capitán de la guardia",
         "frFR": "Ressusciter le Capitaine de la garde",
+        "itIT": "Resuscita Capitano della Guardia",
         "koKR": "경비대장 부활",
         "plPL": "Ożywienie Kapitana Straży",
         "ptBR": "Reviver Capitão da Guarda",
@@ -5444,6 +5448,7 @@
         "esES": "Revivir al capitán de la guardia",
         "esMX": "Revivir Capitán de la guardia",
         "frFR": "Ressusciter le Capitaine de la garde",
+        "itIT": "Resuscita Capitano della Guardia",
         "koKR": "경비대장 부활",
         "plPL": "Ożywienie Kapitana Straży",
         "ptBR": "Reviver Capitão da Guarda",
@@ -5469,6 +5474,7 @@
         "esES": "Tajo heroico",
         "esMX": "Tajo heroico",
         "frFR": "Entaille héroïque",
+        "itIT": "Taglio Eroico",
         "koKR": "영웅의 베기",
         "plPL": "Heroiczne Cięcie",
         "ptBR": "Talho Heroico",
@@ -5503,6 +5509,11 @@
          "Entaille héroïque de |cffffcc00niveau 1|r",
          "Entaille héroïque de |cffffcc00niveau 2|r",
          "Entaille héroïque de |cffffcc00niveau 3|r"
+        ],
+        "itIT": [
+         "Taglio Eroico - [|cffffcc00Livello 1|r]",
+         "Taglio Eroico - [|cffffcc00Livello 2|r]",
+         "Taglio Eroico - [|cffffcc00Livello 3|r]"
         ],
         "koKR": [
          "영웅의 베기 - [|cffffcc001레벨|r]",
@@ -5555,6 +5566,11 @@
          "Attaque une cible, lui infligeant <AHhs,DataA2> points de dégâts. Inflige <AHhs,DataB2,%> % de dégâts supplémentaires aux adversaires affaiblis.",
          "Attaque une cible, lui infligeant <AHhs,DataA3> points de dégâts. Inflige <AHhs,DataB3,%> % de dégâts supplémentaires aux adversaires affaiblis."
         ],
+        "itIT": [
+         "Attacca un bersaglio, infliggendo <AHhs,DataA1> danni. Infligge il <AHhs,DataB1,%>% di danni aggiuntivi ai nemici con una penalità.",
+         "Attacca un bersaglio, infliggendo <AHhs,DataA2> danni. Infligge il <AHhs,DataB2,%>% di danni aggiuntivi ai nemici con una penalità.",
+         "Attacca un bersaglio, infliggendo <AHhs,DataA3> danni. Infligge il <AHhs,DataB3,%>% di danni aggiuntivi ai nemici con una penalità."
+        ],
         "koKR": [
          "대상을 공격해 <AHhs,DataA1> 피해를 줍니다. 약화된 적에게는 <AHhs,DataB1,%>%의 추가 피해를 줍니다.",
          "대상을 공격해 <AHhs,DataA2> 피해를 줍니다. 약화된 적에게는 <AHhs,DataB2,%>%의 추가 피해를 줍니다.",
@@ -5586,6 +5602,7 @@
         "esES": "Q",
         "esMX": "Q",
         "frFR": "Q",
+        "itIT": "Q",
         "koKR": "Q",
         "plPL": "Q",
         "ptBR": "Q",
@@ -5601,6 +5618,7 @@
         "esES": "Aprender Tajo heroico - [|cffffcc00Nivel %d|r]",
         "esMX": "Aprender Tajo heroico - [|cffffcc00Nivel %d|r]",
         "frFR": "Apprendre Entaille héroïque de |cffffcc00niveau %d|r",
+        "itIT": "Apprendi Taglio Eroico - [|cffffcc00Livello %d|r]",
         "koKR": "영웅의 베기 배우기 - [|cffffcc00%d레벨|r]",
         "plPL": "Nauka Heroicznego Cięcia – [|cffffcc00poziom %d|r]",
         "ptBR": "Aprender Talho Heroico - [|cffffcc00Nível %d|r]",
@@ -5616,6 +5634,7 @@
         "esES": "Ataca a un objetivo, que recibe daño adicional si tiene un perjuicio. |n|n|cffffcc00Nivel 1|r - <AHhs,DataA1> p. de daño, <AHhs,DataB1,%>% de daño adicional. |n|cffffcc00Nivel 2|r - <AHhs,DataA2> p. de daño, <AHhs,DataB2,%>% de daño adicional. |n|cffffcc00Nivel 3|r - <AHhs,DataA3> p. de daño, <AHhs,DataB3,%>% de daño adicional.",
         "esMX": "Ataca a un objetivo, lo que le inflige daño adicional si está despotenciado. |n|n|cffffcc00Nivel 1|r - <AHhs,DataA1> de daño, <AHhs,DataB1,%>% más de daño. |n|cffffcc00Nivel 2|r - <AHhs,DataA2> de daño, <AHhs,DataB2,%>% más de daño. |n|cffffcc00Nivel 3|r - <AHhs,DataA3> de daño, <AHhs,DataB3,%>% más de daño.",
         "frFR": "Attaque une cible, lui infligeant des dégâts supplémentaires si elle est affaiblie. |n|n|cffffcc00Niveau 1 :|r <AHhs,DataA1> points de dégâts, <AHhs,DataB1,%> % de dégâts supplémentaires. |n|cffffcc00Niveau 2 :|r <AHhs,DataA2> points de dégâts, <AHhs,DataB2,%> % de dégâts supplémentaires. |n|cffffcc00Niveau 3 :|r <AHhs,DataA3> points de dégâts, <AHhs,DataB3,%> % de dégâts supplémentaires.",
+        "itIT": "Attacca un bersaglio, infliggendo danni aggiuntivi se ha una penalità.|n|n|cffffcc00Livello 1|r - <AHhs,DataA1> danni, <AHhs,DataB1,%>% di danni aggiuntivi.|n|cffffcc00Livello 2|r - <AHhs,DataA2> danni, <AHhs,DataB2,%>% di danni aggiuntivi.|n|cffffcc00Livello 3|r - <AHhs,DataA3> danni, <AHhs,DataB3,%>% di danni aggiuntivi.",
         "koKR": "대상을 공격합니다. 대상에게 약화 효과가 걸려 있는 경우 추가 피해를 줍니다. |n|n|cffffcc001레벨|r - <AHhs,DataA1> 피해를 주고, <AHhs,DataB1,%>% 추가 피해를 줍니다. |n|cffffcc002레벨|r - <AHhs,DataA2> 피해를 주고, <AHhs,DataB2,%>% 추가 피해를 줍니다. |n|cffffcc003레벨|r - <AHhs,DataA3> 피해를 주고, <AHhs,DataB3,%>% 추가 피해를 줍니다.",
         "plPL": "Atakuje cel, zadaje dodatkowe obrażenia osłabionym celom.|n|n|cffffcc00Poziom 1|r – <AHhs,DataA1> pkt. obrażeń, <AHhs,DataB1,%> dodatkowych obrażeń.|n|cffffcc00Poziom 2|r – <AHhs,DataA2> pkt. obrażeń, <AHhs,DataB2,%> dodatkowych obrażeń.|n|cffffcc00Poziom 3|r – <AHhs,DataA3> pkt. obrażeń, <AHhs,DataB3,%> dodatkowych obrażeń.",
         "ptBR": "Ataca um alvo, causando bônus de dano se ele estiver sob efeito de penalidades. |n|n|cffffcc00Nível 1|r - <AHhs,DataA1> de dano, <AHhs,DataB1,%>% de bônus de dano. |n|cffffcc00Nível 2|r - <AHhs,DataA2> de dano, <AHhs,DataB2,%>% de bônus de dano. |n|cffffcc00Nível 3|r - <AHhs,DataA3> de dano, <AHhs,DataB3,%>% de bônus de dano.",
@@ -5631,6 +5650,7 @@
         "esES": "Q",
         "esMX": "Q",
         "frFR": "Q",
+        "itIT": "Q",
         "koKR": "Q",
         "plPL": "Q",
         "ptBR": "Q",
@@ -5687,6 +5707,7 @@
         "esES": "Apresar",
         "esMX": "Capturar",
         "frFR": "Capture",
+        "itIT": "Arresto",
         "koKR": "체포",
         "plPL": "Pojmanie",
         "ptBR": "Apreender",
@@ -5721,6 +5742,11 @@
          "Capture de |cffffcc00niveau 1|r",
          "Capture de |cffffcc00niveau 2|r",
          "Capture de |cffffcc00niveau 3|r"
+        ],
+        "itIT": [
+         "Arresto - [|cffffcc00Livello 1|r]",
+         "Arresto - [|cffffcc00Livello 2|r]",
+         "Arresto - [|cffffcc00Livello 3|r]"
         ],
         "koKR": [
          "체포 - [|cffffcc001레벨|r]",
@@ -5773,6 +5799,11 @@
          "Lance un filet sur une unité ennemie, ce qui l’immobilise. La vitesse d’attaque des unités immobilisées est réduite de <AHen,DataE2,%> %, et elles ne peuvent plus bouger.|nDure <AHen,Dur2> secondes.",
          "Lance un filet sur une unité ennemie, ce qui l’immobilise. La vitesse d’attaque des unités immobilisées est réduite de <AHen,DataE3,%> %, et elles ne peuvent plus bouger.|nDure <AHen,Dur3> secondes."
         ],
+        "itIT": [
+         "Lancia una rete su un nemico, intrappolandolo, riducendone la velocità d'attacco del <AHen,DataE1,%>% e impedendogli di muoversi.|nDura <AHen,Dur1> s.",
+         "Lancia una rete su un nemico, intrappolandolo, riducendone la velocità d'attacco del <AHen,DataE2,%>% e impedendogli di muoversi.|nDura <AHen,Dur2> s.",
+         "Lancia una rete su un nemico, intrappolandolo, riducendone la velocità d'attacco del <AHen,DataE3,%>% e impedendogli di muoversi.|nDura <AHen,Dur3> s."
+        ],
         "koKR": [
          "적에게 그물을 던져 구속합니다. 구속된 유닛은 공격 속도가 <AHen,DataE1,%>% 감소하고, 이동할 수 없게 됩니다.|n<AHen,Dur1>초 동안 지속됩니다.",
          "적에게 그물을 던져 구속합니다. 구속된 유닛은 공격 속도가 <AHen,DataE2,%>% 감소하고, 이동할 수 없게 됩니다.|n<AHen,Dur2>초 동안 지속됩니다.",
@@ -5804,6 +5835,7 @@
         "esES": "W",
         "esMX": "W",
         "frFR": "W",
+        "itIT": "W",
         "koKR": "W",
         "plPL": "W",
         "ptBR": "W",
@@ -5819,6 +5851,7 @@
         "esES": "Aprender Apresar - [|cffffcc00Nivel %d|r]",
         "esMX": "Aprender Capturar - [|cffffcc00Nivel %d|r]",
         "frFR": "Apprendre Capture de |cffffcc00niveau %d|r",
+        "itIT": "Apprendi Arresto - [|cffffcc00Livello %d|r]",
         "koKR": "체포 배우기 - [|cffffcc00%d레벨|r]",
         "plPL": "Nauka Pojmania – [|cffffcc00poziom %d|r]",
         "ruRU": "Изучить «Задержание» [|cffffcc00%d-й уровень|r]"
@@ -5833,6 +5866,7 @@
         "esES": "Lanza una red a un enemigo, que queda atrapado y pierde velocidad de ataque. |n|n|cffffcc00Nivel 1|r - <AHen,DataE1,%>% de velocidad de ataque durante <AHen,Dur1> s. |n|cffffcc00Nivel 2|r - <AHen,DataE2,%>% de velocidad de ataque durante <AHen,Dur2> s.|n|cffffcc00Nivel 3|r - <AHen,DataE3,%>% de velocidad de ataque durante <AHen,Dur3> s.",
         "esMX": "Lanza una red a un enemigo, lo que lo atrapa y reduce su velocidad de ataque. |n|n|cffffcc00Nivel 1|r - <AHen,DataE1,%>% de velocidad de ataque, <AHen,Dur1> segundos. |n|cffffcc00Nivel 2|r - <AHen,DataE2,%>% de velocidad de ataque, <AHen,Dur2> segundos.|n|cffffcc00Nivel 3|r - <AHen,DataE3,%>% de velocidad de ataque, <AHen,Dur3> segundos.",
         "frFR": "Lance un filet sur une unité ennemie, ce qui l’immobilise et réduit sa vitesse d’attaque. |n|n|cffffcc00Niveau 1 :|r <AHen,DataE1,%> % de vitesse d’attaque, <AHen,Dur1> secondes. |n|cffffcc00Niveau 2 :|r <AHen,DataE2,%> % de vitesse d’attaque, <AHen,Dur2> secondes. |n|cffffcc00Niveau 3 :|r <AHen,DataE3,%> % de vitesse d’attaque, <AHen,Dur3> secondes.",
+        "itIT": "Lancia una rete su un nemico, intrappolandolo e riducendone la velocità d'attacco.|n|n|cffffcc00Livello 1|r - <AHen,DataE1,%>% di velocità d'attacco, <AHen,Dur1> s. |n|cffffcc00Livello 2|r - <AHen,DataE2,%>% di velocità d'attacco, <AHen,Dur2> s.|n|cffffcc00Livello 3|r - <AHen,DataE3,%>% di velocità d'attacco, <AHen,Dur3> s.",
         "koKR": "적에게 그물을 던져 구속해 공격 속도를 감소시킵니다. |n|n|cffffcc001레벨|r - 공격 속도를 <AHen,DataE1,%>% 감소시킵니다. <AHen,Dur1>초 동안 지속됩니다. |n|cffffcc002레벨|r - 공격 속도를 <AHen,DataE2,%>% 감소시킵니다. <AHen,Dur2>초 동안 지속됩니다.|n|cffffcc003레벨|r - 공격 속도를 <AHen,DataE3,%>% 감소시킵니다. <AHen,Dur3>초 동안 지속됩니다.",
         "plPL": "Rzuca sieć na wroga i pęta go, co zmniejsza jego szybkość ataku. |n|n|cffffcc00Poziom 1|r – szybkość ataku zmniejszona o <AHen,DataE1,%>% na <AHen,Dur1> sek. |n|cffffcc00Poziom 2|r – szybkość ataku zmniejszona o <AHen,DataE2,%>% na <AHen,Dur2> sek. |n|cffffcc00Poziom 3|r – szybkość ataku zmniejszona o <AHen,DataE3,%>% na <AHen,Dur3> sek.",
         "ptBR": "Joga uma rede em um inimigo, enredando-o e reduzindo sua taxa de ataque. |n|n|cffffcc00Nível 1|r - <AHen,DataE1,%>% de taxa de ataque, <AHen,Dur1> segundos. |n|cffffcc00Nível 2|r - <AHen,DataE2,%>% de taxa de ataque, <AHen,Dur2> segundos.|n|cffffcc00Nível 3|r - <AHen,DataE3,%>% de taxa de ataque, <AHen,Dur3> segundos.",
@@ -5848,6 +5882,7 @@
         "esES": "W",
         "esMX": "W",
         "frFR": "W",
+        "itIT": "W",
         "koKR": "W",
         "plPL": "W",
         "ptBR": "W",
@@ -5914,6 +5949,9 @@
         "frFR": [
          "Capture"
         ],
+        "itIT": [
+         "Arresto"
+        ],
         "koKR": [
          "체포"
         ],
@@ -5947,6 +5985,9 @@
         "frFR": [
          "Cette unité est prise dans un filet. Sa vitesse d’attaque est réduite, et elle ne peut ni se déplacer ni voler."
         ],
+        "itIT": [
+         "Questa unità è intrappolata. Ha velocità d'attacco ridotta e non può spostarsi o volare."
+        ],
         "koKR": [
          "구속되었습니다. 공격 속도가 감소하고 움직이거나 비행할 수 없습니다."
         ],
@@ -5976,6 +6017,9 @@
         ],
         "frFR": [
          "(aérien)"
+        ],
+        "itIT": [
+         "(Aerea)"
         ],
         "koKR": [
          "(Air)"
@@ -6020,6 +6064,9 @@
         "frFR": [
          "Capture"
         ],
+        "itIT": [
+         "Arresto"
+        ],
         "koKR": [
          "체포"
         ],
@@ -6052,6 +6099,9 @@
         ],
         "frFR": [
          "Cette unité est prise dans un filet. Sa vitesse d’attaque est réduite, et elle ne peut ni se déplacer ni voler."
+        ],
+        "itIT": [
+         "Questa unità è intrappolata. Ha velocità d'attacco ridotta e non può spostarsi o volare."
         ],
         "koKR": [
          "구속되었습니다. 공격 속도가 감소하고 움직이거나 비행할 수 없습니다."
@@ -6086,6 +6136,9 @@
         "frFR": [
          "(terrestre)"
         ],
+        "itIT": [
+         "(Terrestre)"
+        ],
         "koKR": [
          "(Ground)"
         ],
@@ -6119,6 +6172,7 @@
         "esES": "Inspirar coraje",
         "esMX": "Inspirar valentía",
         "frFR": "Élan de courage",
+        "itIT": "Ispirazione al Coraggio",
         "koKR": "용기 북돋기",
         "plPL": "Wzbudzenie Odwagi",
         "ptBR": "Inspirar Coragem",
@@ -6153,6 +6207,11 @@
          "Élan de courage de |cffffcc00niveau 1|r",
          "Élan de courage de |cffffcc00niveau 2|r",
          "Élan de courage de |cffffcc00niveau 3|r"
+        ],
+        "itIT": [
+         "Ispirazione al Coraggio - [|cffffcc00Livello 1|r]",
+         "Ispirazione al Coraggio - [|cffffcc00Livello 2|r]",
+         "Ispirazione al Coraggio - [|cffffcc00Livello 3|r]"
         ],
         "koKR": [
          "용기 북돋기 - [|cffffcc001레벨|r]",
@@ -6205,6 +6264,11 @@
          "Landen inspire ses unités alliées, ce qui augmente leur armure de <AHic,DataA2> points et leur résistance magique de <AHic,DataB2,%> %.|nDure <AHic,Dur2> secondes.",
          "Landen inspire ses unités alliées, ce qui augmente leur armure de <AHic,DataA3> points et leur résistance magique de <AHic,DataB3,%> %.|nDure <AHic,Dur3> secondes."
         ],
+        "itIT": [
+         "Landen ispira i suoi alleati, aumentandone l'armatura di <AHic,DataA1> e la resistenza alla magia del <AHic,DataB1,%>%.|nDura <AHic,Dur1> s.",
+         "Landen ispira i suoi alleati, aumentandone l'armatura di <AHic,DataA2> e la resistenza alla magia del <AHic,DataB2,%>%.|nDura <AHic,Dur2> s.",
+         "Landen ispira i suoi alleati, aumentandone l'armatura di <AHic,DataA3> e la resistenza alla magia del <AHic,DataB3,%>%.|nDura <AHic,Dur3> s."
+        ],
         "koKR": [
          "랜든이 아군을 격려해 방어도를 <AHic,DataA1>, 마법 저항력을 <AHic,DataB1,%>% 증가시킵니다.|n<AHic,Dur1>초 동안 지속됩니다.",
          "랜든이 아군을 격려해 방어도를 <AHic,DataA2>, 마법 저항력을 <AHic,DataB2,%>% 증가시킵니다.|n<AHic,Dur2>초 동안 지속됩니다.",
@@ -6236,6 +6300,7 @@
         "esES": "E",
         "esMX": "E",
         "frFR": "E",
+        "itIT": "E",
         "koKR": "E",
         "plPL": "E",
         "ptBR": "E",
@@ -6251,6 +6316,7 @@
         "esES": "Aprender Inspirar coraje - [|cffffcc00Nivel %d|r]",
         "esMX": "Aprender Inspirar valentía - [|cffffcc00Nivel %d|r]",
         "frFR": "Apprendre Élan de courage de |cffffcc00niveau %d|r",
+        "itIT": "Apprendi Ispirazione al Coraggio - [|cffffcc00Livello %d|r]",
         "koKR": "용기 북돋기 배우기 - [|cffffcc00%d레벨|r]",
         "plPL": "Nauka Wzbudzenia Odwagi – [|cffffcc00poziom %d|r]",
         "ptBR": "Aprender Inspirar Coragem - [|cffffcc00Nível %d|r]",
@@ -6266,6 +6332,7 @@
         "esES": "Las unidades amistosas cercanas obtienen más armadura y resistencia a la magia durante un rato.|n|n|cffffcc00Nivel 1|r - <AHic,DataA1> p. de armadura, <AHic,DataB1,%>% de resistencia a la magia durante <AHic,Dur1> s. |n|cffffcc00Nivel 2|r - <AHic,DataA2> p. de armadura, <AHic,DataB2,%>% de resistencia a la magia durante <AHic,Dur2> s. |n|cffffcc00Nivel 3|r - <AHic,DataA3> p. de armadura, <AHic,DataB3,%>% de resistencia a la magia durante <AHic,Dur3> s.",
         "esMX": "Las unidades aliadas cercanas obtienen más armadura y resistencia a la magia durante un tiempo.|n|n|cffffcc00Nivel 1|r - <AHic,DataA1> de armadura, <AHic,DataB1,%>% de resistencia a la magia durante <AHic,Dur1> segundos. |n|cffffcc00Nivel 2|r - <AHic,DataA2> de armadura, <AHic,DataB2,%>% de resistencia a la magia durante <AHic,Dur2> segundos. |n|cffffcc00Nivel 3|r - <AHic,DataA3> de armadura, <AHic,DataB3,%>% de resistencia a la magia durante <AHic,Dur3> segundos.",
         "frFR": "L’armure et la résistance magique des unités alliées proches sont temporairement augmentées.|n|n|cffffcc00Niveau 1 :|r <AHic,DataA1> points d’armure, <AHic,DataB1,%> % de résistance magique pendant <AHic,Dur1> secondes. |n|cffffcc00Niveau 2 :|r <AHic,DataA2> points d’armure, <AHic,DataB2,%> % de résistance magique pendant <AHic,Dur2> secondes. |n|cffffcc00Niveau 3 :|r <AHic,DataA3> points d’armure, <AHic,DataB3,%> % de résistance magique pendant <AHic,Dur3> secondes.",
+        "itIT": "Le unità alleate vicine ottengono armatura e resistenza alla magia per un certo lasso di tempo.|n|n|cffffcc00Livello 1|r - <AHic,DataA1> armatura, <AHic,DataB1,%>% di resistenza alla magia per <AHic,Dur1> s.|n|cffffcc00Livello 2|r - <AHic,DataA2> armatura, <AHic,DataB2,%>% di resistenza alla magia per <AHic,Dur2> s.|n|cffffcc00Livello 3|r - <AHic,DataA3> armatura, <AHic,DataB3,%>% di resistenza alla magia per <AHic,Dur3> s.",
         "koKR": "특정 기간 동안 주위 아군 유닛의 방어도와 마법 저항력이 증가합니다.|n|n|cffffcc001레벨|r - <AHic,Dur1>초 동안 방어도를 <AHic,DataA1>, 마법 저항력을 <AHic,DataB1,%>% 얻습니다. |n|cffffcc002레벨|r - <AHic,Dur2>초 동안 방어도를 <AHic,DataA2>, 마법 저항력을 <AHic,DataB2,%>% 얻습니다. |n|cffffcc003레벨|r - <AHic,Dur3>초 동안 방어도를 <AHic,DataA3>, 마법 저항력을 <AHic,DataB3,%>% 얻습니다.",
         "plPL": "Pobliskie sojusznicze jednostki otrzymują na pewien czas premię do pancerza i odporności na magię.|n|n|cffffcc00Poziom 1|r – <AHic,DataA1> pkt. pancerza, <AHic,DataB1,%>% odporności na magię na <AHic,Dur1> sek. |n|cffffcc00Poziom 2|r – <AHic,DataA2> pkt. pancerza, <AHic,DataB2,%>% odporności na magię na <AHic,Dur2> sek. |n|cffffcc00Poziom 3|r – <AHic,DataA3> pkt. pancerza, <AHic,DataB3,%>% odporności na magię na <AHic,Dur3> sek.",
         "ptBR": "Unidades aliadas próximas recebem armadura e Resistência à Magia aumentadas por um período.|n|n|cffffcc00Nível 1|r - <AHic,DataA1> de armadura, <AHic,DataB1,%>% de Resistência à Magia por <AHic,Dur1> segundos. |n|cffffcc00Nível 2|r - <AHic,DataA2> de armadura, <AHic,DataB2,%>% de Resistência à Magia por <AHic,Dur2> segundos. |n|cffffcc00Nível 3|r - <AHic,DataA3> de armadura, <AHic,DataB3,%>% de Resistência à Magia por <AHic,Dur3> segundos.",
@@ -6281,6 +6348,7 @@
         "esES": "E",
         "esMX": "E",
         "frFR": "E",
+        "itIT": "E",
         "koKR": "E",
         "plPL": "E",
         "ptBR": "E",
@@ -6347,6 +6415,9 @@
         "frFR": [
          "Élan de courage"
         ],
+        "itIT": [
+         "Ispirazione al Coraggio"
+        ],
         "koKR": [
          "용기 북돋기"
         ],
@@ -6379,6 +6450,9 @@
         ],
         "frFR": [
          "L’armure et la résistance magique de cette unité sont augmentées."
+        ],
+        "itIT": [
+         "Questa unità ha armatura aggiuntiva e resistenza alla magia."
         ],
         "koKR": [
          "방어도와 마법 저항력이 증가합니다."
@@ -6413,6 +6487,7 @@
         "esES": "Alzar el estandarte",
         "esMX": "Alza el estandarte",
         "frFR": "Lever de bannière",
+        "itIT": "Innalza Stendardo",
         "koKR": "깃발 들기",
         "plPL": "Uniesienie Sztandaru",
         "ruRU": "Поднятое знамя"
@@ -6436,6 +6511,9 @@
         ],
         "frFR": [
          "Lever de bannière"
+        ],
+        "itIT": [
+         "Innalza Stendardo"
         ],
         "koKR": [
          "깃발 들기"
@@ -6467,6 +6545,9 @@
         "frFR": [
          "Place une bannière à l’endroit ciblé, ce qui augmente la chance de coup critique de l’unité alliée proche de <Aaxr,DataA1> % et sa chance de sort critique de <Aasc,DataA1> %.|nDure <AHct,Dur1> secondes."
         ],
+        "itIT": [
+         "Innalza uno stendardo su una posizione bersaglio, aumentando la probabilità di critico delle unità alleate vicine del <Aaxr,DataA1>% e la loro probabilità di critico magico del <Aasc,DataA1>%.|nDura <AHct,Dur1> s."
+        ],
         "koKR": [
          "대상 위치에 깃발을 꽂아, 주위 아군 유닛의 치명타 확률을 <Aaxr,DataA1>%, 주문 치명타 확률을 <Aasc,DataA1>% 증가시킵니다.|n<AHct,Dur1>초 동안 지속됩니다."
         ],
@@ -6490,6 +6571,7 @@
         "esES": "R",
         "esMX": "R",
         "frFR": "R",
+        "itIT": "R",
         "koKR": "R",
         "plPL": "R",
         "ptBR": "R",
@@ -6505,6 +6587,7 @@
         "esES": "Aprender Alzar el estandarte",
         "esMX": "Aprender Alza el estandarte",
         "frFR": "Apprendre Lever de bannière",
+        "itIT": "Apprendi Innalza Stendardo",
         "koKR": "깃발 들기 배우기",
         "plPL": "Nauka Uniesienia Sztandaru",
         "ptBR": "Aprender Erguer o Estandarte",
@@ -6520,6 +6603,7 @@
         "esES": "Coloca un estandarte en la ubicación seleccionada que aumenta un <Aaxr,DataA1>% la probabilidad de golpe crítico y un <Aasc,DataA1>% la probabilidad de golpe crítico con hechizos de las unidades aliadas cercanas.|nDura <AHct,Dur1> s.",
         "esMX": "Coloca un estandarte en una ubicación objetivo, lo que aumenta la probabilidad de golpe crítico de las unidades aliadas cercanas un <Aaxr,DataA1>% y la probabilidad de golpe de hechizo un <Aasc,DataA1>%.|nDura <AHct,Dur1> segundos.",
         "frFR": "Place une bannière à l’endroit ciblé, ce qui augmente la chance de coup critique de l’unité alliée proche de <Aaxr,DataA1> % et sa chance de sort critique de <Aasc,DataA1> %.|nDure <AHct,Dur1> secondes.",
+        "itIT": "Innalza uno stendardo su una posizione bersaglio, aumentando la probabilità di critico delle unità alleate vicine del <Aaxr,DataA1>% e la loro probabilità di critico magico del <Aasc,DataA1>%.|nDura <AHct,Dur1> s.",
         "koKR": "대상 위치에 깃발을 꽂아, 주위 아군 유닛의 치명타 확률을 <Aaxr,DataA1>%, 주문 치명타 확률을 <Aasc,DataA1>% 증가시킵니다.|n<AHct,Dur1>초 동안 지속됩니다.",
         "plPL": "Umieszcza sztandar w wybranym miejscu. Sztandar zwiększa szansę na trafienie krytyczne pobliskich sojuszniczych jednostek o <Aaxr,DataA1>%, a ich szanse na trafienie krytyczne zaklęciem o <Aasc,DataA1>%.|nCzas działania: <AHct,Dur1> sek.",
         "ptBR": "Posiciona um estandarte em um ponto selecionado, aumentando a chance de acerto crítico de unidades aliadas próximas em <Aaxr,DataA1>% e chance de acerto crítico com feitiços em <Aasc,DataA1>%.|nDura <AHct,Dur1> s.",
@@ -6535,6 +6619,7 @@
         "esES": "R",
         "esMX": "R",
         "frFR": "R",
+        "itIT": "R",
         "koKR": "R",
         "plPL": "R",
         "ptBR": "R",
@@ -6567,6 +6652,7 @@
         "esES": "Estandarte de Lordaeron",
         "esMX": "Estandarte de Lordaeron",
         "frFR": "Bannière de Lordaeron",
+        "itIT": "Stendardo di Lordaeron",
         "koKR": "로데론 깃발",
         "plPL": "Sztandar Lordaeronu",
         "ptBR": "Estandarte de Lordaeron",
@@ -6602,6 +6688,9 @@
         "frFR": [
          "Lever de bannière"
         ],
+        "itIT": [
+         "Innalza Stendardo"
+        ],
         "koKR": [
          "깃발 들기"
         ],
@@ -6622,6 +6711,7 @@
         "esES": "Alzar el estandarte",
         "esMX": "Alza el estandarte",
         "frFR": "Lever de bannière",
+        "itIT": "Innalza Stendardo",
         "koKR": "깃발 들기",
         "plPL": "Uniesienie Sztandaru",
         "ruRU": "Поднятое знамя"
@@ -6645,6 +6735,9 @@
         ],
         "frFR": [
          "Lever de bannière"
+        ],
+        "itIT": [
+         "Innalza Stendardo"
         ],
         "koKR": [
          "깃발 들기"
@@ -6675,6 +6768,9 @@
         ],
         "frFR": [
          "Cette unité se trouve près d’une bannière. Ses dégâts d’attaque et ses chances de coup critique sont augmentés."
+        ],
+        "itIT": [
+         "Questa unità è vicina a uno stendardo, che ne aumenta i danni inflitti e la probabilità di critico."
         ],
         "koKR": [
          "깃발 근처에 있습니다. 공격 피해와 치명타 확률이 증가합니다."
@@ -6709,6 +6805,7 @@
         "esES": "Crítico de Alzar el estandarte",
         "esMX": "Golpe crítico de Alza el estandarte",
         "frFR": "Coup critique de Lever de bannière",
+        "itIT": "Innalza Stendardo Critico",
         "koKR": "깃발 들기 치명타",
         "plPL": "Uniesienie Sztandaru – trafienie krytyczne",
         "ptBR": "Erguer o Estandarte Crít.",
@@ -6762,6 +6859,7 @@
         "esES": "Crítico con hechizos de Alzar el estandarte",
         "esMX": "Golpe crítico de hechizo de Alza el estandarte",
         "frFR": "Sort critique de Lever de bannière",
+        "itIT": "Innalza Stendardo Critico Magico",
         "koKR": "깃발 들기 주문 치명타",
         "plPL": "Uniesienie Sztandaru – trafienie krytyczne zaklęcia",
         "ptBR": "Feitiço Erguer o Estandarte Crít.",
@@ -6816,6 +6914,7 @@
         "esES": "Teniente de la guardia",
         "esMX": "Teniente de la guardia",
         "frFR": "Lieutenant de la garde",
+        "itIT": "Tenente della Guardia",
         "koKR": "경비대 부관",
         "plPL": "Porucznik straży",
         "ptBR": "Tenente da Guarda",
@@ -6831,6 +6930,7 @@
         "esES": "L",
         "esMX": "L",
         "frFR": "L",
+        "itIT": "L",
         "koKR": "L",
         "plPL": "L",
         "ptBR": "L",
@@ -6846,6 +6946,7 @@
         "esES": "Garek",
         "esMX": "Garek",
         "frFR": "Garek",
+        "itIT": "Garek",
         "koKR": "가렉",
         "plPL": "Garek",
         "ptBR": "Garek",
@@ -6861,6 +6962,7 @@
         "esES": "Revivir al teniente de la guardia",
         "esMX": "Revivir Teniente de la guardia",
         "frFR": "Ressusciter le Lieutenant de la garde",
+        "itIT": "Resuscita Tenente della Guardia",
         "koKR": "경비대 부관 부활",
         "plPL": "Ożywienie Porucznika Straży",
         "ptBR": "Reviver Tenente da Guarda",
@@ -6876,6 +6978,7 @@
         "esES": "Revivir al teniente de la guardia",
         "esMX": "Revivir Teniente de la guardia",
         "frFR": "Ressusciter le Lieutenant de la garde",
+        "itIT": "Resuscita Tenente della Guardia",
         "koKR": "경비대 부관 부활",
         "plPL": "Ożywienie Porucznika Straży",
         "ptBR": "Reviver Tenente da Guarda",
@@ -6901,6 +7004,7 @@
         "esES": "Golpe de barrido",
         "esMX": "Golpe de barrido",
         "frFR": "Frappe balayante",
+        "itIT": "Assalto Spazzante",
         "koKR": "휩쓰는 일격",
         "plPL": "Zamaszysty Cios",
         "ptBR": "Golpe a Esmo",
@@ -6935,6 +7039,11 @@
          "Frappe balayante de |cffffcc00niveau 1|r",
          "Frappe balayante de |cffffcc00niveau 2|r",
          "Frappe balayante de |cffffcc00niveau 3|r"
+        ],
+        "itIT": [
+         "Assalto Spazzante - [|cffffcc00Livello 1|r]",
+         "Assalto Spazzante - [|cffffcc00Livello 2|r]",
+         "Assalto Spazzante - [|cffffcc00Livello 3|r]"
         ],
         "koKR": [
          "휩쓰는 일격 - [|cffffcc001레벨|r]",
@@ -6987,6 +7096,11 @@
          "Frappe la zone ciblée, ce qui inflige <AHsw,DataA2> points de dégâts aux unités ennemies et rend <AHsw,DataE2> points de vie par unité touchée.",
          "Frappe la zone ciblée, ce qui inflige <AHsw,DataA3> points de dégâts aux unités ennemies et rend <AHsw,DataE3> points de vie par unité touchée."
         ],
+        "itIT": [
+         "Assale l'area bersaglio, infliggendo <AHsw,DataA1> danni alle unità nemiche e rigenerando <AHsw,DataE1> salute per ogni nemico colpito.",
+         "Assale l'area bersaglio, infliggendo <AHsw,DataA2> danni alle unità nemiche e rigenerando <AHsw,DataE2> salute per ogni nemico colpito.",
+         "Assale l'area bersaglio, infliggendo <AHsw,DataA3> danni alle unità nemiche e rigenerando <AHsw,DataE3> salute per ogni nemico colpito."
+        ],
         "koKR": [
          "대상 범위를 공격해, 적 유닛에게 <AHsw,DataA1> 피해를 주고 적중한 유닛당 생명력을 <AHsw,DataE1> 회복합니다.",
          "대상 범위를 공격해, 적 유닛에게 <AHsw,DataA2> 피해를 주고 적중한 유닛당 생명력을 <AHsw,DataE2> 회복합니다.",
@@ -7018,6 +7132,7 @@
         "esES": "Q",
         "esMX": "Q",
         "frFR": "Q",
+        "itIT": "Q",
         "koKR": "Q",
         "plPL": "Q",
         "ptBR": "Q",
@@ -7033,6 +7148,7 @@
         "esES": "Aprender Golpe de barrido - [|cffffcc00Nivel %d|r]",
         "esMX": "Aprender Golpe de barrido - [|cffffcc00Nivel %d|r]",
         "frFR": "Apprendre Frappe balayante de |cffffcc00niveau %d|r",
+        "itIT": "Apprendi Assalto Spazzante - [|cffffcc00Livello %d|r]",
         "koKR": "휩쓰는 일격 배우기 - [|cffffcc00%d레벨|r]",
         "plPL": "Nauka Zamaszystego Ciosu – [|cffffcc00poziom %d|r]",
         "ptBR": "Aprender Golpe a Esmo - [|cffffcc00Nível%d|r]",
@@ -7048,6 +7164,7 @@
         "esES": "Lanza un golpe en el área seleccionada que inflige daño y restaura puntos de vida por cada enemigo golpeado. |n|n|cffffcc00Nivel 1|r - <AHsw,DataA1> p. de daño, <AHsw,DataE1> p. de vida. |n|cffffcc00Nivel 2|r - <AHsw,DataA2> p. de daño, <AHsw,DataE2> p. de vida. |n|cffffcc00Nivel 3|r - <AHsw,DataA3> p. de daño,<AHsw,DataE3> p. de vida.",
         "esMX": "Golpea el área seleccionada, lo que inflige daño y restaura salud por enemigo golpeado. |n|n|cffffcc00Nivel 1|r - <AHsw,DataA1> de daño, <AHsw,DataE1> de salud. |n|cffffcc00Nivel 2|r - <AHsw,DataA2> de daño, <AHsw,DataE2> de salud. |n|cffffcc00Nivel 3|r - <AHsw,DataA3> de daño, <AHsw,DataE3> de salud.",
         "frFR": "Frappe la zone ciblée, ce qui inflige des dégâts et rend des points de vie pour chaque unité ennemie touchée. |n|n|cffffcc00Niveau 1 :|r <AHsw,DataA1> points de dégâts, <AHsw,DataE1> points de vie. |n|cffffcc00Niveau 2 :|r <AHsw,DataA2> points de dégâts, <AHsw,DataE2> points de vie. |n|cffffcc00Niveau 3 :|r <AHsw,DataA3> points de dégâts, <AHsw,DataE3> points de vie.",
+        "itIT": "Assale l'area bersaglio, infliggendo danni e rigenerando salute per ogni nemico colpito.|n|n|cffffcc00Livello 1|r - <AHsw,DataA1> danni, <AHsw,DataE1> salute.|n|cffffcc00Livello 2|r - <AHsw,DataA2> danni, <AHsw,DataE2> salute.|n|cffffcc00Livello 3|r - <AHsw,DataA3> danni, <AHsw,DataE3> salute.",
         "koKR": "대상 범위를 공격해 피해를 주고 적중한 적당 생명력을 회복합니다. |n|n|cffffcc001레벨|r - <AHsw,DataA1> 피해를 주고, 생명력을 <AHsw,DataE1> 회복합니다. |n|cffffcc002레벨|r - <AHsw,DataA2> 피해를 주고, 생명력을 <AHsw,DataE2> 회복합니다. |n|cffffcc003레벨|r - <AHsw,DataA3> 피해를 주고, 생명력을 <AHsw,DataE3> 회복합니다.",
         "plPL": "Uderza w wybrany obszar, zadaje obrażenia i przywraca ci punkty zdrowia.|n|n|cffffcc00Poziom 1|r – <AHsw,DataA1> pkt. obrażeń, <AHsw,DataE1> pkt. zdrowia.|n|cffffcc00Poziom 2|r – <AHsw,DataA2> pkt. obrażeń, <AHsw,DataE2> pkt. zdrowia.|n|cffffcc00Poziom 3|r – <AHsw,DataA3> pkt. obrażeń, <AHsw,DataE3> pkt. zdrowia.",
         "ptBR": "Golpeia a área selecionada, causando dano e recuperando pontos de vida por cada inimigo atingido. |n|n|cffffcc00Nível 1|r - <AHsw,DataA1> de dano, <AHsw,DataE1> pontos de vida. |n|cffffcc00Nível 2|r - <AHsw,DataA2> de dano, <AHsw,DataE2> pontos de vida. |n|cffffcc00Nível 3|r - <AHsw,DataA3> de dano, <AHsw,DataE3> pontos de vida.",
@@ -7063,6 +7180,7 @@
         "esES": "Q",
         "esMX": "Q",
         "frFR": "Q",
+        "itIT": "Q",
         "koKR": "Q",
         "plPL": "Q",
         "ptBR": "Q",
@@ -7131,6 +7249,7 @@
         "esES": "Guardia inquebrantable",
         "esMX": "Guardia implacable",
         "frFR": "Garde inflexible",
+        "itIT": "Guardia Inflessibile",
         "koKR": "불굴의 수비",
         "plPL": "Niezachwiana Garda",
         "ptBR": "Guarda Implacável",
@@ -7165,6 +7284,11 @@
          "Garde inflexible de |cffffcc00niveau 1|r",
          "Garde inflexible de |cffffcc00niveau 2|r",
          "Garde inflexible de |cffffcc00niveau 3|r"
+        ],
+        "itIT": [
+         "Guardia Inflessibile - [|cffffcc00Livello 1|r]",
+         "Guardia Inflessibile - [|cffffcc00Livello 2|r]",
+         "Guardia Inflessibile - [|cffffcc00Livello 3|r]"
         ],
         "koKR": [
          "불굴의 수비 - [|cffffcc001레벨|r]",
@@ -7217,6 +7341,11 @@
          "Adopte une posture défensive, réduisant les dégâts subis de <AHbd,DataA2> % et la vitesse de déplacement de <AHbd,DataB2> %. Pendant cette durée, si Garek subit des dégâts, il reçoit <AHbd,DataC2> % de vitesse d’attaque pendant <AHbd,DataD2> secondes. |nDure <AHbd,Dur2> secondes.",
          "Adopte une posture défensive, réduisant les dégâts subis de <AHbd,DataA3> % et la vitesse de déplacement de <AHbd,DataB3> %. Pendant cette durée, si Garek subit des dégâts, il reçoit <AHbd,DataC3> % de vitesse d’attaque pendant <AHbd,DataD3> secondes. |nDure <AHbd,Dur3> secondes."
         ],
+        "itIT": [
+         "Assume una postura difensiva, riducendo i danni subiti del <AHbd,DataA1>% e la velocità di movimento del <AHbd,DataB1>%. Durante l'effetto, se Garek subisce danni, ottiene il <AHbd,DataC1>% di velocità d'attacco per <AHbd,DataD1> s. |nDura <AHbd,Dur1> s.",
+         "Assume una postura difensiva, riducendo i danni subiti del <AHbd,DataA2>% e la velocità di movimento del <AHbd,DataB2>%. Durante l'effetto, se Garek subisce danni, ottiene il <AHbd,DataC2>% di velocità d'attacco per <AHbd,DataD2> s. |nDura <AHbd,Dur2> s.",
+         "Assume una postura difensiva, riducendo i danni subiti del <AHbd,DataA3>% e la velocità di movimento del <AHbd,DataB3>%. Durante l'effetto, se Garek subisce danni, ottiene il <AHbd,DataC3>% di velocità d'attacco per <AHbd,DataD3> s. |nDura <AHbd,Dur3> s."
+        ],
         "koKR": [
          "방어 태세에 들어갑니다. 받는 피해가 <AHbd,DataA1>%, 이동 속도가 <AHbd,DataB1>% 감소합니다. 이 기간 동안 가렉이 피해를 받으면 <AHbd,DataD1>초 동안 공격 속도가 <AHbd,DataC1>% 증가합니다. |n<AHbd,Dur1>초 동안 지속됩니다.",
          "방어 태세에 들어갑니다. 받는 피해가 <AHbd,DataA2>%, 이동 속도가 <AHbd,DataB2>% 감소합니다. 이 기간 동안 가렉이 피해를 받으면 <AHbd,DataD2>초 동안 공격 속도가 <AHbd,DataC2>% 증가합니다. |n<AHbd,Dur2>초 동안 지속됩니다.",
@@ -7248,6 +7377,7 @@
         "esES": "W",
         "esMX": "W",
         "frFR": "W",
+        "itIT": "W",
         "koKR": "W",
         "plPL": "W",
         "ptBR": "W",
@@ -7263,6 +7393,7 @@
         "esES": "Aprender Guardia inquebrantable - [|cffffcc00Nivel %d|r]",
         "esMX": "Aprender Guardia implacable - [|cffffcc00Nivel %d|r]",
         "frFR": "Apprendre Garde inflexible de |cffffcc00niveau %d|r",
+        "itIT": "Apprendi Guardia Inflessibile - [|cffffcc00Livello %d|r]",
         "koKR": "불굴의 수비 배우기 - [|cffffcc00%d레벨|r]",
         "plPL": "Nauka Niezachwianej Gardy – [|cffffcc00poziom %d|r]",
         "ptBR": "Aprender Guarda Implacável - [|cffffcc00Nível %d|r]",
@@ -7278,6 +7409,7 @@
         "esES": "Recibe menos daño a cambio de una reducción de la velocidad de movimiento. El daño recibido aumenta la velocidad de ataque. |n|n|cffffcc00Nivel 1|r - <AHbd,DataA1>% menos de daño, <AHbd,DataB1>% menos de velocidad de movimiento, <AHbd,DataC1>% de velocidad de ataque durante <AHbd,DataD1> s. Dura <AHbd,Dur1> s. |n|cffffcc00Nivel 2|r - <AHbd,DataA2>% menos de daño, <AHbd,DataB2>% menos de velocidad de movimiento, <AHbd,DataC2>% de velocidad de ataque durante <AHbd,DataD2> s. Dura <AHbd,Dur2> s. |n|cffffcc00Nivel 3|r - <AHbd,DataA3>% menos de daño, <AHbd,DataB3>% menos de velocidad de movimiento, <AHbd,DataC3>% de velocidad de ataque durante <AHbd,DataD3> s. Dura <AHbd,Dur3> s.",
         "esMX": "Recibe menos daño a cambio de velocidad de movimiento. Recibir daño otorga más velocidad de ataque. |n|n|cffffcc00Nivel 1|r - <AHbd,DataA1>% menos de daño, <AHbd,DataB1>% menos de velocidad de movimiento, <AHbd,DataC1>% de velocidad de ataque durante <AHbd,DataD1> segundos. Dura <AHbd,Dur1> segundos. |n|cffffcc00Nivel 2|r - <AHbd,DataA2>% menos de daño, <AHbd,DataB2>% menos de velocidad de movimiento, <AHbd,DataC2>% de velocidad de ataque durante <AHbd,DataD2> segundos. Dura <AHbd,Dur2> segundos. |n|cffffcc00Nivel 3|r - <AHbd,DataA3>% menos de daño, <AHbd,DataB3>% menos de velocidad de movimiento, <AHbd,DataC3>% de velocidad de ataque durante <AHbd,DataD3> segundos. Dura <AHbd,Dur3> segundos.",
         "frFR": "Réduit les dégâts subis au détriment de la vitesse de déplacement. Les dégâts subis augmentent la vitesse d’attaque. |n|n|cffffcc00Niveau 1 :|r <AHbd,DataA1> % de réduction des dégâts subis, <AHbd,DataB1> % de réduction de la vitesse de déplacement, <AHbd,DataC1> % de vitesse d’attaque pendant <AHbd,DataD1> secondes. Dure <AHbd,Dur1> secondes. |n|cffffcc00Niveau 2 :|r <AHbd,DataA2> % de réduction des dégâts subis, <AHbd,DataB2> % de réduction de la vitesse de déplacement, <AHbd,DataC2> % de vitesse d’attaque pendant <AHbd,DataD2> secondes. Dure <AHbd,Dur2> secondes. |n|cffffcc00Niveau 3 :|r <AHbd,DataA3> % de réduction des dégâts subis, <AHbd,DataB3> % de réduction de la vitesse de déplacement, <AHbd,DataC3> % de vitesse d’attaque pendant <AHbd,DataD3> secondes. Dure <AHbd,Dur3> secondes.",
+        "itIT": "Subisce danni ridotti e riduce la propria velocità di movimento. Subire danni aumenta la velocità d'attacco.|n|n|cffffcc00Livello 1|r - <AHbd,DataA1>% di riduzione dei danni, <AHbd,DataB1>% di riduzione della velocità di movimento, <AHbd,DataC1>% di velocità d'attacco per <AHbd,DataD1> s. Dura <AHbd,Dur1> s.|n|cffffcc00Livello 2|r - <AHbd,DataA2>% di riduzione dei danni, <AHbd,DataB2>% di riduzione della velocità di movimento, <AHbd,DataC2>% di velocità d'attacco per <AHbd,DataD2> s. Dura <AHbd,Dur2> s.|n|cffffcc00Livello 3|r - <AHbd,DataA3>% di riduzione dei danni, <AHbd,DataB3>% di riduzione della velocità di movimento, <AHbd,DataC3>% di velocità d'attacco per <AHbd,DataD3> s. Dura <AHbd,Dur3> s.",
         "koKR": "받는 피해가 감소하지만 이동 속도도 감소합니다. 피해를 받으면 공격 속도가 증가합니다. |n|n|cffffcc001레벨|r - 받는 피해가 <AHbd,DataA1>%, 이동 속도가 <AHbd,DataB1>% 감소합니다. <AHbd,DataD1>초 동안 공격 속도가 <AHbd,DataC1>% 증가합니다. <AHbd,Dur1>초 동안 지속됩니다. |n|cffffcc002레벨|r - 받는 피해가 <AHbd,DataA2>%, 이동 속도가 <AHbd,DataB2>% 감소합니다. <AHbd,DataD2>초 동안 공격 속도가 <AHbd,DataC2>% 증가합니다. <AHbd,Dur2>초 동안 지속됩니다. |n|cffffcc003레벨|r - 받는 피해가 <AHbd,DataA3>%, 이동 속도가 <AHbd,DataB3>% 감소합니다. <AHbd,DataD3>초 동안 공격 속도가 <AHbd,DataC3>% 증가합니다. <AHbd,Dur3>초 동안 지속됩니다.",
         "plPL": "Odnosi zmniejszone obrażenia kosztem szybkości ruchu. Odnoszenie obrażeń zwiększa szybkość ataku.|n|n|cffffcc00Poziom 1|r – obrażenia zmniejszone o <AHbd,DataA1>%, szybkość ruchu zmniejszona o <AHbd,DataB1>%, <AHbd,DataC1>% do szybkości ataku na <AHbd,DataD1> sek. Czas działania: <AHbd,Dur1> sek.|n|cffffcc00Poziom 2|r – obrażenia zmniejszone o <AHbd,DataA2>%, szybkość ruchu zmniejszona o <AHbd,DataB2>%, <AHbd,DataC2>% do szybkości ataku na <AHbd,DataD2> sek. Czas działania: <AHbd,Dur2> sek.|n|cffffcc00Poziom 3|r – obrażenia zmniejszone o <AHbd,DataA3>%, szybkość ruchu zmniejszona o <AHbd,DataB3>%, <AHbd,DataC3>% do szybkości ataku na <AHbd,DataD3> sek. Czas działania: <AHbd,Dur3> sek.",
         "ptBR": "Recebe dano reduzido em troca de velocidade de movimento. Receber dano concede taxa de ataque aumentada. |n|n|cffffcc00Nível 1|r - <AHbd,DataA1>% de dano reduzido, <AHbd,DataB1>% de velocidade de movimento reduzida, <AHbd,DataC1>% de taxa de ataque por <AHbd,DataD1> segundos. Dura <AHbd,Dur1> segundos. |n|cffffcc00Nível 2|r - <AHbd,DataA2>% de dano reduzido, <AHbd,DataB2>% de velocidade de movimento reduzida, <AHbd,DataC2>% de taxa de ataque por <AHbd,DataD2> segundos. Dura <AHbd,Dur2> segundos. |n|cffffcc00Nível 3|r - <AHbd,DataA3>% de dano reduzido, <AHbd,DataB3>% de velocidade de movimento reduzida, <AHbd,DataC3>% de taxa de ataque por <AHbd,DataD3> segundos. Dura <AHbd,Dur3> segundos.",
@@ -7293,6 +7425,7 @@
         "esES": "W",
         "esMX": "W",
         "frFR": "W",
+        "itIT": "W",
         "koKR": "W",
         "plPL": "W",
         "ptBR": "W",
@@ -7359,6 +7492,9 @@
         "frFR": [
          "Garde inflexible"
         ],
+        "itIT": [
+         "Guardia Inflessibile"
+        ],
         "koKR": [
          "불굴의 수비"
         ],
@@ -7388,6 +7524,9 @@
         ],
         "frFR": [
          "Cette unité a adopté une posture défensive. Elle subit des dégâts réduits, au détriment de sa vitesse de déplacement."
+        ],
+        "itIT": [
+         "Questa unità ha assunto una postura difensiva, subisce danni ridotti e ha velocità di movimento ridotta."
         ],
         "koKR": [
          "방어 태세를 취해, 이동 속도가 감소하지만 받는 피해도 감소합니다."
@@ -7432,6 +7571,9 @@
         "frFR": [
          "Bonus de Garde inflexible"
         ],
+        "itIT": [
+         "Bonus Guardia Inflessibile"
+        ],
         "koKR": [
          "불굴의 수비 보너스"
         ],
@@ -7464,6 +7606,9 @@
         ],
         "frFR": [
          "Cette unité a été touchée en posture défensive. Sa vitesse d’attaque est augmentée."
+        ],
+        "itIT": [
+         "Questa unità è stata colpita mentre aveva assunto una postura difensiva e ora ha velocità d'attacco aggiuntiva."
         ],
         "koKR": [
          "방어 태세 중 공격을 받았습니다. 공격 속도가 증가합니다."
@@ -7498,6 +7643,7 @@
         "esES": "Carga audaz",
         "esMX": "Embestida valerosa",
         "frFR": "Charge vaillante",
+        "itIT": "Carica Valorosa",
         "koKR": "용맹한 돌진",
         "plPL": "Waleczna Szarża",
         "ptBR": "Avanço Valente",
@@ -7532,6 +7678,11 @@
          "Charge vaillante de |cffffcc00niveau 1|r",
          "Charge vaillante de |cffffcc00niveau 2|r",
          "Charge vaillante de |cffffcc00niveau 3|r"
+        ],
+        "itIT": [
+         "Carica Valorosa - [|cffffcc00Livello 1|r]",
+         "Carica Valorosa - [|cffffcc00Livello 2|r]",
+         "Carica Valorosa - [|cffffcc00Livello 3|r]"
         ],
         "koKR": [
          "용맹한 돌진 - [|cffffcc001레벨|r]",
@@ -7584,6 +7735,11 @@
          "Frappe avec célérité l’endroit ciblé, ce qui inflige <AHch,DataB2> points de dégâts aux unités ennemies sur la trajectoire et les étourdit pendant <AHch,Dur2> secondes.",
          "Frappe avec célérité l’endroit ciblé, ce qui inflige <AHch,DataB3> points de dégâts aux unités ennemies sur la trajectoire et les étourdit pendant <AHch,Dur3> secondes."
         ],
+        "itIT": [
+         "Scatta verso un punto bersaglio, infliggendo <AHch,DataB1> danni alle unità nemiche colpite lungo la traiettoria e stordendole per <AHch,Dur1> s.",
+         "Scatta verso un punto bersaglio, infliggendo <AHch,DataB2> danni alle unità nemiche colpite lungo la traiettoria e stordendole per <AHch,Dur2> s.",
+         "Scatta verso un punto bersaglio, infliggendo <AHch,DataB3> danni alle unità nemiche colpite lungo la traiettoria e stordendole per <AHch,Dur3> s."
+        ],
         "koKR": [
          "대상 지점으로 질주해 경로상의 적 유닛에게 <AHch,DataB1> 피해를 주고 <AHch,Dur1>초 동안 기절시킵니다.",
          "대상 지점으로 질주해 경로상의 적 유닛에게 <AHch,DataB2> 피해를 주고 <AHch,Dur2>초 동안 기절시킵니다.",
@@ -7615,6 +7771,7 @@
         "esES": "E",
         "esMX": "E",
         "frFR": "E",
+        "itIT": "E",
         "koKR": "E",
         "plPL": "E",
         "ptBR": "E",
@@ -7630,6 +7787,7 @@
         "esES": "Aprender Carga audaz - [|cffffcc00Nivel %d|r]",
         "esMX": "Aprender Embestida valerosa - [|cffffcc00Nivel %d|r]",
         "frFR": "Apprendre Charge vaillante de |cffffcc00niveau %d|r",
+        "itIT": "Apprendi Carica Valorosa - [|cffffcc00Livello %d|r]",
         "koKR": "용맹한 돌진 배우기 - [|cffffcc00%d레벨|r]",
         "plPL": "Nauka Walecznej Szarży – [|cffffcc00poziom %d|r]",
         "ptBR": "Aprender Avanço Valente - [|cffffcc00Nível %d|r]",
@@ -7645,6 +7803,7 @@
         "esES": "Se impulsa hacia un punto seleccionado y, al hacerlo, aturde e inflige daño a las unidades enemigas cercanas. |n|n|cffffcc00Nivel 1|r: <AHch,DataB1> p. de daño, <AHch,Dur1> s de aturdimiento. |n|cffffcc00Nivel 2|r: <AHch,DataB2> p. de daño, <AHch,Dur2> s de aturdimiento. |n|cffffcc00Nivel 3|r: <AHch,DataB3> p. de daño, <AHch,Dur3> s de aturdimiento.",
         "esMX": "Arremete hacia una ubicación objetivo, lo que inflige daño y aturde a las unidades enemigas.|n|n|cffffcc00Nivel 1|r - <AHch,DataB1> de daño, <AHch,Dur1> segundos de aturdimiento. |n|cffffcc00Nivel 2|r - <AHch,DataB2> de daño, <AHch,Dur2> segundos de aturdimiento. |n|cffffcc00Nivel 3|r - <AHch,DataB3> de daño, <AHch,Dur3> segundos de aturdimiento.",
         "frFR": "Frappe avec célérité l’endroit ciblé, ce qui inflige des dégâts et étourdit les unités ennemies.|n|n|cffffcc00Niveau 1 :|r <AHch,DataB1> points de dégâts, <AHch,Dur1> secondes d’étourdissement. |n|cffffcc00Niveau 2 :|r <AHch,DataB2> points de dégâts, <AHch,Dur2> secondes d’étourdissement. |n|cffffcc00Niveau 3 :|r <AHch,DataB3> points de dégâts, <AHch,Dur3> secondes d’étourdissement.",
+        "itIT": "Scatta verso un punto bersaglio, infliggendo danni e stordendo le unità nemiche.|n|n|cffffcc00Livello 1|r - <AHch,DataB1> danni, <AHch,Dur1> s di stordimento.|n|cffffcc00Livello 2|r - <AHch,DataB2> danni, <AHch,Dur2> s di stordimento.|n|cffffcc00Livello 3|r - <AHch,DataB3> danni, <AHch,Dur3> s di stordimento.",
         "koKR": "대상 지점으로 질주해 피해를 주고 적 유닛을 기절시킵니다.|n|n|cffffcc001레벨|r - <AHch,DataB1> 피해를 주고 <AHch,Dur1>초 동안 기절시킵니다. |n|cffffcc002레벨|r - <AHch,DataB2> 피해를 주고 <AHch,Dur2>초 동안 기절시킵니다. |n|cffffcc003레벨|r - <AHch,DataB3> 피해를 주고 <AHch,Dur3>초 동안 기절시킵니다.",
         "plPL": "Pędzi do celu, zadaje obrażenia i ogłusza wrogie jednostki.|n|n|cffffcc00Poziom 1|r – <AHch,DataB1> pkt. obrażeń, ogłusza na <AHch,Dur1> sek. |n|cffffcc00Poziom 2|r – <AHch,DataB2> pkt. obrażeń, ogłusza na <AHch,Dur2> sek. |n|cffffcc00Poziom 3|r – <AHch,DataB3> pkt. obrażeń, ogłusza na <AHch,Dur3> sek.",
         "ptBR": "Avança na direção de um ponto selecionado, causando dano e atordoamento as unidades inimigas.|n|n|cffffcc00Nível 1|r - <AHch,DataB1> de dano, <AHch,Dur1> segundos de atordoamento. |n|cffffcc00Nível 2|r - <AHch,DataB2> de dano, <AHch,Dur2> segundos de atordoamento. |n|cffffcc00Nível 3|r - <AHch,DataB3> de dano, <AHch,Dur3> segundos de atordoamento.",
@@ -7660,6 +7819,7 @@
         "esES": "E",
         "esMX": "E",
         "frFR": "E",
+        "itIT": "E",
         "koKR": "E",
         "plPL": "E",
         "ptBR": "E",
@@ -7726,6 +7886,9 @@
         "frFR": [
          "Charge vaillante"
         ],
+        "itIT": [
+         "Carica Valorosa"
+        ],
         "koKR": [
          "용맹한 돌진"
         ],
@@ -7758,6 +7921,9 @@
         ],
         "frFR": [
          "Cette unité bénéficie d’une augmentation de sa chance de coup critique."
+        ],
+        "itIT": [
+         "Questa unità ha probabilità di critico aggiuntiva."
         ],
         "koKR": [
          "치명타 확률이 증가합니다."
@@ -7792,6 +7958,7 @@
         "esES": "Grito de guerra",
         "esMX": "Grito de guerra",
         "frFR": "Cri de guerre",
+        "itIT": "Urlo di Guerra",
         "koKR": "전투의 외침",
         "plPL": "Okrzyk Bojowy",
         "ptBR": "Grito de Guerra",
@@ -7816,6 +7983,9 @@
         ],
         "frFR": [
          "Cri de guerre"
+        ],
+        "itIT": [
+         "Urlo di Guerra"
         ],
         "koKR": [
          "전투의 외침"
@@ -7850,6 +8020,9 @@
         "frFR": [
          "Garek pousse un cri de guerre provocateur, ce qui confère à ses attaques <AGca,DataA1,%> % de dégâts de zone, <AGls,DataA1,%> % de Vol de vie et <AGsv,DataA1,%> % de Vampirisme technique. |nDure <AHwc,Dur1> s."
         ],
+        "itIT": [
+         "Garek emette un grido di battaglia sprezzante, fornendo ai propri attacchi il <AGca,DataA1,%>% di danni da fendente, il <AGls,DataA1,%>% di ritorno vitale e il <AGsv,DataA1,%>% di vampirismo delle abilità.|nDura <AHwc,Dur1> s."
+        ],
         "koKR": [
          "가렉이 저항의 전투 함성을 내질러, 공격에 <AGca,DataA1,%>%의 베어내기 피해, <AGls,DataA1,%>% 생명력 흡수, <AGsv,DataA1,%>% 능력 흡혈을 부여합니다. |n<AHwc,Dur1>초 동안 지속됩니다."
         ],
@@ -7873,6 +8046,7 @@
         "esES": "R",
         "esMX": "R",
         "frFR": "R",
+        "itIT": "R",
         "koKR": "R",
         "plPL": "R",
         "ptBR": "R",
@@ -7888,6 +8062,7 @@
         "esES": "Aprender Grito de guerra",
         "esMX": "Aprender Grito de guerra",
         "frFR": "Apprendre Cri de guerre",
+        "itIT": "Apprendi Urlo di Guerra",
         "koKR": "전투의 외침 배우기",
         "plPL": "Nauka Okrzyku Bojowego",
         "ptBR": "Aprender Grito de Guerra",
@@ -7903,6 +8078,7 @@
         "esES": "Garek lanza un grito de batalla desafiante que otorga a sus ataques un <AGca,DataA1,%>% de daño de rajadura, un <AGls,DataA1,%>% de robo de vida y un <AGsv,DataA1,%>% de succión de habilidades. |nDura <AHwc,Dur1> s.",
         "esMX": "Garek emite un grito de batalla desafiante, lo que le otorga a sus ataques un <AGca,DataA1,%>% de daño de hendidura, un <AGls,DataA1,%>% de Robavida y un <AGsv,DataA1,%>% de vampirismo de habilidad. |nDura <AHwc,Dur1> segundos.",
         "frFR": "Garek pousse un cri de guerre provocateur, ce qui confère à ses attaques <AGca,DataA1,%> % de dégâts de zone, <AGls,DataA1,%> % de Vol de vie et <AGsv,DataA1,%> % de Vampirisme technique. |nDure <AHwc,Dur1> s.",
+        "itIT": "Garek emette un grido di battaglia sprezzante, fornendo ai propri attacchi il <AGca,DataA1,%>% di danni da fendente, il <AGls,DataA1,%>% di ritorno vitale e il <AGsv,DataA1,%>% di vampirismo delle abilità.|nDura <AHwc,Dur1> s.",
         "koKR": "가렉이 저항의 전투 함성을 내질러, 공격에 <AGca,DataA1,%>%의 베어내기 피해, <AGls,DataA1,%>% 생명력 흡수, <AGsv,DataA1,%>% 능력 흡혈을 부여합니다. |n<AHwc,Dur1>초 동안 지속됩니다.",
         "plPL": "Garek wydaje z siebie buntowniczy okrzyk bojowy, dzięki któremu jego ataki zadają <AGca,DataA1,%>% obrażeń od rozpłatania, mają <AGls,DataA1,%>% kradzieży życia oraz <AGsv,DataA1,%>% wampiryzmu zdolności. |nCzas działania: <AHwc,Dur1> sek.",
         "ptBR": "Garek solta um grito de guerra desafiador, concedendo aos seus ataques <AGca,DataA1,%>% de dano de Cutilada, <AGls,DataA1,%>% de Roubar Vida e <AGsv,DataA1,%>% de Vampirismo de Habilidade. |nDura <AHwc,Dur1> segundos.",
@@ -7918,6 +8094,7 @@
         "esES": "R",
         "esMX": "R",
         "frFR": "R",
+        "itIT": "R",
         "koKR": "R",
         "plPL": "R",
         "ptBR": "R",
@@ -7969,6 +8146,9 @@
         "frFR": [
          "Cri de guerre"
         ],
+        "itIT": [
+         "Urlo di Guerra"
+        ],
         "koKR": [
          "전투의 외침"
         ],
@@ -8001,6 +8181,9 @@
         ],
         "frFR": [
          "Cette unité est furieuse !"
+        ],
+        "itIT": [
+         "Questa unità è sotto gli effetti di furia!"
         ],
         "koKR": [
          "분노에 빠졌습니다!"
@@ -8035,6 +8218,7 @@
         "esES": "Rajadura de Grito de guerra",
         "esMX": "Hendidura de Grito de guerra",
         "frFR": "Dégâts de zone de Cri de guerre",
+        "itIT": "Urlo di Guerra Fendente",
         "koKR": "전투의 외침 베어내기",
         "plPL": "Okrzyk Bojowy – rozpłatanie",
         "ptBR": "Grito de Guerra - Cutilada",
@@ -8067,6 +8251,7 @@
         "esES": "Robo de vida de Grito de guerra",
         "esMX": "Robavida de Grito de guerra",
         "frFR": "Vol de vie de Cri de guerre",
+        "itIT": "Urlo di Guerra Ritorno Vitale",
         "koKR": "전투의 외침 생명력 흡수",
         "plPL": "Okrzyk Bojowy – kradzież życia",
         "ptBR": "Grito de Guerra - Roubar Vida",
@@ -8098,6 +8283,7 @@
         "esES": "Succión de habilidades de Grito de guerra",
         "esMX": "Vampirismo de habilidad de Grito de guerra",
         "frFR": "Vampirisme technique de Cri de guerre",
+        "itIT": "Urlo di Guerra Vampirismo delle Abilità",
         "koKR": "전투의 외침 능력 흡혈",
         "plPL": "Okrzyk Bojowy – wampiryzm zdolności",
         "ptBR": "Grito de Guerra - Vampirismo de Habilidade",
@@ -8137,6 +8323,7 @@
         "esES": "Clérigo",
         "esMX": "Clérigo",
         "frFR": "Clerc",
+        "itIT": "Chierico",
         "koKR": "성직자",
         "plPL": "Kleryk",
         "ptBR": "Clérigo",
@@ -8152,6 +8339,7 @@
         "esES": "C",
         "esMX": "C",
         "frFR": "C",
+        "itIT": "C",
         "koKR": "C",
         "plPL": "C",
         "ptBR": "C",
@@ -8167,6 +8355,7 @@
         "esES": "Ilastar",
         "esMX": "Ilastar",
         "frFR": "Ilastar",
+        "itIT": "Ilastar",
         "koKR": "일라스타",
         "plPL": "Ilastar",
         "ptBR": "Ilastar",
@@ -8182,6 +8371,7 @@
         "esES": "Revivir al clérigo",
         "esMX": "Revivir Clérigo",
         "frFR": "Ressusciter le Clerc",
+        "itIT": "Resuscita Chierico",
         "koKR": "성직자 부활",
         "plPL": "Ożywienie Kleryka",
         "ptBR": "Reviver Clérigo",
@@ -8197,6 +8387,7 @@
         "esES": "Revivir al clérigo",
         "esMX": "Revivir Clérigo",
         "frFR": "Ressusciter le Clerc",
+        "itIT": "Resuscita Chierico",
         "koKR": "성직자 부활",
         "plPL": "Ożywienie Kleryka",
         "ptBR": "Reviver Clérigo",
@@ -8222,6 +8413,7 @@
         "esES": "Aura sagrada",
         "esMX": "Aura sagrada",
         "frFR": "Aura consacrée",
+        "itIT": "Aura Santa",
         "koKR": "신성한 오라",
         "plPL": "Święta Aura",
         "ptBR": "Aura Sagrada",
@@ -8256,6 +8448,11 @@
          "Aura consacrée de |cffffcc00niveau 1|r",
          "Aura consacrée de |cffffcc00niveau 2|r",
          "Aura consacrée de |cffffcc00niveau 3|r"
+        ],
+        "itIT": [
+         "Aura Santa - [|cffffcc00Livello 1|r]",
+         "Aura Santa - [|cffffcc00Livello 2|r]",
+         "Aura Santa - [|cffffcc00Livello 3|r]"
         ],
         "koKR": [
          "신성한 오라 - [|cffffcc001레벨|r]",
@@ -8308,6 +8505,11 @@
          "Confère aux unités alliées proches <AHas,DataA2,%> % de résistance magique et une augmentation de <AHas,DataB2> % des soins reçus.",
          "Confère aux unités alliées proches <AHas,DataA3,%> % de résistance magique et une augmentation de <AHas,DataB3> % des soins reçus."
         ],
+        "itIT": [
+         "Aumenta la resistenza alla magia delle unità alleate vicine del <AHas,DataA1,%>% e le cure che ricevono del <AHas,DataB1>%.",
+         "Aumenta la resistenza alla magia delle unità alleate vicine del <AHas,DataA2,%>% e le cure che ricevono del <AHas,DataB2>%.",
+         "Aumenta la resistenza alla magia delle unità alleate vicine del <AHas,DataA3,%>% e le cure che ricevono del <AHas,DataB3>%."
+        ],
         "koKR": [
          "주위 아군 유닛의 마법 저항력을 <AHas,DataA1,%>%, 받는 치유량을 <AHas,DataB1>% 증가시킵니다.",
          "주위 아군 유닛의 마법 저항력을 <AHas,DataA2,%>%, 받는 치유량을 <AHas,DataB2>% 증가시킵니다.",
@@ -8339,6 +8541,7 @@
         "esES": "E",
         "esMX": "E",
         "frFR": "E",
+        "itIT": "E",
         "koKR": "E",
         "plPL": "E",
         "ptBR": "E",
@@ -8354,6 +8557,7 @@
         "esES": "Aprender Aura sagrada - [|cffffcc00Nivel %d|r]",
         "esMX": "Aprender Aura sagrada - [|cffffcc00Nivel %d|r]",
         "frFR": "Apprendre Aura consacrée de |cffffcc00niveau %d|r",
+        "itIT": "Apprendi Aura Santa - [|cffffcc00Livello %d|r]",
         "koKR": "신성한 오라 배우기 - [|cffffcc00%d레벨|r]",
         "plPL": "Nauka Świętej Aury – [|cffffcc00poziom %d|r]",
         "ptBR": "Aprender Aura Sagrada - [|cffffcc00Nível %d|r]",
@@ -8369,6 +8573,7 @@
         "esES": "Otorga más resistencia a la magia y aumenta la sanación recibida por las unidades amistosas cercanas. |n|n|cffffcc00Nivel 1|r - <AHas,DataA1,%>% de resistencia a la magia, <AHas,DataB1>% más de sanación recibida. |n|cffffcc00Nivel 2|r - <AHas,DataA2,%>% de resistencia a la magia, <AHas,DataB2>% más de sanación recibida. |n|cffffcc00Nivel 3|r - <AHas,DataA3,%>% de resistencia a la magia, <AHas,DataB3>% más de sanación recibida.",
         "esMX": "Otorga más resistencia a la magia y más sanación recibida de las unidades aliadas cercanas. |n|n|cffffcc00Nivel 1|r - <AHas,DataA1,%>% de resistencia a la magia, <AHas,DataB1>% más de sanación recibida. |n|cffffcc00Nivel 2|r - <AHas,DataA2,%>% de resistencia a la magia, <AHas,DataB2>% más de sanación recibida. |n|cffffcc00Nivel 3|r - <AHas,DataA3,%>% de resistencia a la magia, <AHas,DataB3>% más de sanación recibida.",
         "frFR": "Confère aux unités alliées proches de la résistance magique supplémentaire ainsi qu’une augmentation des soins reçus. |n|n|cffffcc00Niveau 1 :|r <AHas,DataA1,%> % de résistance magique, augmentation de <AHas,DataB1> % des soins reçus. |n|cffffcc00Niveau 2 :|r <AHas,DataA2,%> % de résistance magique, augmentation de <AHas,DataB2> % des soins reçus.|n|cffffcc00Niveau 3 :|r <AHas,DataA3,%> % de résistance magique, augmentation de <AHas,DataB3> % des soins reçus.",
+        "itIT": "Aumenta la resistenza alla magia e le cure ricevute dalle unità alleate vicine.|n|n|cffffcc00Livello 1|r - <AHas,DataA1,%>% di resistenza alla magia, <AHas,DataB1>% di cure aggiuntive ricevute. |n|cffffcc00Livello 2|r - <AHas,DataA2,%>% di resistenza alla magia, <AHas,DataB2>% di cure aggiuntive ricevute. |n|cffffcc00Livello 3|r - <AHas,DataA3,%>% di resistenza alla magia, <AHas,DataB3>% di cure aggiuntive ricevute.",
         "koKR": "주위 아군 유닛의 마법 저항력과 받는 치유량이 증가합니다. |n|n|cffffcc001레벨|r - 아군 마법 저항력이 <AHas,DataA1,%>%, 받는 치유량이 <AHas,DataB1>% 증가합니다. |n|cffffcc002레벨|r - 아군 마법 저항력이 <AHas,DataA2,%>%, 받는 치유량이 <AHas,DataB2>% 증가합니다. |n|cffffcc003레벨|r - 아군 마법 저항력이 <AHas,DataA3,%>%, 받는 치유량이 <AHas,DataB3>% 증가합니다.",
         "plPL": "Zapewnia pobliskim jednostkom sojuszniczym dodatkową odporność na magię oraz zwiększa skuteczność otrzymywanego przez nie leczenia.|n|n|cffffcc00Poziom 1|r – <AHas,DataA1,%>% odporności na magię, <AHas,DataB1>% premii do otrzymywanego leczenia.|n|cffffcc00Poziom 2|r – <AHas,DataA2,%>% odporności na magię, <AHas,DataB2>% premii do otrzymywanego leczenia.|n|cffffcc00Poziom 3|r – <AHas,DataA3,%>% odporności na magię, <AHas,DataB3>% premii do otrzymywanego leczenia.",
         "ptBR": "Concede Resistência à Magia adicional e aumenta a cura recebida por unidades aliadas próximas. |n|n|cffffcc00Nível 1|r - <AHas,DataA1,%>% de Resistência à Magia, <AHas,DataB1>% de cura aumentada recebida. |n|cffffcc00Nível 2|r - <AHas,DataA2,%>% de Resistência à Magia, <AHas,DataB2>% de cura aumentada recebida. |n|cffffcc00Nível 3|r - <AHas,DataA3,%>% de Resistência à Magia, <AHas,DataB3>% de cura aumentada recebida.",
@@ -8384,6 +8589,7 @@
         "esES": "E",
         "esMX": "E",
         "frFR": "E",
+        "itIT": "E",
         "koKR": "E",
         "plPL": "E",
         "ptBR": "E",
@@ -8472,6 +8678,9 @@
         "frFR": [
          "Aura consacrée"
         ],
+        "itIT": [
+         "Aura Santa"
+        ],
         "koKR": [
          "신성한 오라"
         ],
@@ -8504,6 +8713,9 @@
         ],
         "frFR": [
          "Cette unité bénéficie d’une augmentation de la résistance magique et reçoit davantage de soins."
+        ],
+        "itIT": [
+         "Questa unità ha una resistenza alla magia aumentata e riceve cure superiori."
         ],
         "koKR": [
          "마법 저항력이 증가하고 받는 치유량이 증가합니다."
@@ -8538,6 +8750,9 @@
         "frFR": [
          "(Unité alliée)"
         ],
+        "itIT": [
+         "(Amichevole)"
+        ],
         "koKR": [
          "(Friendly)"
         ],
@@ -8571,6 +8786,7 @@
         "esES": "Piedad de la Luz",
         "esMX": "Piedad de la Luz",
         "frFR": "Miséricorde de la Lumière",
+        "itIT": "Misericordia della Luce",
         "koKR": "빛의 자비",
         "plPL": "Łaska Światłości",
         "ptBR": "Misericórdia da Luz",
@@ -8605,6 +8821,11 @@
          "Miséricorde de la Lumière de |cffffcc00niveau 1|r",
          "Miséricorde de la Lumière de |cffffcc00niveau 2|r",
          "Miséricorde de la Lumière de |cffffcc00niveau 3|r"
+        ],
+        "itIT": [
+         "Misericordia della Luce - [|cffffcc00Livello 1|r]",
+         "Misericordia della Luce - [|cffffcc00Livello 2|r]",
+         "Misericordia della Luce - [|cffffcc00Livello 3|r]"
         ],
         "koKR": [
          "빛의 자비 - [|cffffcc001레벨|r]",
@@ -8657,6 +8878,11 @@
          "Invoque des flammes sacrées dans une zone ciblée. Les unités vivantes alliées récupèrent <AHsf,DataD2> points de vie, tandis que les unités mortes-vivantes ennemies subissent <AHsf,DataA2> points de dégâts par seconde pendant <AHsf,Dur2> secondes.",
          "Invoque des flammes sacrées dans une zone ciblée. Les unités vivantes alliées récupèrent <AHsf,DataD3> points de vie, tandis que les unités mortes-vivantes ennemies subissent <AHsf,DataA3> points de dégâts par seconde pendant <AHsf,Dur3> secondes."
         ],
+        "itIT": [
+         "Evoca fuoco sacro su un'area bersaglio. Cura le unità viventi alleate di <AHsf,DataD1>, mentre le unità Non Morte nemiche subiscono <AHsf,DataA1> danni ogni secondo in <AHsf,Dur1> s.",
+         "Evoca fuoco sacro su un'area bersaglio. Cura le unità viventi alleate di <AHsf,DataD2>, mentre le unità Non Morte nemiche subiscono <AHsf,DataA2> danni ogni secondo in <AHsf,Dur2> s.",
+         "Evoca fuoco sacro su un'area bersaglio. Cura le unità viventi alleate di <AHsf,DataD3>, mentre le unità Non Morte nemiche subiscono <AHsf,DataA3> danni ogni secondo in <AHsf,Dur3> s."
+        ],
         "koKR": [
          "대상 범위에 성스러운 불꽃을 불러냅니다. 아군 생체 유닛은 생명력을 <AHsf,DataD1> 회복하고, 적 언데드 유닛은 <AHsf,Dur1>초에 걸쳐 초당 <AHsf,DataA1> 피해를 받습니다.",
          "대상 범위에 성스러운 불꽃을 불러냅니다. 아군 생체 유닛은 생명력을 <AHsf,DataD2> 회복하고, 적 언데드 유닛은 <AHsf,Dur2>초에 걸쳐 초당 <AHsf,DataA2> 피해를 받습니다.",
@@ -8688,6 +8914,7 @@
         "esES": "Q",
         "esMX": "Q",
         "frFR": "Q",
+        "itIT": "Q",
         "koKR": "Q",
         "plPL": "Q",
         "ptBR": "Q",
@@ -8703,6 +8930,7 @@
         "esES": "Aprender Piedad de la Luz - [|cffffcc00Nivel %d|r]",
         "esMX": "Aprender Piedad de la Luz - [|cffffcc00Nivel %d|r]",
         "frFR": "Apprendre Miséricorde de la Lumière de |cffffcc00niveau %d|r",
+        "itIT": "Apprendi Misericordia della Luce - [|cffffcc00Livello %d|r]",
         "koKR": "빛의 자비 배우기 - [|cffffcc00%d레벨|r]",
         "plPL": "Nauka Łaski Światłości – [|cffffcc00poziom %d|r]",
         "ptBR": "Aprender Misericórdia da Luz - [|cffffcc00Nível %d|r]",
@@ -8718,6 +8946,7 @@
         "esES": "Conjura un fuego sagrado en un área seleccionada que sana a las unidades vivas amistosas y quema a las unidades enemigas no-muertas. |n|n|cffffcc00Nivel 1|r - Sana <AHsf,DataD1> p. de vida e inflige <AHsf,DataA1> p. de daño por segundo durante <AHsf,Dur1> s. |n|cffffcc00Nivel 2|r - Sana <AHsf,DataD2> p. de vida e inflige <AHsf,DataA2> p. de daño por segundo durante <AHsf,Dur2> s. |n|cffffcc00Nivel 3|r - Sana <AHsf,DataD3> p. de vida e inflige <AHsf,DataA3> p. de daño por segundo durante <AHsf,Dur3> s.",
         "esMX": "Conjura fuego sagrado en un área objetivo, lo que sana a las unidades vivas aliadas y quema a las unidades no muertas enemigas. |n|n|cffffcc00Nivel 1|r - Restablece <AHsf,DataD1> de salud, inflige <AHsf,DataA1> de daño por segundo durante <AHsf,Dur1> segundos. |n|cffffcc00Nivel 2|r - Restablece <AHsf,DataD2> de salud, inflige <AHsf,DataA2> de daño por segundo durante <AHsf,Dur2> segundos. |n|cffffcc00Nivel 3|r - Restablece <AHsf,DataD3> de salud, inflige <AHsf,DataA3> de daño por segundo durante <AHsf,Dur3> segundos.",
         "frFR": "Invoque des flammes sacrées dans une zone ciblée, ce qui soigne les unités vivantes alliées et brûle les unités mortes-vivantes ennemies. |n|n|cffffcc00Niveau 1 :|r rend <AHsf,DataD1> points de vie, inflige <AHsf,DataA1> points de dégâts par seconde pendant <AHsf,Dur1> secondes. |n|cffffcc00Niveau 2 :|r rend <AHsf,DataD2> points de vie, inflige <AHsf,DataA2> points de dégâts par seconde pendant <AHsf,Dur2> secondes. |n|cffffcc00Niveau 3 :|r rend <AHsf,DataD3> points de vie, inflige <AHsf,DataA3> points de dégâts par seconde pendant <AHsf,Dur3> secondes.",
+        "itIT": "Evoca fuoco sacro su un'area bersaglio, curando le unità viventi alleate e bruciando le unità Non Morte nemiche.|n|n|cffffcc00Livello 1|r - Ripristina <AHsf,DataD1> salute, infligge <AHsf,DataA1> danni ogni secondo per <AHsf,Dur1> s.|n|cffffcc00Livello 2|r - Ripristina <AHsf,DataD2> salute, infligge <AHsf,DataA2> danni ogni secondo per <AHsf,Dur2> s. |n|cffffcc00Livello 3|r - Ripristina <AHsf,DataD3> salute, infligge <AHsf,DataA3> danni ogni secondo per <AHsf,Dur3> s.",
         "koKR": "대상 범위에 성스러운 불꽃을 불러내, 아군 생체 유닛을 치유하고 적 언데드 유닛을 불태웁니다. |n|n|cffffcc001레벨|r - 생명력을 <AHsf,DataD1> 치유하고, <AHsf,Dur1>초에 걸쳐 초당 <AHsf,DataA1>의 피해를 줍니다. |n|cffffcc002레벨|r - 생명력을 <AHsf,DataD2> 치유하고, <AHsf,Dur2>초에 걸쳐 초당 <AHsf,DataA2>의 피해를 줍니다. |n|cffffcc003레벨|r - 생명력을 <AHsf,DataD3> 치유하고, <AHsf,Dur3>초에 걸쳐 초당 <AHsf,DataA3>의 피해를 줍니다.",
         "plPL": "Przywołuje na wybrany obszar święty ogień, który uzdrawia pobliskie żywe sojusznicze jednostki i pali pobliskie nieumarłe wrogie jednostki. |n|n|cffffcc00Poziom 1|r – przywraca <AHsf,DataD1> pkt. zdrowia, zadaje <AHsf,DataA1> pkt. obrażeń na sekundę w ciągu <AHsf,Dur1> sek. |n|cffffcc00Poziom 2|r – przywraca <AHsf,DataD2> pkt. zdrowia, zadaje <AHsf,DataA2> pkt. obrażeń na sekundę w ciągu <AHsf,Dur2> sek. |n|cffffcc00Poziom 3|r – przywraca <AHsf,DataD3> pkt. zdrowia, zadaje <AHsf,DataA3> pkt. obrażeń na sekundę w ciągu <AHsf,Dur3> sek.",
         "ptBR": "Conjura fogo sagrado em uma área selecionada, curando unidades aliadas vivas e queimando unidades inimigas mortas-vivas. |n|n|cffffcc00Nível 1|r - Cura <AHsf,DataD1> pontos de vida, causa <AHsf,DataA1> de dano por segundo durante <AHsf,Dur1> segundos. |n|cffffcc00Nível 2|r - Cura <AHsf,DataD2> pontos de vida, causa <AHsf,DataA2> de dano por segundo durante <AHsf,Dur2> segundos. |n|cffffcc00Nível 3|r - Cura <AHsf,DataD3> pontos de vida, causa <AHsf,DataA3> de dano por segundo durante <AHsf,Dur3> segundos.",
@@ -8733,6 +8962,7 @@
         "esES": "Q",
         "esMX": "Q",
         "frFR": "Q",
+        "itIT": "Q",
         "koKR": "Q",
         "plPL": "Q",
         "ptBR": "Q",
@@ -8809,6 +9039,9 @@
         "frFR": [
          "Miséricorde de la Lumière"
         ],
+        "itIT": [
+         "Misericordia della Luce"
+        ],
         "koKR": [
          "빛의 자비"
         ],
@@ -8838,6 +9071,9 @@
         ],
         "frFR": [
          "Cette unité subit des dégâts toutes les secondes."
+        ],
+        "itIT": [
+         "Questa unità sta subendo danni ogni secondo."
         ],
         "koKR": [
          "매초 피해를 받고 있습니다."
@@ -8872,6 +9108,7 @@
         "esES": "Control mental",
         "esMX": "Control mental",
         "frFR": "Contrôle mental",
+        "itIT": "Controllo Mentale",
         "koKR": "정신 지배",
         "plPL": "Kontrola Umysłu",
         "ptBR": "Controle Mental",
@@ -8906,6 +9143,11 @@
          "Contrôle mental de |cffffcc00niveau 1|r",
          "Contrôle mental de |cffffcc00niveau 2|r",
          "Contrôle mental de |cffffcc00niveau 3|r"
+        ],
+        "itIT": [
+         "Controllo Mentale - [|cffffcc00Livello 1|r]",
+         "Controllo Mentale - [|cffffcc00Livello 2|r]",
+         "Controllo Mentale - [|cffffcc00Livello 3|r]"
         ],
         "koKR": [
          "정신 지배 - [|cffffcc001레벨|r]",
@@ -8958,6 +9200,11 @@
          "Permet de prendre le contrôle d’une unité ennemie ciblée pendant un certain temps. Contrôle mental ne peut pas être utilisé sur les unités héroïques ou les monstres de niveau supérieur à <AHmc,DataA2>. Permet de contrôler jusqu’à un maximum de <AHmc,DataC2> unités. |nDure <AHmc,Dur2> secondes.",
          "Permet de prendre le contrôle d’une unité ennemie ciblée pendant un certain temps. Contrôle mental ne peut pas être utilisé sur les unités héroïques ou les monstres de niveau supérieur à <AHmc,DataA3>. Permet de contrôler jusqu’à un maximum de <AHmc,DataC3> unités. |nDure <AHmc,Dur3> secondes."
         ],
+        "itIT": [
+         "Assume il controllo di un'unità nemica bersaglio per un certo lasso di tempo. Controllo Mentale non può essere usato sugli eroi o su mostri di livello superiore a <AHmc,DataA1>. Possono essere controllate al massimo <AHmc,DataC1> unità alla volta.|nDura <AHmc,Dur1> s.",
+         "Assume il controllo di un'unità nemica bersaglio per un certo lasso di tempo. Controllo Mentale non può essere usato sugli eroi o su mostri di livello superiore a <AHmc,DataA2>. Possono essere controllate al massimo <AHmc,DataC2> unità alla volta.|nDura <AHmc,Dur2> s.",
+         "Assume il controllo di un'unità nemica bersaglio per un certo lasso di tempo. Controllo Mentale non può essere usato sugli eroi o su mostri di livello superiore a <AHmc,DataA3>. Possono essere controllate al massimo <AHmc,DataC3> unità alla volta.|nDura <AHmc,Dur3> s."
+        ],
         "koKR": [
          "일정 시간 동안 대상 적 유닛을 조종합니다. 정신 지배는 영웅 또는 <AHmc,DataA1>레벨 이상의 괴물에게 사용할 수 없습니다. 최대 <AHmc,DataC1>기의 유닛을 조종할 수 있습니다. |n<AHmc,Dur1>초 동안 지속됩니다.",
          "일정 시간 동안 대상 적 유닛을 조종합니다. 정신 지배는 영웅 또는 <AHmc,DataA2>레벨 이상의 괴물에게 사용할 수 없습니다. 최대 <AHmc,DataC2>기의 유닛을 조종할 수 있습니다. |n<AHmc,Dur2>초 동안 지속됩니다.",
@@ -8989,6 +9236,7 @@
         "esES": "W",
         "esMX": "W",
         "frFR": "W",
+        "itIT": "W",
         "koKR": "W",
         "plPL": "W",
         "ptBR": "W",
@@ -9004,6 +9252,7 @@
         "esES": "Aprender Control mental - [|cffffcc00Nivel %d|r]",
         "esMX": "Aprender Control mental - [|cffffcc00Nivel %d|r]",
         "frFR": "Apprendre Contrôle mental de |cffffcc00niveau %d|r",
+        "itIT": "Apprendi Controllo Mentale - [|cffffcc00Livello %d|r]",
         "koKR": "정신 지배 배우기 - [|cffffcc00%d레벨|r]",
         "plPL": "Nauka Kontroli Umysłu – [|cffffcc00poziom %d|r]",
         "ptBR": "Aprender Controle Mental - [|cffffcc00Nível %d|r]",
@@ -9019,6 +9268,7 @@
         "esES": "Toma el control de una unidad enemiga seleccionada durante un rato. |n|n|cffffcc00Nivel 1|r - Máximo de <AHmc,DataC1> unidades, hasta el nivel <AHmc,DataA1> durante <AHmc,Dur1> s. |n|cffffcc00Nivel 2|r - Máximo de <AHmc,DataC2> unidades, hasta el nivel <AHmc,DataA2> durante <AHmc,Dur2> s. |n|cffffcc00Nivel 3|r - Máximo de <AHmc,DataC3> unidades, hasta el nivel <AHmc,DataA3> durante <AHmc,Dur3> s.",
         "esMX": "Toma el control de una unidad enemiga objetivo durante un tiempo. |n|n|cffffcc00Nivel 1|r - <AHmc,DataC1> unidades como máximo, hasta el nivel <AHmc,DataA1> durante <AHmc,Dur1> segundos. |n|cffffcc00Nivel 2|r - <AHmc,DataC2> unidades como máximo, hasta el nivel <AHmc,DataA2> durante <AHmc,Dur2> segundos. |n|cffffcc00Nivel 3|r - <AHmc,DataC3> unidades como máximo, hasta el nivel <AHmc,DataA3> durante <AHmc,Dur3> segundos.",
         "frFR": "Permet de prendre le contrôle d’une unité ennemie ciblée pendant un certain temps.|n|n|cffffcc00Niveau 1 :|r maximum de <AHmc,DataC1> unités, jusqu’au niveau <AHmc,DataA1> pendant <AHmc,Dur1> secondes. |n|cffffcc00Niveau 2 :|r maximum de <AHmc,DataC2> unités, jusqu’au niveau <AHmc,DataA2> pendant <AHmc,Dur2> secondes. |n|cffffcc00Niveau 3 :|r maximum de <AHmc,DataC3> unités, jusqu’au niveau <AHmc,DataA3> pendant <AHmc,Dur3> secondes.",
+        "itIT": "Assume il controllo di un'unità nemica bersaglio per un certo lasso di tempo.|n|n|cffffcc00Livello 1|r - Massimo <AHmc,DataC1> unità, fino al livello <AHmc,DataA1> per <AHmc,Dur1> s.|n|cffffcc00Livello 2|r - Massimo <AHmc,DataC2> unità, fino al livello <AHmc,DataA2> per <AHmc,Dur2> s.|n|cffffcc00Livello 3|r - Massimo <AHmc,DataC3> unità, fino al livello <AHmc,DataA3> per <AHmc,Dur3> s.",
         "koKR": "특정 기간 동안 대상 적 유닛을 지배합니다. |n|n|cffffcc001레벨|r - <AHmc,Dur1>초 동안 최대 <AHmc,DataA1>레벨까지의 유닛 <AHmc,DataC1>기를 지배합니다. |n|cffffcc002레벨|r - <AHmc,Dur2>초 동안 최대 <AHmc,DataA2>레벨까지의 유닛 <AHmc,DataC2>기를 지배합니다. |n|cffffcc003레벨|r - <AHmc,Dur3>초 동안 최대 <AHmc,DataA3>레벨까지의 유닛 <AHmc,DataC3>기를 지배합니다.",
         "plPL": "Na pewien czas przejmuje kontrolę nad wybraną wrogą jednostką. |n|n|cffffcc00Poziom 1|r – maksymalnie <AHmc,DataC1> jedn. o maksymalnym poziomie <AHmc,DataA1> na <AHmc,Dur1> sek.|n|cffffcc00Poziom 2|r – maksymalnie <AHmc,DataC2> jedn. o maksymalnym poziomie <AHmc,DataA2> na <AHmc,Dur2> sek.|n|cffffcc00Poziom 3|r – maksymalnie <AHmc,DataC3> jedn. o maksymalnym poziomie <AHmc,DataA3> na <AHmc,Dur3> sek.",
         "ptBR": "Assume o controle de uma unidade inimiga selecionada por um período de tempo. |n|n|cffffcc00Nível 1|r - Máximo de <AHmc,DataC1> unidades, até o nível <AHmc,DataA1> por <AHmc,Dur1> segundos. |n|cffffcc00Nível 2|r - Máximo de <AHmc,DataC2> unidades, até o nível <AHmc,DataA2> por <AHmc,Dur2> segundos. |n|cffffcc00Nível 3|r - Máximo de <AHmc,DataC3> unidades, até o nível <AHmc,DataA3> por <AHmc,Dur3> segundos.",
@@ -9034,6 +9284,7 @@
         "esES": "W",
         "esMX": "W",
         "frFR": "W",
+        "itIT": "W",
         "koKR": "W",
         "plPL": "W",
         "ptBR": "W",
@@ -9110,6 +9361,9 @@
         "frFR": [
          "Contrôle mental"
         ],
+        "itIT": [
+         "Controllo Mentale"
+        ],
         "koKR": [
          "정신 지배"
         ],
@@ -9142,6 +9396,9 @@
         ],
         "frFR": [
          "Cette unité a changé de camp."
+        ],
+        "itIT": [
+         "Questa unità ha cambiato schieramento."
         ],
         "koKR": [
          "소속이 바뀌었습니다."
@@ -9176,6 +9433,7 @@
         "esES": "Oleada de Luz",
         "esMX": "Oleada de Luz",
         "frFR": "Vague de lumière",
+        "itIT": "Eruzione di Luce",
         "koKR": "빛의 쇄도",
         "plPL": "Fala Światłości",
         "ptBR": "Torrente de Luz",
@@ -9200,6 +9458,9 @@
         ],
         "frFR": [
          "Vague de lumière"
+        ],
+        "itIT": [
+         "Eruzione di Luce"
         ],
         "koKR": [
          "빛의 쇄도"
@@ -9234,6 +9495,9 @@
         "frFR": [
          "|cffffcc00Passif :|r les attaques d’Ilastar contre les unités ennemies lancent un Éclair sacré sur l’unité alliée ayant subi le plus de points de dégâts dans un rayon de <AHsl,Area1>, ce qui rend <AHsl,DataA1> points de vie.|n|n|cffffcc00Actif :|r Ilastar est baigné de lumière, ce qui augmente sa vitesse d’attaque de <AHsl,DataG1> % ainsi que sa vitesse de déplacement de <AHsl,DataH1> %, et augmente l’efficacité d’Éclair sacré de <AHsl,DataF1> %.|nDure <AHsl,Dur1> secondes."
         ],
+        "itIT": [
+         "|cffffcc00Passiva:|r gli attacchi di Ilastar contro i nemici lanciano un Dardo Sacro verso l'unità alleata più ferita entro una portata di <AHsl,Area1>, curandola di <AHsl,DataA1>.|n|n|cffffcc00Attiva:|r la Luce infonde Ilastar, aumentandone la velocità d'attacco del <AHsl,DataG1>% e la velocità di movimento del <AHsl,DataH1>%, e aumenta l'efficacia di Dardo Sacro del <AHsl,DataF1>%.|nDura <AHsl,Dur1> s."
+        ],
         "koKR": [
          "|cffffcc00지속효과:|r 일리스타가 적을 공격하면 <AHsl,Area1> 범위 내 가장 피해가 심한 아군 유닛에게 신성한 화살을 사용해 생명력을 <AHsl,DataA1> 회복합니다.|n|n|cffffcc00사용효과:|r 일리스타에게 빛이 깃들어, 공격 속도가 <AHsl,DataG1>% 증가하고 이동 속도가 <AHsl,DataH1>% 증가합니다. 신성한 화살 효과가 <AHsl,DataF1>% 증가합니다.|n<AHsl,Dur1>초 동안 지속됩니다."
         ],
@@ -9257,6 +9521,7 @@
         "esES": "R",
         "esMX": "R",
         "frFR": "R",
+        "itIT": "R",
         "koKR": "R",
         "plPL": "R",
         "ptBR": "R",
@@ -9272,6 +9537,7 @@
         "esES": "Aprender Oleada de Luz",
         "esMX": "Aprender Oleada de Luz",
         "frFR": "Apprendre Vague de lumière",
+        "itIT": "Apprendi Eruzione di Luce",
         "koKR": "빛의 쇄도 배우기",
         "plPL": "Nauka Fali Światłości",
         "ptBR": "Aprender Torrente de Luz",
@@ -9287,6 +9553,7 @@
         "esES": "|cffffcc00Pasiva:|r Los ataques de Ilastar contra los enemigos lanzan una descarga sagrada a la unidad amistosa que ha recibido más daño en un radio de <AHsl,Area1> que recupera <AHsl,DataA1> p. de vida.|n|n|cffffcc00Activa:|r Ilastar se imbuye de Luz, lo que aumenta un <AHsl,DataG1>% su velocidad de ataque, un <AHsl,DataH1>% su velocidad de movimiento y un <AHsl,DataF1>% la eficacia de Descarga sagrada.|nDura <AHsl,Dur1> s.",
         "esMX": "|cffffcc00Pasiva:|r Los ataques de Ilastar contra enemigos lanza una Descarga sagrada contra la unidad aliada más dañada dentro de un alcance de <AHsl,Area1>, lo que restablece <AHsl,DataA1> de salud.|n|n|cffffcc00Activa:|r Ilastar queda cubierto por la Luz, lo que aumenta su velocidad de ataque un <AHsl,DataG1>% y su velocidad de movimiento un <AHsl,DataH1>%, y aumenta la eficacia de Descarga sagrada un <AHsl,DataF1>%.|nDura <AHsl,Dur1> segundos.",
         "frFR": "|cffffcc00Passif :|r les attaques d’Ilastar contre les unités ennemies lancent un Éclair sacré sur l’unité alliée ayant subi le plus de points de dégâts dans un rayon de <AHsl,Area1>, ce qui rend <AHsl,DataA1> points de vie.|n|n|cffffcc00Actif :|r Ilastar est baigné de lumière, ce qui augmente sa vitesse d’attaque de <AHsl,DataG1> % ainsi que sa vitesse de déplacement de <AHsl,DataH1> %, et augmente l’efficacité d’Éclair sacré de <AHsl,DataF1> %.|nDure <AHsl,Dur1> secondes.",
+        "itIT": "|cffffcc00Passiva:|r gli attacchi di Ilastar contro i nemici lanciano un Dardo Sacro verso l'unità alleata più ferita entro una portata di <AHsl,Area1>, curandola di <AHsl,DataA1>.|n|n|cffffcc00Attiva:|r la Luce infonde Ilastar, aumentandone la velocità d'attacco del <AHsl,DataG1>% e la velocità di movimento del <AHsl,DataH1>%, e aumenta l'efficacia di Dardo Sacro del <AHsl,DataF1>%.|nDura <AHsl,Dur1> s.",
         "koKR": "|cffffcc00지속효과:|r 일리스타가 적을 공격하면 <AHsl,Area1> 범위 내 가장 피해가 심한 아군 유닛에게 신성한 화살을 사용해 생명력을 <AHsl,DataA1> 회복합니다.|n|n|cffffcc00사용효과:|r 일리스타에게 빛이 깃들어, 공격 속도가 <AHsl,DataG1>% 증가하고 이동 속도가 <AHsl,DataH1>% 증가합니다. 신성한 화살 효과가 <AHsl,DataF1>% 증가합니다.|n<AHsl,Dur1>초 동안 지속됩니다.",
         "plPL": "|cffffcc00Działanie pasywne:|r ataki Ilastara przeciwko wrogom aktywują celujący w najbardziej zranioną sojuszniczą jednostkę w zasięgu <AHsl,Area1> Święty Promień, który przywraca <AHsl,DataA1> pkt. zdrowia.|n|n|cffffcc00Działanie aktywne:|r Ilastar jest otoczony Światłością, która zwiększa jego szybkość ataku o <AHsl,DataG1>%, a szybkość ruchu o <AHsl,DataH1>%, a także zwiększa skuteczność Świętego Promienia o <AHsl,DataF1>%.|n Czas działania: <AHsl,Dur1> sek.",
         "ruRU": "|cffffcc00Пассивный эффект:|r атакуя врагов, Иластар выпускает священный луч, который восстанавливает <AHsl,DataA1> здоровья союзнику с наиболее серьезными ранениями в радиусе <AHsl,Area1>.|n|n|cffffcc00Активный эффект:|r Иластар исполняется Светом. Его атака ускоряется на<AHsl,DataG1>%, передвижение – на <AHsl,DataH1>%, а эффект священных лучей усиливается на <AHsl,DataF1>%.|nВремя действия: <AHsl,Dur1> сек."
@@ -9301,6 +9568,7 @@
         "esES": "R",
         "esMX": "R",
         "frFR": "R",
+        "itIT": "R",
         "koKR": "R",
         "plPL": "R",
         "ptBR": "R",

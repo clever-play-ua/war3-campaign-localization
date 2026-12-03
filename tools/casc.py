@@ -22,6 +22,7 @@ class Casc:
         cols = [c.split("!")[0] for c in lines[0].split("|")]
         row = dict(zip(cols, lines[1].split("|")))
         k = row["Build Key"]
+        self.build_key = k
         cfg = open(os.path.join(self.data, "config", k[:2], k[2:4], k), encoding="utf8").read()
         self.cfg = {}
         for ln in cfg.splitlines():

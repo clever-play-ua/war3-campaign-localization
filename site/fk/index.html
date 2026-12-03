@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Forsaken Kingdom Texts</title>
+<meta name="description" content="Forsaken Kingdom: the prequel and the main campaign, dialogue, quests and heroes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#16171d;--bg2:#1c1e26;--panel:#23252e;--line:#2e313b;--ink:#f1f2f4;--muted:#9a9ea9;--accent:#148eff;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:linear-gradient(180deg,rgba(22,23,29,.55),var(--bg) 520px),url(../img/fk.webp) center top/cover no-repeat fixed,var(--bg);
+color:var(--ink);font:400 15px/1.5 "Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+.top{display:flex;align-items:center;gap:16px;padding:18px max(24px,env(safe-area-inset-right,0px)) 18px max(24px,env(safe-area-inset-left,0px));
+background:rgba(22,23,29,.85);border-bottom:1px solid var(--line)}
+.top a{color:var(--muted);text-decoration:none;font-weight:600}
+.top a:hover{color:var(--ink)}
+.wrap{max-width:1100px;margin:0 auto;padding:72px max(24px,env(safe-area-inset-right,0px)) 56px max(24px,env(safe-area-inset-left,0px))}
+.kicker{color:#7fd6c2;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin:0}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:6px 0 10px}
+.lead{color:#c9ccd4;max-width:60ch;margin:0 0 36px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{display:block;padding:24px;border:1px solid var(--line);border-radius:6px;background:rgba(35,37,46,.92);color:var(--ink);text-decoration:none;
+transition:border-color .15s,transform .15s}
+.card:hover,.card:focus-visible{border-color:var(--accent);transform:translateY(-2px);outline:none}
+.card .label{color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.card h2{font-size:24px;margin:6px 0 8px}
+.card p{margin:0 0 16px;color:#c9ccd4}
+.card .go{display:inline-block;padding:9px 18px;border-radius:4px;background:var(--accent);color:#fff;font-weight:600}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><a href="../">&lsaquo; All campaigns</a></header>
+<div class="wrap">
+<p class="kicker">Warcraft III: Reforged</p>
+<h1>Forsaken Kingdom</h1>
+<p class="lead">Two campaigns: the human prequel that ends with the fall of Lordaeron, and the Forsaken campaign that follows. Every line of dialogue in story order, every quest with its texts, and the playable heroes' abilities.</p>
+<div class="cards">
+<a class="card" href="../prequel/"><span class="label">Prequel</span><h2>The Last Days of Lordaeron</h2>
+<p>5 missions · 348 lines · 18 quests · Landen, Garek, Ilastar</p><span class="go">Open</span></a>
+<a class="card" href="../main/"><span class="label">Main campaign</span><h2>Forsaken Kingdom</h2>
+<p>15 maps · 913 lines · 43 quests · Garek, Anya, Leonid</p><span class="go">Open</span></a>
+</div>
+</div>
+</body>
+</html>

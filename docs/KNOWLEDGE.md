@@ -211,7 +211,12 @@ Unit/ability strings: `War3.w3mod:_Locales/deDE.w3mod:Units/*.txt`. Reading CASC
 
 ## 7. Side projects
 
-### 7.1 StarCraft: Remastered CASC in-place patching (experiment, 2026-09)
+### 7.1 CASC archive editing (StarCraft: Remastered, Warcraft III Reforged)
+**Current method and all details: `docs/CASC_EDITING.md`.** In short: in-place patching never survives (both games
+check blocks and self-heal); a custom local build (`tools/casc_custom.py`) works in both games; Battle.net reverts it.
+History below.
+
+#### 2026-09 in-place experiment (its conclusion was wrong, see 2026-12-03 below)
 Goal: prove read -> decode BLTE -> edit -> re-encode -> write back at the same offset, without samase. CASC read path does not
 re-verify content hashes; BLTE per-chunk checksums and the 30-byte block header checks are verified, so keep the new BLTE
 blob within the old block size and leave the header, `.idx`, encoding and root untouched (new blob padded in place; BLTE
@@ -222,6 +227,68 @@ CreditsPanel/CreditsPanel.js` credits. Battle.net Agent "Scan and Repair" would 
 `C:\ProgramData\Battle.net\Setup\s1_2\Logs\battle.net-launcher-*.log`). Encoding format is documented on wowdev.wiki `/TACT`
 (not `/Encoding`); the SC:R root is also a plaintext `path|ckey` list. Locale lookup must skip locales not installed.
 Scripts (not in this repo): `casc_common.py`, `blte.py`, `encoding_file.py`, `casc_patch.py` in `sc_rem_test_inject`.
+SC:R offline copy (2026-12-03): `F:\ЗАГРУЗКИ\starcraft_remastered_razor\StarCraft Remastered` has the SAME build as the
+Battle.net install `F:\Games\StarCraft` (1.23.10.13515, build key 864772b9…, same CASC data, identical StarCraft.exe,
+no TVFS); it differs only outside the archives: `x86_64\ClientSdk.dll` replaced (original kept as `1911.dll`), own
+small `StarCraft Launcher.exe`, `language.changer.exe`, more locales. "IGR 2" and the white logo in the main-menu news
+panel come from that replaced DLL, not from game files (not edited by us). Ukrainian test: `rez/gluAll.json` and
+`gluAll.xml` of ruRU, key `bnet119_optionsPanel_game_language_description` -> "Для зміни мови потрібно перезапустити
+гру." (78 bytes, same as the Russian), patched in place with `tools/casc_patch.py put … --pad-text` (JSON/XML keep their
+size by whitespace); backup `F:\ЗАГРУЗКИ\starcraft_remastered_razor\ua_work\casc_backup`. **Result: SC:R 1.23.10 also
+self-heals** (the 2026-09 "in-place works" conclusion was never checked on the install that ran): on start the game
+rewrote the original gluAll.json block into the same place in data.004 (10:35, shmem and one .idx touched); the
+unused gluAll.xml stayed patched (restored by us). The game reads `rez/gluAll.json`, not the .xml. SC:R has no TVFS:
+path -> plaintext root -> encoding -> .idx, so a custom build there needs a new root AND a rebuilt encoding file.
+`casc_custom.py build` picks this mode itself when the build config has no vfs-*. Encoding (`casc_formats.Encoding`,
+round trip byte-identical, page MD5 + first key per page): CKey pages hold 107 entries (38 bytes with one EKey), EKey
+pages are packed full (163 x 25 bytes), the last EKey page ends with a marker (16 zero bytes, ffffffff, 5 zero bytes);
+an insert spills the last entries of each full page into the next, so pages from the insert point on change (file
+length stays). First build (2026-12-03): ruRU gluAll.json with the Ukrainian phrase, new data.011 (root + encoding +
+json, 4 MB), build key 864772b9… -> 20e8527255cc15a8…; backup/restore in `ua_work\casc_custom_backup`. **In game:
+"StarCraft encountered bad game data that must be repaired"**, crash report `ngdp::tact_error (E_FAILURE)` in
+`%TEMP%\BlizzardError\<time>\Report.txt` (restored). The encoding content itself was fine (all 43 091 keys found by
+page-table binary search); difference to Blizzard: every block was ONE chunk, while Blizzard packs by each file's
+ESpec — encoding by its own tail spec `b:{22=n,95=z,12896=n,1650688=n,8480=n,1085440=n,*=z}` (header, ESpec block,
+page tables and pages as separate chunks: the client reads it section by section), root and rez json `b:64K*=z:6`.
+`casc_formats.blte_by_spec` reproduces Blizzard's BLTE byte-exactly (re-encoded encoding/root/gluAll.json give their
+official EKeys). Second build packs every block by its ESpec: build key -> 1128e727…; **verified in game by the user
+(2026-12-03): the Ukrainian phrase is shown.** Full write-up with formats, tools, recipes and troubleshooting:
+**`docs/CASC_EDITING.md`** (read it before any archive work).
+Warcraft III Reforged (2026-12-03, user's own test install, game started without Battle.net): `tools/casc_patch.py`
+does the same in this repo (`put` with a byte-exact backup of the block, `restore`, `show`). Content keeps the original
+decompressed size: a shorter WebM gets an EBML Void element at the end (`--pad-webm`, stored as a zlib chunk so it costs
+almost nothing). First test: `War3.w3mod:WebUI/Webms/mainmenu_fk.webm` (main menu background, 1 510 491 bytes,
+data.049) replaced by `fk_human.webm` re-encoded to VP9 profile 0 yuv420p 1100 kbit/s (1 374 927 bytes; the original is
+profile 0, `fk_human` itself is profile 3 10-bit, too big). Backup: `F:\Games\Warcraft III\FK_work\casc_backup\`;
+undo: `python tools/casc_patch.py "F:/Games/Warcraft III" restore "F:/Games/Warcraft III/FK_work/casc_backup/War3.w3mod_WebUI_Webms_mainmenu_fk.webm.json"`
+(or Battle.net Scan and Repair).
+**Result: in-place CASC patching does NOT work in Reforged.** Unlike SC:R, the Reforged client checks a block when it
+reads it: on the first start it saw the changed block, downloaded the original from Blizzard's CDN into free space of
+another data file (data.006, 2 minutes after start), and on exit rewrote that .idx bucket (`0200000038.idx`) to point
+there; the patched block in data.049 was simply orphaned (restored afterwards with `casc_patch.py restore`, which now
+handles a moved file). This is why earlier archive edits "never showed": the game silently self-heals. Working around
+it would mean new root/encoding/build config, which Battle.net replaces on the next start; not worth it.
+**Custom local build (2026-12-03): `tools/casc_custom.py`** (formats checked against the install by
+`tools/casc_formats.py verify`). Reforged resolves paths through **TVFS** (build config `vfs-root`, `vfs-1..vfs-110`), not
+the plaintext root: a TVFS container entry = EKey(9) + encoded size(4 BE) + espec index(1) + content size(4 BE) +
+CKey(16); `mainmenu_fk.webm` is in `vfs-2`, which `vfs-root`/`vfs-1` reference the same way. EKey = MD5 of the BLTE
+chunk-table header (40/40). .idx: V2 guarded blocks, header = hashlittle(header, 0), entries = chained hashlittle2 over
+18-byte records (rebuilt byte-identical, 16/16); bucket = xor of 9 key bytes, low ^ high nibble (832 records sit in
+bucket+1: cross references, 52 per file). Block header: 9 key bytes reversed in 16, size, flags, hashlittle(22 bytes,
+0x3D6BE971), then a checksum from (archive<<30|offset)+30 and a 16-entry table; the game does not check it (only
+~25% of Blizzard's own blocks match it, some headers are garbage, as CascLib notes). The build puts new blocks into a
+NEW data file (data.052), adds .idx entries, writes a new build config (named by its MD5) and changes `Build Key` in
+`.build.info`; backup + restore in `FK_work\casc_custom_backup` (`restore --backup <dir>`). First build:
+mainmenu_fk.webm = prequel video, build key dd5e630e… -> 19fec6b8…; **verified in game by the user: the main menu showed
+the new video** (game started directly, without Battle.net). Starting Battle.net afterwards: it saw the unknown build
+key, "started an update", put the official `.build.info`, deleted the custom config and wrote new .idx versions; only
+the extra data.052 stayed (no .idx entry points to it any more; delete it while Battle.net is closed). So a custom
+build lives until the next Battle.net start: fine for personal tests, not for a translation other people install.
+After such a repair the backup is stale (its .idx are older versions): do not restore it.
+Use loose files instead (Allow Local Files is on). The WebUI asks for `../webui/Webms/mainmenu_fk.webm` (glueManager.js:
+`FK_MainMenu:"Webms/mainmenu_fk.webm"`, ROC `mainmenu_1.webm`, TFT `mainmenu_tft.webm`, SD variants `_sd`); test
+2026-12-03: `_retail_\webui\Webms\mainmenu_fk.webm` and `_retail_\war3.w3mod\webui\webms\mainmenu_fk.webm` (VP9 profile 0,
+no size limit), in-game result pending.
 
 ### 7.1a Forsaken Kingdom (Blizzard DLC, Reforged 3.0.1), verified 2026-11-12
 * Maps live only in CASC: `War3.w3mod:Campaign/ForsakenKingdom/*.w3xd` (20 files). Read with `tools/casc.py` (own reader:
@@ -310,11 +377,34 @@ Scripts (not in this repo): `casc_common.py`, `blte.py`, `encoding_file.py`, `ca
   functions); its progress runs inside the journal code, so chapter 2 quest cards show the quest log only. Every map of a
   chapter re-creates the chapter's quests; each quest is shown once (first map with texts). Playable heroes: Garek Ugrk
   (Ugr2 from chapter 2, same texts), Anya Uany, Leonid Hleo (no UnitSkin section; icon BTNLeonid by name).),
-  Public site (2026-11-12): https://war3-localizations.pages.dev (Cloudflare Pages project `war3-localizations`, same
-  account as aor-uk-localization). Folder: `index.html` + `prequel/index.html` + `main/index.html` (the two
-  `FK/site/*_enUS.html`). Deploy: `npx wrangler pages deploy <folder> --project-name war3-localizations --branch main`,
-  run from a folder WITHOUT wrangler.jsonc (new wrangler otherwise turns it into a Worker; the first try created a Worker
-  `war3-localizations` on workers.dev).
+  Public site: https://war3-localizations.pages.dev (Cloudflare Pages project `war3-localizations`, same account as
+  aor-uk-localization; login wall planned by the user). Since 2026-12-02 the whole deploy folder is assembled from the
+  repo by `python tools/site_deploy.py <empty dir> [--deploy]` (layout in its docstring: `/` and `/fk/` = `site/`,
+  `/prequel/` `/main/` = `FK/site/`, `/roa/` = `CSW-RoA/site/`, `/tod/` = `CSW-ToD/dialogue/WC2OrcAct1_WC2Orc01.html`).
+  A Pages deploy replaces the whole site, so never deploy a partial folder. wrangler 3 (`npx --yes wrangler@3 pages
+  deploy <dir> --project-name war3-localizations --branch main`), run from a folder WITHOUT wrangler.jsonc (new wrangler
+  otherwise turns it into a Worker; the first try created a Worker `war3-localizations` on workers.dev). curl on this PC
+  needs `--ssl-no-revoke`.
+  FK pages since 2026-12-02 (`fk_site.py`, default on; `--no-extras` off): English voice line player next to each
+  speaker (CASC `_Locales/enUS.w3mod:Sound/Dialogue/HumanRECamp|...` `<label>.ogg`, label = first ids part, e.g.
+  `HRE02-C010-010-GAREK` / `A1M1-C020-040-SYLVANAS`; unit responses from `_Locales/enUS.w3mod:Units/`), MP3 like RoA in
+  `FK/site/audio/<label prefix>/` (prequel 390 of 412 lines, main 939; pre-rendered cinematic lines have one mixed
+  track per film, so no player). Translation switch + "2 col" from `tools/site_tr.py` (shared with csw_site): 11 Blizzard
+  locales (CN DE ES FR IT KR MX PL PT=ptBR RU TW) from `FK/<loc>/.../war3map.wts` + UK from `dialogue_uk.json`, in
+  `FK/site/l10n/<prequel|main>/<CODE>.json` (`<body data-l10n>`; localStorage keys `fk-lang`/`fk-cols`).
+  Translations are shown without facial-animation tags (`FACE` cut, as in English; the game files keep them); speaker
+  names map English -> translation by majority (HRE01 name 2903 "Uther" is the one Landen line, see 7.1b). Sticky top
+  bar (`nav_html`, `FK_CSS`, `FK_NAV_JS`): All campaigns, Prequel | Main campaign, a select of overview + missions
+  (grouped by chapter) + heroes, previous/next, theme Auto/Light/Dark (localStorage `theme`, set in <head> before
+  paint). Gameplay scenes use the cinematic card frame.
+  Languages on FK pages (2026-12-02, groundwork for the planned in-page editor like aor-uk-localization.pages.dev:
+  edit without login, browser storage, JSON export with string ids): English and UK (`MAIN_LANG`) always shown, UK
+  with "no UK translation yet" where missing; reference languages picked with check boxes in the top bar
+  (`langs_html`, `FK_TR_JS`, localStorage `fk-extra`), order EN, picked (list order), UK. "2 col": EN + references
+  left (reference rows carry the language badge instead of the portrait), UK right spanning them (`--span`).
+  RoA keeps the one-language buttons of `site_tr.TR_JS`.
+  Light theme (2026-12-02): translation rows, language bar, players, RoA faction panels and the RoA per-speaker colours
+  (`site_tr.speaker_css`: darkened per hue to 4.5:1 on #fffaf0) were dark-page-only; `site_tr.LIGHT_RULES`.
   RoA section (2026-11-16): `/roa/` = `tools/csw_site.py` (from `F:\ЗАГРУЗКИ\CSW_Rise_of_the_Alliance.w3n`, 5 maps:
   Act I cinematic + Chapters One-Four; map wts comments are in Russian in this build) -> `CSW-RoA/site/index.html` +
   `index.json` (every string id of every wts with its place). Every string is claimed once: object data fields (campaign
@@ -345,9 +435,135 @@ Scripts (not in this repo): `casc_common.py`, `blte.py`, `encoding_file.py`, `ca
   `tools/fk_heroes.py` (hero texts, see "Hero and ability texts" below; `FK/heroes/<unit>_<name>.json`, also shown in the
   site's Heroes section),
   `tools/fk_build.py` (decrypted maps + decompiled Lua -> `CampaignUA/ForsakenKingdom/<Map>_ukUA.w3x` + `UI/CampaignInfoDLC01.txt`,
-  `--tag "UA TEST"` marks story strings in all 12 locales, `--cache-prefix UA_TEST_`, `--install <_retail_>`).
+  `--tag "UA TEST"` marks story strings in all 12 locales, `--cache-prefix UA_TEST_`, `--install <_retail_>`, `--uk` puts
+  `FK/ukUA` translations in), `tools/fk_swap_wts.py` (rebuild built `_ukUA.w3x` with new wts, no decryption; 7.1b).
+* **Ukrainian story subtitles (2026-12-02):** HumanRE01/02 dialogue + speaker names in
+  `FK/ukUA/<campaign>/<NN_Map_Title>/dialogue_uk.json` (`{STRING id: {en, uk, kind}}`, facial tags `["Angry" ...]` kept).
+  `fk_build.py --uk` writes them into all 12 wts; `--tag` then only marks maps without a translation. HumanRE02 ptBR lacks
+  9 Rivendare strings (2693..2783), they are appended. **conversation.json is incomplete** (HRE01 misses Terenas
+  "What are you doing, my son?" 3389, Arthas 3387, T490 Necromancer, Fudge; HRE02 T620 Rivendare): the full list of
+  subtitle strings is every `SetDialogueTextKey`/`SetDialogueSpeakerNameKey` "TRIGSTR_n" in the map Lua. Speaker of HRE01 2902 fixed to Landen (STRING 2903). The repo
+  `FK/<loc>/.../war3map.wts` are byte-identical to the decrypted originals, so a rebuild can take an installed `_ukUA.w3x`
+  (decompiled Lua already patched) and swap only the wts when the decryption toolkit cannot be run.
 * Decompiled scripts: 20 files, 0.4-5.2 MB each; unluac output has no error markers, a few `goto` (UndeadRE01: 29). A full
   playthrough of the decompiled scripts is not verified yet (2026-11-12: Human 1 loads and shows the patched strings).
+
+### 7.1b Forsaken Kingdom Ukrainian test build: principle, current state, how to repeat (2026-12-02)
+
+**Principle (why we never re-encrypt).** The game refuses any modified `.w3xd` (signature + trailer digest), so Blizzard's
+encrypted maps stay untouched in CASC. We decrypt once only to READ them, then ship a separate copy of each map:
+* plain `.w3x` in `_retail_\CampaignUA\ForsakenKingdom\<Map>_ukUA.w3x`, needs `Allow Local Files` (`_retail_\AllowLocalFiles.reg`);
+* `war3map.luac` decompiled to `war3map.lua` (compiled Lua is allowed only inside `.w3xd`);
+* every `war3map.wts` (English + 11 `_Locales`) carries the Ukrainian text, so the client text language does not matter;
+* next-level paths in the Lua point to our copies (otherwise victory starts Blizzard's English map);
+* test cache names `UA_TEST_HumanRE` / `UA_TEST_Campaigns.w3v` / `Blizzard\UA_TEST_Zones` keep test progress apart;
+* `_retail_\UI\CampaignInfoDLC01.txt` (menu) points the missions to our copies.
+Decrypted maps, decompiled Lua and built maps are license-bound: never commit or publish them.
+
+**State on 2026-12-02 (game build 3.0.1.24371, unchanged since 2026-11-06).**
+* Installed: `HumanRE01_ukUA.w3x`, `HumanRE02_ukUA.w3x` with Ukrainian story subtitles (all 198 / 204 dialogue text and
+  speaker keys of the scripts, checked in all 12 wts); `HumanRE02Interlude`, `HumanRE03`, `HumanRE04` = 2026-11-12 test
+  build, English with `[UA TEST in xxXX]` on story strings. Undead missions still point to Blizzard's `.w3xd`.
+  These five still had the unluac item-drop mistake (7.1c); replaced on 2026-12-02 evening by the Route A build from
+  `FK_work\build\` (item drops fixed). Same day: HumanRE01/02 quest texts translated (`kind: "quest"` in
+  `dialogue_uk.json`: titles, descriptions, requirements, every quest message; HRE01 48, HRE02 36 strings) and
+  installed; checked in all 12 wts. Quest style follows RoA/ToD UK: ГОЛОВНЕ/ДОДАТКОВЕ ЗАВДАННЯ, ОНОВЛЕНО, ЗАВЕРШЕНО,
+  ПРОВАЛЕНО, "(Завершено)", goals as plural imperatives, "X має вижити"; terms as in the subtitles (стоки,
+  шестерні, ворота/лебідка, сектанти, поганище, матка виводку, ліч). Colour codes, line breaks and leading spaces of
+  each string must equal the English (the HRE02 cogwheel counter is two strings around a number: "…шестерні (" + n +
+  " з 3 здобуто)").
+* Chain and cache checked in the built Lua: HumanRE01 end stores Garek, Landen, PlayerGold, PlayerLumber, VillagersSaved
+  in cache `UA_TEST_HumanRE`, mission key `HumanRE01`, then `SetNextLevelBJ("CampaignUA\\ForsakenKingdom\\HumanRE02_ukUA.w3x")`;
+  HumanRE02 restores Garek/Landen/gold from key `HumanRE01`, stores under `HumanRE02`, next = `HumanRE02Interlude_ukUA.w3x`.
+  No `UA_TEST_*` cache existed before the test (the cache only appears after a mission is won). Starting mission 2 from
+  the menu without winning mission 1 has no carried-over heroes. In-game playthrough 1 -> 2: pending (user test).
+* Not translated yet: quests, hints, unit/item names in the maps, map titles (`CAMP_*` menu names are in GlobalStrings.fdf),
+  hero/ability texts (`_retail_\_Units\*strings.txt`, see above).
+* Translation source of truth: `FK/ukUA/000_The_Last_Days_of_Lordaeron/0N_<Map>_<Title>/dialogue_uk.json`.
+  Terms follow the installed Ukrainian base-game localization and RoA UK: Лордерон, Нортренд, Стратгольм, Андорал, Плеть,
+  Культ проклятих, Утер Світлоносець, Король-Ліч, гуль, поганище, вартові (City Guard = Міський вартовий), сектанти,
+  барон Рівендер, Бандаріон.
+
+**Backups (outside the repo).** `F:\Games\Warcraft III\FK_local_maps_backup\2026-11-12_tagged\` = the five 2026-11-12
+`_ukUA.w3x` (decompiled + patched Lua, tagged strings) + the menu file. These are valid sources for route B below, and so
+is any later installed `_ukUA.w3x` once copied out of the game folder. The scratchpad copies (decrypted `.files`, Lua,
+unluac, w3xd-toolkit) were wiped by cleanup between sessions; do not rely on the scratchpad.
+
+**Route A: fresh, from CASC (needed after a game patch).**
+1. `python tools/casc.py "F:/Games/Warcraft III" get "War3.w3mod:Campaign/ForsakenKingdom/HumanRE01.w3xd" <dir>/HumanRE01.w3xd`
+   (or loop in Python with `casc.Casc(...).get`, as done 2026-12-02 for the five human maps).
+2. Decrypt: `git clone https://github.com/mythic-p/w3xd-toolkit`, then `python -m w3xd batch <dir> -x` -> `<Map>.files/`.
+   With `python -I` the module is not found from the cwd; run it via `runpy` with the clone on `sys.path`.
+3. Decompile: unluac needs Java + `scripts/get-unluac.ps1` (or `UNLUAC_JAR`), then
+   `python -m luac53 decompile <Map>.files/war3map.luac -o <lua_dir>/<Map>.lua`.
+4. If the game patched: re-run `tools/fk_extract.py` so `FK/<locale>/...` wts match the new maps, and check that every
+   STRING id in `dialogue_uk.json` still has the same English (`en` field).
+5. `python tools/fk_build.py <dir> <lua_dir> <out> --uk --tag "UA TEST" --cache-prefix UA_TEST_ --install "F:/Games/Warcraft III/_retail_"`
+   (default `--maps` = the 5 human maps; build all of them so the chain and the cache work).
+NOTE: since 2026-12-02 Claude Code's auto-mode permission classifier refuses step 2 (running the decryption) even with the
+user's consent in chat. Either the user runs steps 2-3 or adds a permission rule; everything after that Claude can do.
+
+**Route B: new strings only, no decryption (used 2026-12-02).** The repo `FK/<loc>/.../war3map.wts` are byte-identical
+to Blizzard's originals, and the Lua in a built map is already patched, so only the wts need replacing:
+`python tools/fk_swap_wts.py "F:/Games/Warcraft III/FK_local_maps_backup/2026-11-12_tagged" --install "F:/Games/Warcraft III/_retail_"`
+(`--maps` default HumanRE01 HumanRE02; only maps with a `dialogue_uk.json`; `--out <dir>` to build without installing).
+Deterministic: the 2026-12-02 result equals the installed maps byte for byte. Do not use the game folder as the source
+(it is overwritten).
+
+**Checks before handing a build to the user.**
+* Every `SetDialogueTextKey` / `SetDialogueSpeakerNameKey` "TRIGSTR_n" of the map Lua has a Ukrainian text in all 12 wts.
+  `conversation.json` / `dialogue_clean.json` are NOT complete (5 lines were missed this way, incl. Terenas "my son").
+* Facial tags `["Angry" ...]...[/"Angry"]` survive (in `dialogue_uk.json` they are written in full).
+* `SetNextLevelBJ` and `udg_Cache_HumanRE` in the built Lua (local path, `UA_TEST_` prefix).
+* The game must be fully closed: a running Warcraft III locks the `.w3x` (PermissionError on write). Ask the user to
+  restart the game fully before each test.
+
+### 7.1c Forsaken Kingdom: durable work folder and checks of the decompiled Lua (2026-12-02)
+
+**Work folder (never in the scratchpad again):** `F:\Games\Warcraft III\FK_work\` (outside `_retail_`, outside the repo;
+license-bound). Layout in its `README.txt`: `w3xd\` 20 encrypted maps from CASC, `api\` common.j + Blizzard.j,
+`tools\` w3xd-toolkit clone (commit 428148b) + `run_mod.py` + `mutation_test.py`, `prepare.ps1`. The user runs
+`prepare.ps1` (decrypt + extract, download unluac.jar from SourceForge, decompile all, copy original `war3map.luac` to
+`luac\`), because the auto-mode classifier refuses decryption and running a downloaded jar. No JDK on this PC (JRE 1.8
+only), so unluac comes as a ready jar, not built from source. Note: Blizzard's Lua build has 4-byte integers (int32)
+and 4-byte numbers (float32); everything else is stock Lua 5.3.
+
+**`tools/fk_lua_check.py` (needs `pip install lupa`, Lua 5.3 inside Python):**
+* Level 2 `structure`: own Lua 5.3 bytecode parser (any header widths; Blizzard 4/4 converted to stock 8/8 by `to_stock`).
+  The decompiled source is compiled again and compared with the original function by function in source order:
+  params, vararg, upvalue count + names, nested function count, constant set (float32/int32 normalized) = hard errors;
+  plus a register-free instruction stream (`tokens`: opcodes, EQ/LT/LE and TEST flags, constants, call arg counts;
+  MOVE/JMP/LOADNIL dropped) = "instructions equal in N/M functions" with the worst differing functions listed.
+* Level 3 `diff`: original (stock-converted bytecode) and decompiled source run in two Lua states with every common.j
+  native and Blizzard.j function as a recording stub (deterministic returns from seed + trace position + name; handles
+  are proxies with ids; JASS constants with literal values are real). Steps: chunk, config(), main(), MarkGameStarted()
+  (the maps' init library hooks it; the game calls it from a timer, without this step most triggers never exist), then
+  every function passed to a native (trigger actions/conditions, timers, ForGroup...), once each, in order of first
+  appearance, incl. ones registered by callbacks; 20000 native calls per step. GC is stopped during a run (Lua 5.3
+  closure cache is cleared by GC, which made function identity timing-dependent). Traces must be identical.
+* `selftest` (source vs its own bytecode): HumanRE01 3236 functions / 22652 structure checks / 1270 callbacks / ~24000
+  trace lines per seed, all equal. Coverage HumanRE01: 597 of 607 TriggerAddAction calls run.
+* Mutation test (`FK_work\tools\mutation_test.py`, HumanRE02Interlude): the run catches dropped calls 8/8, changed
+  constants 7/8, swapped calls 6/8, but flipped conditions only 1-3/8 (branches depend on library state, not on natives);
+  the instruction stream catches flipped `==`, `and`/`or`, `<`/`<=` 20/20 each. So: hard structure errors or trace
+  differences = real problems; instruction differences = places to read by hand (unluac may write equivalent code
+  differently; how often is measured on the real data).
+* Commands: `python tools/fk_lua_check.py all <luac_dir> <lua_dir> --api <FK_work/api> --seeds 5 --report <json>`;
+  `--fix` checks the source after `fk_build.fix_decompiler`, i.e. what the build ships.
+
+**Result on the real data (2026-12-02, all 20 maps, unluac latest from SourceForge, ~60 000 functions).**
+* Raw unluac output: 396 hard errors, all ONE pattern, in the World Editor item-drop functions
+  (`ItemTable…_DropItems`, `Unit…_DropItems`) of 18 maps. Original:
+  `if canDrop and GetChangingUnit() ~= nil then canDrop = (GetChangingUnitPrevOwner() == Player(PLAYER_NEUTRAL_AGGRESSIVE)) end`;
+  unluac writes `if GetChangingUnit() ~= nil then canDrop = canDrop and false end`. In game: a creep that changes owner
+  (possession, charm) would not drop its items. Every other function was instruction-identical.
+* Fix: `fk_build.fix_decompiler` (exact regex; applied first in `patch_lua`, counted as `decompiler_fix_item_drop`).
+  With `--fix`: 0 structure errors, instructions equal in all functions of all 20 maps; traces EQUAL in 92 of 100 runs.
+* The 8 remaining trace differences (UndeadRE01_04, UndeadRE02, UndeadRE02_01) are harness noise: Blizzard's original
+  bytecode run against ITSELF differs in the same steps (order of `pairs()` depends on Lua's per-state random string
+  hash seed). Not a decompiler problem.
+* Route A rebuild of the 5 human maps from these data = the previously installed maps except exactly the item-drop lines
+  (all wts, paths, cache names, menu file byte-identical), so the 2026-11-12 Lua was the same unluac output.
 
 ### 7.2 BFME1 Ukrainian localization (separate repo)
 Community patch 2.22 at `F:\BFME1`. CSF/font/subtitle files can only come from `lang\english.big`; patch archives
@@ -371,6 +587,9 @@ It was replaced by `tools/l10n.py`; its data is in `archive/`.
   2.0 skin files).
 * ES/PT/UK/FR: a few tooltips whose placeholders differ from English (`check` shows them).
 * FORMAT.md known limits; consider promoting `variants` handling to context ids.
+* Forsaken Kingdom UA (7.1b): user playthrough HumanRE01 -> HumanRE02 (subtitles, carry-over); then quests/hints of
+  missions 1-2, missions 3-5, menu names (`CAMP_*`), hero/ability texts, undead campaign; a release build without the
+  `UA_TEST_` cache prefix.
 
 ## Italian (IT) for RoA (2026-11-17)
 

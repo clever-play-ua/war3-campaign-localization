@@ -23,6 +23,7 @@ from dialogue_page import (CSS, CAMPAIGN_CSS, Icons, LooseFiles, Cast, block_htm
                            name_class, read_w3u, webp, wc3_html, initials)
 from tod_html import Map, read_wts_bytes, scene_label, mission_titles
 from w3mpq import MpqArchive
+from site_tr import LIGHT_RULES, TR_CSS, TR_JS, inject, light_css, speaker_css
 
 FIELD = {"unam": "Name", "upro": "Proper names", "utip": "Tooltip", "utub": "Extended tooltip", "ides": "Description",
          "utpr": "Revive tooltip", "uawt": "Awaken tooltip", "unsf": "Editor suffix", "anam": "Name", "atp1": "Tooltip",
@@ -1246,65 +1247,15 @@ def mission_page(name, title_pair, mp, camp, game, style, loose, registry, icon_
 
 
 # --------------------------------------------------------------------------------------------------- the page
+# faction sections are dark panels with page-ink text: on the light page they get light tints instead
+ROA_LIGHT_RULES = [
+    (".faction.alliance", "--fbg:#e7eefb"), (".faction.horde", "--fbg:#f9e7e5"), (".faction.dwarf", "--fbg:#f6edd6"),
+    (".faction .quest,.faction .hero-row", "background:rgba(255,250,240,.94)"),
+    (".faction-head", "color:#2a241a;text-shadow:0 1px 0 #fff,0 0 6px rgba(255,250,240,.9)"),
+]
+
 SITE_CSS = """
 .home-tabs{margin-top:26px}
-.lang-switch{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:4px;
-max-width:calc(100vw - 32px);padding:6px 8px;border:1px solid #6b5a2e;border-radius:8px;background:rgba(20,18,15,.96);
-box-shadow:0 6px 20px rgba(0,0,0,.5)}
-.ls-label{font:600 11px/1 "Alegreya Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#a8987a;
-margin-right:4px}
-.ls-btn{min-width:34px;padding:5px 7px;border:1px solid #4a3f26;border-radius:5px;background:#1d1a14;color:#cdb98a;
-font:700 12px/1 "Alegreya Sans",system-ui,sans-serif;cursor:pointer}
-.ls-btn:hover{border-color:#c9a447}
-.ls-btn[aria-pressed="true"]{border-color:#f0c65a;background:#3a2f17;color:#ffe7a3}
-.ls-btn:focus-visible{outline:2px solid #f0c65a;outline-offset:2px}
-.tr-line{margin:4px 0 0;padding:4px 0 2px 10px;border-left:2px solid #c9a447;color:#e9dcb6;font-size:.95em}
-.tr-line .tl{display:inline-block;margin-right:6px;font:700 10px/1 "Alegreya Sans",system-ui,sans-serif;letter-spacing:.08em;
-color:#c9a447;vertical-align:1px}
-.tr-name{color:#c9a447;font-weight:600;margin-left:6px}
-.tr-name::before{content:"· "}
-.line .tr-row{grid-column:1/-1;display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;margin-top:10px;padding-top:10px;
-border-top:1px dashed rgba(201,164,71,.25)}
-.lang-badge{display:grid;place-items:center;width:56px;height:56px;border-radius:5px;background:#000;
-box-shadow:0 0 0 1px #000,0 0 0 2px #4a3f26}
-.lang-badge{grid-template-rows:auto auto;align-content:center;gap:4px;overflow:hidden;position:relative}
-.lang-badge::before{content:"";position:absolute;inset:-32px 0 0 -32px;background:0 0/32px 32px repeat;
-animation:lbcrest 9s linear infinite;pointer-events:none}
-.lang-badge b,.lang-badge i{position:relative}
-@keyframes lbcrest{to{transform:translate(32px,32px)}}
-.lang-badge b,.lang-badge i{display:block;text-align:center;color:transparent;-webkit-background-clip:text;background-clip:text;
-background-image:linear-gradient(90deg,#ddd,#999);background-size:200% 100%;animation:lbmove 7s linear infinite}
-.lang-badge b{font:800 24px/1 "Open Sans","Segoe UI",Arial,sans-serif;letter-spacing:-.5px}
-.lang-badge i{font:700 8px/1.1 "Open Sans","Noto Sans","Malgun Gothic","Yu Gothic","Segoe UI",Tahoma,sans-serif;
-font-style:normal;letter-spacing:-.1px;white-space:nowrap;max-width:52px}
-@keyframes lbmove{to{background-position:-200% 0}}
-@media (prefers-reduced-motion:reduce){.lang-badge b,.lang-badge i,.lang-badge::before{animation:none}}
-.tr-who{color:#e6bd55}
-.narr .lines{border-style:dashed}
-.narr-name{color:#a8987a;font-style:italic}
-.narr .text{font-style:italic;color:#d8cfb8}
-.tr-text{color:#efe6cf}
-.ls-layout{margin-left:6px;padding:5px 9px}
-@media (min-width:701px){
-body.tr-cols .wrap{max-width:1240px}
-body.tr-cols .line:has(.tr-row){grid-template-columns:56px minmax(0,1fr) 4px 56px minmax(0,1fr);column-gap:14px}
-body.tr-cols .line .tr-row{grid-column:4/6;grid-row:1;grid-template-columns:56px minmax(0,1fr);gap:14px;margin:0;padding:0;
-border-top:0;position:relative}
-body.tr-cols .line .tr-row::before{content:"";position:absolute;left:-16px;top:0;bottom:0;border-left:1px dashed rgba(201,164,71,.35)}
-body.tr-cols .line .tr-row .tr-who{line-height:28px;margin:2px 0 3px}
-body.tr-cols .narr .line .tr-row .tr-who{line-height:inherit}
-body.tr-cols .line .tr-row .tr-text{margin:0}
-body.tr-cols .step:has(> .tr-step){grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px;row-gap:6px}
-body.tr-cols .step:has(> .tr-step) > .step-label{grid-column:1/-1;grid-row:1;text-align:center;padding:0}
-body.tr-cols .step:has(> .tr-step) > div:not(.step-label):not(.tr-step){grid-column:1;grid-row:2}
-body.tr-cols .step > .tr-step{grid-column:2;grid-row:2;margin:0;padding:0;border-top:0;position:relative}
-body.tr-cols .step > .tr-step::before{content:"";position:absolute;left:-16px;top:0;bottom:0;border-left:1px dashed rgba(201,164,71,.35)}
-body.tr-cols .quest-head:has(> .tr-head){grid-template-columns:1fr;justify-items:center;text-align:center;row-gap:8px}
-body.tr-cols .quest-head:has(> .tr-head) > div:not(.tr-head){display:contents}
-body.tr-cols .quest-head:has(> .tr-head) .badge{order:1}
-body.tr-cols .quest-head:has(> .tr-head) > .icon{order:2}
-body.tr-cols .quest-head:has(> .tr-head) h3{order:3;margin:0}
-body.tr-cols .quest-head:has(> .tr-head) > div > :not(.badge):not(h3){order:4}}
 /* mission quest cards always read top-down: centred head, the row label above its text (no wide label column) */
 :is([id$="-quests"],[data-slug^="units/"],[data-slug^="structures/"]) .quest .quest-head{grid-template-columns:1fr;justify-items:center;text-align:center;row-gap:8px}
 :is([id$="-quests"],[data-slug^="units/"],[data-slug^="structures/"]) .quest .quest-head > div:not(.tr-head){display:contents}
@@ -1334,39 +1285,11 @@ border-left:1px dashed rgba(201,164,71,.35)}}
 #panel-home-heroes .hero-row .icon{width:56px;height:56px}
 #panel-home-heroes .hero-row .mission-title{font-size:21px}
 @media (max-width:640px){#panel-home-heroes .missions{grid-template-columns:minmax(0,1fr)}}
-/* language tags in the label row: EN over the original, the language code over the translation */
-.step > .tr-tag{grid-row:1;align-self:center;justify-self:center;display:none}
-.step > .tr-tag{padding:5px 9px;border:1px solid #6b5a2e;border-radius:5px;background:#000;box-shadow:inset 0 1px 0 rgba(255,220,140,.08)}
-.step > .tr-tag.tr-en{grid-column:1}
-.step > .tr-tag:not(.tr-en){grid-column:2}
-.tr-tag b{display:block;font:800 13px/1 "Open Sans","Segoe UI",Arial,sans-serif;letter-spacing:.04em;color:transparent;
--webkit-background-clip:text;background-clip:text;background-size:200% 100%;animation:lbmove 7s linear infinite}
-.tr-en b{background-image:linear-gradient(90deg,#f4f6f8,#d9dee5,#bec6d1,#a4afbe,#8b98aa,#a4afbe,#bec6d1,#d9dee5,#f4f6f8)}
 @media (min-width:701px){:is([id$="-quests"],[data-slug^="heroes/"],[data-slug^="units/"],[data-slug^="structures/"]) .quest .step > .tr-tag{display:block}}
-@media (prefers-reduced-motion:reduce){.tr-tag b{animation:none}}
 /* quest cards: the section word "Text" says nothing */
 .quest .ph-text{display:none}
-/* quest rows: the translation under the English, in the text column */
-.step > .tr-step{grid-column:2;margin-top:6px;padding-top:6px;border-top:1px dashed rgba(201,164,71,.25)}
-.quest-head > .tr-head{display:none}
-.tr-head h3{color:#efe6cf}
-.tr-step .tr-text{margin:0;color:#efe6cf}
 /* game icons carry their own bevel frame: zoom past it so only the page frame shows */
 .icon:not(.mono),.lang-badge{background-size:114% 114%;background-position:center}
-@media (max-width:560px){.line .tr-row,.step > .tr-step{grid-template-columns:44px minmax(0,1fr);gap:12px}.lang-badge{width:44px;height:44px}
-.lang-badge b{font-size:16px}.lang-badge i{font-size:6px}}
-@media (max-width:560px){.lang-switch{right:8px;bottom:8px}}
-.vo{display:inline-flex;align-items:center;gap:6px;margin-left:10px;padding:2px 8px 2px 2px;vertical-align:middle;
-border:1px solid #6b5a2e;border-radius:6px;background:linear-gradient(180deg,#1d1a14,#141210)}
-.vo-play{flex:0 0 auto;width:22px;height:22px;border:1px solid #c9a447;border-radius:4px;cursor:pointer;position:relative;
-background:linear-gradient(180deg,#3a2f17,#211a0d)}
-.vo-play:hover{border-color:#f0cf6a}
-.vo-play::before{content:"";position:absolute;left:7px;top:5px;border-left:8px solid #f0c65a;border-top:5px solid transparent;
-border-bottom:5px solid transparent}
-.vo.playing{border-color:#c9a447}
-.vo.playing .vo-play::before{left:6px;top:5px;width:3px;height:10px;border:0;background:#f0c65a;box-shadow:5px 0 0 #f0c65a}
-.vo-play:focus-visible{outline:2px solid #f0c65a;outline-offset:2px}
-.vo-t{font:600 12px/1 "Alegreya Sans",system-ui,sans-serif;color:#cdb98a;min-width:26px}
 .tabs{flex-wrap:wrap}.tab{padding:10px 8px;letter-spacing:.03em}
 @media (max-width:700px){.tabs{flex-wrap:wrap;gap:6px;border-bottom:0;margin-bottom:14px}.tab{padding:7px 12px;margin:0;border:1px solid var(--line);border-radius:999px;font-size:15px;white-space:nowrap}.tab[aria-selected="true"]{border-color:var(--gold);background:rgba(255,210,120,.08)}}
 .wrap{overflow-x:clip}.cast-filter{min-width:0}
@@ -1460,66 +1383,6 @@ SITE_JS = """
     p.querySelectorAll('.hero-list .hero-row').forEach(function(r){
       r.hidden=!!m&&(' '+r.dataset.m+' ').indexOf(' '+m+' ')<0});
     p.querySelectorAll('.faction').forEach(function(f){f.hidden=!f.querySelector('.hero-row:not([hidden])')})})});
-  var au=new Audio(),cur=null;au.preload='none';
-  function fmt(t){t=Math.max(0,Math.round(t));return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
-  function paint(){if(!cur)return;var d=au.duration||1,p=au.currentTime/d,bars=cur.querySelectorAll('.vo-wave i'),k=Math.round(p*bars.length);
-    for(var i=0;i<bars.length;i++)bars[i].classList.toggle('on',i<k);cur.querySelector('.vo-t').textContent=fmt(au.currentTime)}
-  function stop(){if(cur){cur.classList.remove('playing');cur.querySelector('.vo-play').setAttribute('aria-label','Play line');if(au.ended||cur!==null&&au.paused&&au.currentTime===0)cur.querySelector('.vo-t').textContent=cur.dataset.len}}
-  au.addEventListener('timeupdate',paint);
-  au.addEventListener('ended',function(){paint();stop();if(cur)cur.querySelector('.vo-t').textContent=fmt(au.duration);cur=null});
-  function start(v,at){if(cur!==v){stop();if(cur)cur.querySelector('.vo-t').textContent=cur.dataset.len;if(cur)cur.querySelectorAll('.vo-wave i').forEach(function(b){b.classList.remove('on')});
-      cur=v;au.src=v.dataset.src}
-    if(at!=null){var go=function(){au.currentTime=at*(au.duration||0)};if(au.readyState>0)go();else au.addEventListener('loadedmetadata',go,{once:true})}
-    au.play();v.classList.add('playing');v.querySelector('.vo-play').setAttribute('aria-label','Pause line')}
-  document.addEventListener('click',function(e){var b=e.target.closest('.vo-play'),w=e.target.closest('.vo-wave');
-    if(b){var v=b.closest('.vo');if(cur===v&&!au.paused){au.pause();stop()}else start(v)}
-    else if(w){var r=w.getBoundingClientRect();start(w.closest('.vo'),(e.clientX-r.left)/r.width)}});
-  var lsBtns=document.querySelectorAll('.ls-btn'),lsCache={},lsOn=null;
-  function wc(t){var e=document.createElement('div');e.textContent=t;var h=e.innerHTML.replace(/\\|n|\\r?\\n/g,'<br>');
-    h=h.replace(/\|c[0-9a-fA-F]{2}([0-9a-fA-F]{6})(.*?)(\|r|$)/g,function(m,c,x){
-      var r=parseInt(c.slice(0,2),16),g=parseInt(c.slice(2,4),16),b=parseInt(c.slice(4,6),16),mx=Math.max(r,g,b),mn=Math.min(r,g,b),k='';
-      if(mx-mn<40)k=' m';else if(g>r&&g>=b)k=' g';else if(r>g*1.6&&r>b)k=' r';   /* the page's own colour classes, as in English */
-      return '<span class="wc'+k+'">'+x+'</span>'});
-    return h.replace(/\|r/g,'')}
-  function lsClear(){document.querySelectorAll('.tr-line,.tr-name,.tr-row,.tr-step,.tr-head,.tr-tag').forEach(function(n){n.remove()})}
-  function esc(t){var e=document.createElement('div');e.textContent=t;return e.innerHTML}
-  function lsApply(code,d){lsClear();
-    document.querySelectorAll('.ids').forEach(function(ids){var m=/strings? (\d+)/.exec(ids.textContent);if(!m)return;
-      var v=ids.closest('.view'),slug=v&&v.dataset.slug||'',part=d[slug]||d.campaign||{};if(!d[slug])part=d.campaign||{};
-      var t=part[m[1]];if(!t)return;var line=ids.closest('.line');
-      if(line){var nb=line.querySelector('.name'),en=nb?(nb.childNodes[0]&&nb.childNodes[0].nodeType===3?nb.childNodes[0].textContent:nb.textContent).trim():'';
-        var who=line.dataset.s==='narr'?' ':(d.names&&d.names[en])||en,row=document.createElement('div');row.className='tr-row';row.lang=code.toLowerCase();
-        row.innerHTML='<span class="lang-badge lb-'+code+'" title="'+code+'"><b>'+code+'</b><i></i></span><div><div class="name tr-who">'+esc(who)+
-          '</div><p class="text tr-text">'+wc(t)+'</p></div>';line.appendChild(row);return}
-      var step=ids.closest('.step');
-      if(step&&step.querySelector(':scope > div > .msg')){var tr=document.createElement('div');tr.className='tr-step';tr.lang=code.toLowerCase();
-        tr.innerHTML='<p class="msg tr-text">'+wc(t)+'</p>';
-        step.appendChild(tr);
-        step.insertAdjacentHTML('beforeend','<span class="tr-tag tr-en"><b>EN</b></span><span class="tr-tag lb-'+code+'"><b>'+code+'</b></span>');return}
-      var box=ids.parentNode,txt=box.querySelector('.msg,.text')||box.querySelector('h3');if(!txt)return;
-      var p=document.createElement('p');p.className='tr-line';p.lang=code.toLowerCase();
-      p.innerHTML='<span class="tl">'+code+'</span>'+wc(t);txt.after(p)});
-    document.querySelectorAll('.quest').forEach(function(q){var st=[].filter.call(q.querySelectorAll('.step'),function(x){
-      var l=x.querySelector('.step-label');return l&&l.textContent.trim().toLowerCase()==='title'})[0],tt=st&&st.querySelector('.tr-step .tr-text');
-      var head=q.querySelector('.quest-head');if(!tt||!head)return;var hd=document.createElement('div');hd.className='tr-head';
-      hd.innerHTML='<h3>'+tt.innerHTML+'</h3>';head.appendChild(hd)});
-    document.querySelectorAll('.chip').forEach(function(n){var nm=(n.childNodes[0]&&n.childNodes[0].nodeType===3?
-      n.childNodes[0].textContent:n.textContent).trim();if(n.classList.contains('chip'))nm=nm.replace(/\s*\d+$/,'');
-      var t=d.names&&d.names[nm];if(!t||t===nm)return;var s=document.createElement('span');s.className='tr-name';s.textContent=t;
-      var vo=n.querySelector('.vo,small');if(vo)n.insertBefore(s,vo);else n.appendChild(s)})}
-  function lsSet(code){lsOn=code;lsBtns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===code))});
-    try{localStorage.setItem('roa-lang',code||'')}catch(e){}
-    if(!code){lsClear();return}
-    if(lsCache[code]){lsApply(code,lsCache[code]);return}
-    fetch('l10n/'+code+'.json').then(function(r){return r.json()}).then(function(d){lsCache[code]=d;if(lsOn===code)lsApply(code,d)})}
-  lsBtns=[].filter.call(lsBtns,function(b){return b.dataset.lang});
-  lsBtns.forEach(function(b){b.addEventListener('click',function(){lsSet(lsOn===b.dataset.lang?null:b.dataset.lang)})});
-  var lay=document.querySelector('.ls-layout');
-  function setCols(on){body.classList.toggle('tr-cols',on);if(lay)lay.setAttribute('aria-pressed',String(on));
-    try{localStorage.setItem('roa-cols',on?'1':'')}catch(e){}}
-  if(lay)lay.addEventListener('click',function(){setCols(!body.classList.contains('tr-cols'))});
-  try{if(localStorage.getItem('roa-cols'))setCols(true)}catch(e){}
-  try{var saved=localStorage.getItem('roa-lang');if(saved&&document.querySelector('.ls-btn[data-lang="'+saved+'"]'))lsSet(saved)}catch(e){}
   window.addEventListener('hashchange',route);route();
 })();
 """
@@ -1642,19 +1505,7 @@ def document(camp_name, missions, home_tabs, counts, total):
         keep = [x for x in home_tabs[k] if not x.startswith("<details")]
         rest = [x for x in home_tabs[k] if x.startswith("<details")]
         home_tabs[k] = [card_list("\n".join(keep), k, back)] + rest
-    import colorsys
-    speaker_css = []
-    for i, p_ in enumerate(sorted(registry.values(), key=lambda x: int(x["slug"][1:]))):
-        deg = (i * 137.508) % 360                         # golden angle: neighbours never get close hues
-        if 25 <= deg <= 60:                               # skip the page's own gold, names must stand apart from it
-            deg = (deg + 45) % 360
-        hue = deg / 360.0
-        light = (0.72, 0.64, 0.80)[i % 3]
-        r_, g_, b_ = colorsys.hls_to_rgb(hue, light, 0.62)
-        col = "#%02x%02x%02x" % (int(r_ * 255), int(g_ * 255), int(b_ * 255))
-        speaker_css.append('.line[data-s="%s"] .name,.line[data-s="%s"] .tr-who,.chip[data-s="%s"]{color:%s}' % (
-            p_["slug"], p_["slug"], p_["slug"], col))
-    icon_css = "\n".join(speaker_css) + "\n" + "\n".join(".i-%s{background-image:url(data:image/webp;base64,%s)}" % (p["slug"], p["icon"])
+    icon_css = speaker_css(registry) + "\n" + "\n".join(".i-%s{background-image:url(data:image/webp;base64,%s)}" % (p["slug"], p["icon"])
                          for p in registry.values() if p["icon"]) + "\n" + "\n".join(
         ".%s{background-image:url(data:image/webp;base64,%s)}" % (c, b) for b, c in ICON_POOL.items())
     items = []
@@ -1704,6 +1555,8 @@ def document(camp_name, missions, home_tabs, counts, total):
 <style>%s
 %s
 %s
+%s
+%s
 %s</style>
 </head>
 <body>
@@ -1713,50 +1566,16 @@ def document(camp_name, missions, home_tabs, counts, total):
 %s
 <footer><p>Rise of the Alliance by LoreCraft Designs. Warcraft characters and icons &copy; Blizzard Entertainment.</p></footer>
 </div>
-<script>%s</script>
+<script>%s
+%s</script>
 </body>
 </html>
-""" % (esc(camp_name), esc(camp_name), CSS.strip(), CAMPAIGN_CSS.strip(), SITE_CSS.strip(), icon_css, home,
-       "\n".join(views), SITE_JS.strip())
+""" % (esc(camp_name), esc(camp_name), CSS.strip(), CAMPAIGN_CSS.strip(), TR_CSS.strip(),
+       SITE_CSS.strip(), light_css(LIGHT_RULES + ROA_LIGHT_RULES), icon_css, home, "\n".join(views),
+       SITE_JS.strip(), TR_JS.strip())
 
 
 # ------------------------------------------------------------------------------------------ extra languages
-LANG_NAMES = {"UK": "Українська", "IT": "Italiano", "PL": "Polski", "DE": "Deutsch", "FR": "Français", "ES": "Español",
-              "PT": "Português", "CZ": "Čeština", "KR": "한국어", "RU": "Русский", "CN": "中文"}
-
-
-BADGE_CODE = {"UK": "uk", "IT": "it", "PL": "pl", "DE": "de", "FR": "fr", "ES": "es", "PT": "pt", "CZ": "cs", "KR": "ko",
-              "RU": "ru", "CN": "zh"}
-
-
-import base64
-
-
-def lang_badge_css(codes):
-    """.lb-<CODE>: the language badge gradient of archive/lang_indication/make_badges.py on the code letters."""
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "archive", "lang_indication"))
-    try:
-        import make_badges
-    except ImportError:
-        return ""
-    out = []
-    for c in codes:
-        pal = make_badges.PALETTE.get(BADGE_CODE.get(c, c.lower()))
-        if pal:
-            stops = pal[2] + pal[2][-2::-1]          # there and back: the moving gradient loops without a seam
-            name = pal[1]
-            size = max(7.0, min(11.0, 50.0 / (len(name) * (0.95 if re.search(r"[\u1100-\uffff]", name) else 0.66))))
-            # moving pattern behind the letters (like the crests of the faction sections): the code, small, in its colour
-            tile = ("<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><g fill='%s' opacity='.28' "
-                    "font-family='Arial' font-weight='700' font-size='8' transform='rotate(-14 16 16)'>"
-                    "<text x='1' y='11'>%s</text><text x='17' y='27'>%s</text></g></svg>" % (pal[2][2], c, c))
-            uri = "data:image/svg+xml;base64," + base64.b64encode(tile.encode()).decode()
-            out.append(".lb-%s b,.lb-%s i{background-image:linear-gradient(90deg,%s)}.lb-%s i::before{content:%s}"
-                       ".lb-%s i{font-size:%.1fpx}.lb-%s::before{background-image:url(%s)}" % (
-                           c, c, ",".join(stops), c, json.dumps(name, ensure_ascii=False), c, size, c, uri))
-    return "".join(out)
-
-
 def write_translations(camp_dir, site_dir, data):
     """site/l10n/<LANG>.json for every <Camp>/<LANG>/strings: {"names": {english speaker: tr}, "<map lower>": {sid: tr},
     "campaign": {sid: tr}}, matched by the hash of the English text (what tools/l10n.py builds with). -> [(code, n)]"""
@@ -1833,14 +1652,7 @@ def main():
                                os.path.dirname(os.path.abspath(a.out)), data)
     print("translations:", langs)
     page = open(a.out, encoding="utf-8").read()
-    switch = ('<div class="lang-switch" role="group" aria-label="Show a translation next to the English">'
-              '<span class="ls-label">Translation</span>%s<button type="button" class="ls-btn ls-layout" aria-pressed="false" '
-              'title="Rows or two columns (English left, translation right)">⇆ 2 col</button></div>' % "".join(
-                  '<button type="button" class="ls-btn" data-lang="%s" aria-pressed="false" title="%s · %d strings">%s'
-                  '</button>' % (c, LANG_NAMES.get(c, c), n, c) for c, n in langs))
-    badge_css = lang_badge_css([c for c, _ in langs])
-    page = page.replace("</head>", "<style>%s</style>\n</head>" % badge_css, 1)
-    open(a.out, "w", encoding="utf-8", newline="\n").write(page.replace("<script>", switch + "\n<script>", 1))
+    open(a.out, "w", encoding="utf-8", newline="\n").write(inject(page, langs))
     print("wrote %s (%d KB) and %s" % (os.path.normpath(a.out), len(doc.encode()) // 1024, os.path.normpath(dat)))
     print("campaign strings:", dict(counts), "| home tabs:", {k: (len(v["used"]), len(v["unused"])) for k, v in tabs.items()})
     for m, d in zip(missions, data["maps"]):

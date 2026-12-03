@@ -1,6 +1,6 @@
 """Forsaken Kingdom: build loadable plain .w3x maps + UI/CampaignInfoDLC01.txt for local testing.
 
-    python tools/fk_build.py <decrypted_dir> <lua_dir> <out_dir> [--maps HumanRE01 ...] [--tag "UA TEST"]
+    python tools/fk_build.py <decrypted_dir> <lua_dir> <out_dir> [--maps HumanRE01 ...] [--tag "UA TEST"] [--uk]
                              [--cache-prefix UA_TEST_] [--install "F:/Games/Warcraft III/_retail_"]
 
 <decrypted_dir>: `<Map>.files/` folders from w3xd-toolkit; <lua_dir>: `<Map>.lua` decompiled from war3map.luac
@@ -41,9 +41,20 @@ def story_ids(files):
     return {int(m.group(1)) for m in WTS.finditer(base) if not m.group(3) and m.group(4).strip()} - skip
 
 
-def tagged_wts(files, tag):
-    """{member name: bytes} for all war3map.wts of a map, story strings prefixed with the tag."""
-    ids = story_ids(files)
+def uk_strings(m):
+    """{STRING id: Ukrainian text} from FK/ukUA/<campaign>/<NN>_<Map>_<Title>/dialogue_uk.json, {} if there is none."""
+    root = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "FK", "ukUA")
+    hits = [p for p in glob.glob(os.path.join(root, "*", "*", "dialogue_uk.json"))
+            if os.path.basename(os.path.dirname(p)).split("_", 1)[1].startswith(m + "_")]
+    if not hits:
+        return {}
+    return {int(k): v["uk"] for k, v in json.load(open(hits[0], encoding="utf-8"))["strings"].items()}
+
+
+def localized_wts(files, tag, uk):
+    """{member name: bytes} for all war3map.wts of a map: Ukrainian strings put into every locale file; when the map has
+    no translation and a tag is given, story strings get the tag instead (shows which locale file the game reads)."""
+    ids = story_ids(files) if tag and not uk else set()
     out = {}
     paths = [("enUS", "war3map.wts")] + [
         (os.path.basename(os.path.dirname(p)).split(".")[0], os.path.relpath(p, files).replace("/", "\\"))
@@ -53,13 +64,38 @@ def tagged_wts(files, tag):
         bom = raw.startswith(b"\xef\xbb\xbf")
         text = raw.decode("utf-8-sig")
         def f(m):
-            if int(m.group(1)) not in ids or not m.group(4).strip():
+            i, nl = int(m.group(1)), m.group(2)
+            if i in uk:
+                body = uk[i].replace("\n", nl)
+            elif i in ids and m.group(4).strip():
+                body = "[%s in %s] %s" % (tag, loc, m.group(4))
+            else:
                 return m.group(0)
-            nl = m.group(2)
-            return "STRING %s%s%s{%s[%s in %s] %s%s" % (m.group(1), nl, m.group(3) or "", nl, tag, loc, m.group(4), m.group(5))
+            return "STRING %s%s%s{%s%s%s" % (m.group(1), nl, m.group(3) or "", nl, body, m.group(5))
         text = WTS.sub(f, text)
+        # some Blizzard locale files lack strings (HumanRE02 ptBR: 9 Rivendare lines): append them
+        missing = set(uk) - {int(x) for x in re.findall(r"^STRING (\d+)", text, re.M)}
+        if missing:
+            nl = "\r\n" if "\r\n" in text else "\n"
+            text = text.rstrip("\r\n") + nl + "".join(
+                nl + "STRING %d%s{%s%s%s}%s" % (i, nl, nl, uk[i].replace("\n", nl), nl, nl) for i in sorted(missing))
+            print("  %s: appended %d missing STRING ids" % (loc, len(missing)))
         out[rel] = (("\ufeff" if bom else "") + text).encode("utf-8")
     return out
+
+
+# unluac mistake found by tools/fk_lua_check.py (2026-12-02, all 396 World Editor item-drop functions of 18 maps):
+# the original `if canDrop and GetChangingUnit() ~= nil then canDrop = (GetChangingUnitPrevOwner() ==
+# Player(PLAYER_NEUTRAL_AGGRESSIVE)) end` is decompiled as `canDrop = canDrop and false`, so a creep that changes owner
+# (possession, charm) never drops its items. The replacement compiles to the original's instructions.
+DROP_BROKEN = re.compile(r"(?m)^(\s*)if GetChangingUnit\(\) ~= nil then\n(\s*)canDrop = canDrop and false\n")
+DROP_FIXED = (r"\1if canDrop and GetChangingUnit() ~= nil then\n"
+              r"\2canDrop = GetChangingUnitPrevOwner() == Player(PLAYER_NEUTRAL_AGGRESSIVE)\n")
+
+
+def fix_decompiler(src):
+    """Repairs known unluac mistakes. Returns (source, number of repairs)."""
+    return DROP_BROKEN.subn(DROP_FIXED, src)
 
 
 def patch_lua(src, built, cache_prefix):
@@ -68,6 +104,9 @@ def patch_lua(src, built, cache_prefix):
 
     def count(name, n):
         rep[name] = rep.get(name, 0) + n
+
+    src, n = fix_decompiler(src)
+    count("decompiler_fix_item_drop", n)
 
     # SetNextLevelBJ("Campaign\\ForsakenKingdom\\X.w3xd") and any other literal full map path
     def full(m):
@@ -118,7 +157,8 @@ def main():
     ap.add_argument("lua")
     ap.add_argument("out")
     ap.add_argument("--maps", nargs="*", default=HUMAN)
-    ap.add_argument("--tag", default=None)
+    ap.add_argument("--tag", default=None, help="mark story strings of maps without a Ukrainian translation")
+    ap.add_argument("--uk", action="store_true", help="put FK/ukUA/.../dialogue_uk.json into all locale war3map.wts")
     ap.add_argument("--cache-prefix", default="")
     ap.add_argument("--install", default=None, help="_retail_ folder to copy the result into")
     a = ap.parse_args()
@@ -129,8 +169,10 @@ def main():
         files = os.path.join(a.decrypted, m + ".files")
         lua, rep = patch_lua(open(os.path.join(a.lua, m + ".lua"), encoding="utf-8").read(), built, a.cache_prefix)
         put = {"war3map.lua": lua.encode("utf-8")}
-        if a.tag:
-            put.update(tagged_wts(files, a.tag))
+        uk = uk_strings(m) if a.uk else {}
+        if a.tag or uk:
+            put.update(localized_wts(files, a.tag, uk))
+        rep["uk_strings"] = len(uk)
         members = mpq_build.collect(files, drop=["war3map.luac"], put=put)
         data = mpq_build.build(members, m)
         open(os.path.join(mapdir, m + SUFFIX.replace(".w3x", "") + ".w3x"), "wb").write(data)

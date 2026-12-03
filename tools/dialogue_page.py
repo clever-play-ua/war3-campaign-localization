@@ -341,9 +341,9 @@ header{margin-bottom:28px}
 h1{font:700 clamp(36px,7vw,54px)/1.05 "Alegreya SC",Georgia,serif;margin:0 0 10px;letter-spacing:.01em;text-wrap:balance}
 .meta{color:var(--muted);font-size:16px;margin:0}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:22px 0 0}
-.chip{display:inline-flex;align-items:center;gap:7px;padding:4px 10px 4px 4px;border:1px solid var(--line);border-radius:999px;
+.chip{display:inline-flex;align-items:center;gap:7px;padding:4px 10px 4px 4px;border:1px solid var(--line);border-radius:7px;
 background:var(--panel);color:var(--ink);font:500 14px/1 "Alegreya Sans",system-ui,sans-serif;cursor:pointer}
-.chip .icon{width:26px;height:26px;border-radius:50%;box-shadow:none;font-size:10px}
+.chip .icon{width:26px;height:26px;border-radius:3px;box-shadow:0 0 0 1px #000,0 0 0 2px var(--frame);font-size:10px}
 .chip small{color:var(--muted);font-size:12px}
 .chip[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
 .tools{margin-left:auto;display:flex;gap:8px}
@@ -543,8 +543,8 @@ border:1px solid var(--line);border-radius:10px;background:var(--panel);color:va
 text-transform:uppercase;color:var(--muted);margin-top:6px}
 .mission-title{display:block;font:700 24px/1.15 "Alegreya SC",Georgia,serif;text-wrap:balance}
 .mission-stats{display:block;color:var(--muted);font-size:15px;margin-top:3px}
-.mission-cast{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px}
-.mission-cast .icon{width:26px;height:26px;border-radius:50%;box-shadow:0 0 0 1px var(--frame);font-size:10px}
+.mission-cast{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px;padding-left:2px}
+.mission-cast .icon{width:26px;height:26px;border-radius:3px;box-shadow:0 0 0 1px #000,0 0 0 2px var(--frame);font-size:10px}
 .arrow{color:var(--muted);font:400 26px/1 Georgia,serif}
 .hero-link{grid-template-columns:56px minmax(0,1fr) auto}
 .hero-link .icon{width:56px;height:56px}
