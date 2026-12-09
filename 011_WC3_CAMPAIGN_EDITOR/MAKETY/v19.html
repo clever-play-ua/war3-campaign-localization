@@ -1,0 +1,18 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const rows = [].concat(...["units", "heroes", "structures", "objects"].map(k => [].concat(...ENT[k].map(e => e.fields.map(f => ({ e, f }))))));
+document.body.insertAdjacentHTML("beforeend", topCompact("units") + `
+  <div class="col" style="height:${MH}">
+    <div class="row muted" style="padding:6px 16px;font-size:12px;gap:16px"><span>Tab — наступне поле · Enter — зберегти й далі</span>
+      <span class="grow"></span><span>щільний режим для швидкого перекладу</span></div>
+    <div class="etbl col scroll" style="padding:0 10px">
+      <div class="eh"><span style="width:16px"></span><span style="width:160px">anchor (поле об'єкта)</span>
+        <span style="flex:1">оригінал</span><span style="flex:1">переклад</span></div>
+      ${rows.map(({ e, f }) => `<div class="er" style="align-items:flex-start">
+        <span style="width:16px;padding-top:5px">${stDot(f.st)}</span>
+        <span class="mono muted ell" style="width:160px" title="${e.title}">${f.id}</span>
+        <span class="ell" style="flex:1;padding-top:3px">${plain(f.en)}</span>
+        <span class="ftr ${f.tr ? "" : "empty"}" style="flex:1;padding:4px 9px">${f.tr ? plain(f.tr) : "не перекладено"}</span></div>`).join("")}</div>
+  </div>`);
+label(19, "Щільний режим: багато рядків однієї категорії, швидкий ввід");
+</script></body></html>

@@ -1,0 +1,20 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const CP = [["Missions", 5, 62], ["Heroes", 24, 80], ["Units", 110, 55], ["Structures", 63, 40],
+  ["Artifacts", 18, 67], ["Objects", 8, 25], ["Other", 131, 90]];
+const stat = (n, v, c) => `<div class="panel col grow" style="padding:14px 16px"><div class="muted sc" style="font-size:14px">${n}</div>
+  <div class="sc" style="font-weight:700;font-size:26px;color:${c || "var(--ink)"}">${v}</div></div>`;
+document.body.insertAdjacentHTML("beforeend", titlebar() + `
+  <div class="wrap scroll" style="height:calc(900px - 34px)">
+    <p class="eyebrow">Огляд кампанії</p><h1 style="font-size:30px">${CAMP.name}</h1>
+    <div class="row" style="gap:14px;margin:16px 0 22px">
+      ${stat("Усього рядків", CAMP.total)}${stat("Перекладено", "61%", "var(--ok)")}
+      ${stat("Застаріло", 34, "var(--stale)")}${stat("Іконок нема → ?", 6, "var(--todo)")}${stat("Аудіо витягнуто", 92, "var(--blue)")}</div>
+    <div class="sc gold" style="font-size:16px;margin-bottom:6px">Прогрес за категоріями</div>
+    <div class="panel" style="padding:4px 16px">
+      ${CP.map(([n, c, p]) => `<div class="row" style="padding:11px 0;border-bottom:1px solid var(--line)">
+        <span class="sc" style="width:160px;font-size:17px">${n}</span><span class="muted mono" style="width:60px">${c}</span>
+        <span class="bar grow" style="height:6px"><i style="width:${p}%"></i></span><span class="pct">${p}%</span></div>`).join("")}</div>
+  </div>`);
+label(16, "Панель прогресу: статуси, медіа, прогрес за категоріями");
+</script></body></html>

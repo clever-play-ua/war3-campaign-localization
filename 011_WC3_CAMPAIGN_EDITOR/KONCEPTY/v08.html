@@ -1,0 +1,35 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.path { display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--line); font-size: 13.5px; }
+.seg { padding: 3px 10px; border-radius: 5px; background: var(--panel); border: 1px solid var(--line); white-space: nowrap; }
+.seg.last { border-color: var(--accent); }
+main { display: flex; height: calc(900px - 32px - 34px - 45px - 28px); }
+.mc { border-right: 1px solid var(--line); padding: 6px 0; }
+.mc h3 { padding: 6px 12px 8px; }
+.it { display: flex; align-items: center; gap: 8px; padding: 6px 12px; font-size: 13.5px; white-space: nowrap; }
+.it .c { margin-left: auto; color: var(--dim); font-size: 12px; }
+.it.sel { background: var(--sel); }
+.it.path-on { background: #34352d; }
+.it .ch { color: var(--dim); margin-left: 6px; }
+.ed { flex: 1; padding: 12px 16px; }
+</style></head><body><script src="data.js"></script><script>
+const s = selStr();
+const c1 = `<div class="it">★ Сама кампанія<span class="c">war3campaign.wts</span><span class="ch">›</span></div>` +
+  CAMP.maps.map(m => `<div class="it${m.sel ? ' path-on' : ''}"><span class="dot ${pct(m) === 100 ? 'done' : pct(m) ? 'draft' : 'todo'}"></span>${m.title}<span class="c">${pct(m)}%</span><span class="ch">›</span></div>`).join('') +
+  `<div class="hsep" style="margin:8px 0"></div><div class="it dim">📄 war3campaign.w3f (налаштування)</div><div class="it dim">🖼 обкладинки, музика: не текст</div>`;
+const groups = [['map', 'Назва й опис', 2], ['quest', 'Завдання', 4], ['dlg', 'Діалоги', 5], ['unit', 'Юніти', 3], ['abil', 'Здібності', 2], ['hint', 'Підказки', 2]];
+const c2 = groups.map(([k, g, n]) => `<div class="it${k === 'dlg' ? ' path-on' : ''}"><span class="badge ${k}">${KIND[k]}</span>${g}<span class="c">${n}</span><span class="ch">›</span></div>`).join('') +
+  `<div class="hsep" style="margin:8px 0"></div><div class="it dim">Усі рядки карти<span class="c">412</span></div>`;
+const c3 = STR.filter(x => x[1] === 'dlg').map(x => `<div class="it${x[0] === SEL ? ' sel' : ''}"><span class="dot ${x[5]}"></span><span class="mono" style="color:var(--blue);font-size:12px">${x[0]}</span><span style="overflow:hidden;text-overflow:ellipsis">${plain(x[3])}</span></div>`).join('');
+document.body.innerHTML = TITLE + MENU + `
+<div class="path"><div class="emblem sm">${CAMP.letter}</div><span class="seg">${CAMP.name} <span class="dim mono" style="font-size:11px">${CAMP.file}</span></span><span class="dim">›</span>
+  <span class="seg" style="color:var(--gold)">${MAP.title} <span class="dim mono" style="font-size:11px">${MAP.file}</span></span><span class="dim">›</span><span class="seg">Діалоги</span><span class="dim">›</span>
+  <span class="seg last mono" style="color:var(--blue)">STRING ${s[0]}</span></div>
+<main>
+  <div class="mc col" style="width:330px"><h3>Кампанія</h3>${c1}</div>
+  <div class="mc col" style="width:230px"><h3>Розділи карти</h3>${c2}</div>
+  <div class="mc col" style="width:330px"><h3>Діалоги</h3>${c3}</div>
+  <div class="ed col">${editorHTML()}</div></main>
+<div class="status"><span>${MAP.file}: ${MAP.done} / ${MAP.strings}</span><span class="grow"></span><span>● не збережено</span></div>`;
+label(8, 'колонки як у Finder: кожен крок углиб = нова колонка');
+</script></body></html>

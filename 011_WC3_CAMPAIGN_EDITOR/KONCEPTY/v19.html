@@ -1,0 +1,31 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="common2.css">
+<style>
+main { display: flex; gap: 20px; padding: 20px 26px; height: calc(900px - 32px - 34px); overflow: hidden; }
+.left { width: 360px; flex: none; }
+.right { flex: 1; overflow: hidden; }
+.opt { background: var(--panel); border: 1px solid var(--line); border-radius: 9px; padding: 13px 15px; margin-bottom: 10px; }
+.opt b { display: block; margin-bottom: 2px; } .opt .d { color: var(--dim); font-size: 12.5px; }
+</style></head><body class="day"><script src="data.js"></script><script src="data2.js"></script><script>
+document.body.innerHTML = topbar() + `
+<main>
+  <div class="left col">
+    <h3 style="margin-bottom:10px">Експорт / імпорт (JSON)</h3>
+    <div class="opt"><b>Експортувати все</b><div class="d">Усі рядки вибраного WTS одним файлом для перекладу деінде.</div></div>
+    <div class="opt"><b>Лише нові / неперекладені</b><div class="d">Малий файл для нейромережі — переклав і повернув назад (офлайн, без ключа).</div></div>
+    <div class="opt"><b>Імпортувати JSON</b><div class="d">Повернути перекладений файл. Коди перевіряються на вході.</div></div>
+    <div class="drop" style="margin-top:6px">⬇ Перетягніть перекладений JSON сюди</div>
+  </div>
+  <div class="right col">
+    <div class="lbl">Структура (захищена: коди сховані в плейсхолдери <span class="code" style="color:var(--pink)">{1}…{/1}</span>)</div>
+    ${jsonPanelHTML()}
+    <div class="lbl" style="margin-top:14px">Перевірка на імпорті</div>
+    <div class="valid ok" style="margin-bottom:8px">✔ Intro_002: плейсхолдери й теги збігаються з оригіналом</div>
+    <div class="valid err">✘ Intro_003: у перекладі бракує <span class="code">{/1}</span> — рядок не імпортовано</div>
+    <div class="ins" style="margin-top:14px;font-size:13px;line-height:1.6">
+      <b>Гомер бачить лише текст.</b> Кольори, <span class="code">|n</span> та лицеві теги замінені на <span class="code" style="color:var(--pink)">{1}</span>,
+      які не можна зламати. У самому застосунку — ще й живе превью «як у грі».</div>
+  </div>
+</main>`;
+label(19, 'JSON: захищена структура, плейсхолдери, валідація на імпорті');
+</script></body></html>

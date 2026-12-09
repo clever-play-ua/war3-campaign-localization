@@ -1,0 +1,43 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+main { display: flex; height: calc(900px - 32px - 34px - 28px); }
+.left { width: 290px; border-right: 1px solid var(--line); padding: 10px 8px; }
+.doc { flex: 1; padding: 0 0 20px; }
+.dochead { position: sticky; top: 0; padding: 16px 40px 12px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.dochead .t { font: 700 26px Georgia, serif; color: var(--gold); }
+.page { padding: 8px 40px; max-width: 860px; }
+.sec { margin: 18px 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--purple); display: flex; gap: 8px; align-items: center; }
+.sec::after { content: ""; flex: 1; height: 1px; background: #3a3354; }
+.line { display: grid; grid-template-columns: 140px 1fr; gap: 4px 16px; padding: 8px 10px; border-radius: 6px; }
+.line .who { color: var(--orange); font-weight: 600; font-size: 13px; text-align: right; padding-top: 1px; }
+.line .en { color: #9a9580; font-size: 13px; }
+.line .uk { font-size: 15px; }
+.line .uk.empty { color: var(--todo); font-style: italic; font-size: 13px; }
+.line.sel { background: var(--sel); box-shadow: inset 3px 0 0 var(--accent); }
+.line .id { font-family: Consolas, monospace; font-size: 11px; color: var(--blue); text-align: right; }
+.right { width: 330px; border-left: 1px solid var(--line); padding: 14px; }
+.chk { display: flex; gap: 8px; font-size: 13px; padding: 4px 0; }
+</style></head><body><script src="data.js"></script><script>
+const L = (s, who) => `<div class="line${s[0] === SEL ? ' sel' : ''}"><div class="who">${who}</div>
+  ${s[0] === SEL ? `<div class="col"><div class="en">${wc3(s[3])}</div><div class="field edit" style="margin-top:4px;font-size:15px">${wc3raw(s[4])}<span class="caret"></span></div></div>`
+  : `<div class="col"><div class="en">${wc3(s[3])}</div><div class="uk${s[4] ? '' : ' empty'}">${s[4] ? wc3(s[4]) : 'не перекладено, клік щоб перекласти'}</div></div>`}
+  <div class="id">STRING ${s[0]}</div><div></div></div>`;
+document.body.innerHTML = TITLE + MENU + `<main>
+  <div class="left col"><div class="row" style="padding:4px 8px 12px"><div class="emblem sm">${CAMP.letter}</div><b>${CAMP.name}</b></div>
+    <div class="mono dim" style="font-size:11px;padding:0 8px 10px">${CAMP.path}</div>${missionsHTML({ file: false })}</div>
+  <div class="doc col"><div class="dochead"><div class="dim" style="font-size:12px">${CAMP.name} › ${MAP.file}</div><div class="t">${MAP.title}</div>
+    <div class="row" style="margin-top:6px"><span class="chip on">Читати як сценарій</span><span class="chip">Таблиця</span><span class="grow"></span><span class="dim">${MAP.done} / ${MAP.strings} перекладено</span></div></div>
+    <div class="page">
+      <div class="sec">Карта</div>${L(STR[0], 'Назва')}${L(STR[1], 'Опис')}
+      <div class="sec">Ролик «Intro Cinematic»</div>${L(STR[6], 'Капітан Гальдрін')}${L(STR[8], 'Розвідниця Міра')}${L(STR[9], 'Капітан Гальдрін')}
+      <div class="sec">Завдання</div>${L(STR[2], 'Головне')}${L(STR[3], 'Опис')}${L(STR[5], 'Додаткове')}
+    </div></div>
+  <div class="right col"><h3>Як у грі</h3><div style="margin-top:8px">${dialoguePreview()}</div>
+    <h3 style="margin-top:20px">Перевірка рядка</h3>
+    <div class="chk"><span style="color:var(--ok)">✔</span>кольорові коди |c…|r на місці (1 з 1)</div>
+    <div class="chk"><span style="color:var(--ok)">✔</span>довжина: 61 символ (оригінал 58)</div>
+    <div class="chk"><span style="color:var(--orange)">!</span>«капітане»: у главі 1 перекладено «пане капітане»</div>
+    <h3 style="margin-top:20px">Глосарій</h3><div class="chk"><span class="mono" style="color:var(--blue)">Thane</span>→ тан</div><div class="chk"><span class="mono" style="color:var(--blue)">Dun Varrok</span>→ Дун-Варрок</div></div>
+</main><div class="status"><span>${CAMP.file} › ${MAP.file}</span><span class="grow"></span><span>● не збережено</span></div>`;
+label(5, 'сценарій: рядки читаються як текст п\'єси');
+</script></body></html>

@@ -1,0 +1,24 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="common2.css">
+<style>
+main { padding: 18px 26px; height: calc(900px - 32px - 34px); overflow: hidden; }
+</style></head><body class="night"><script src="data.js"></script><script src="data2.js"></script><script>
+document.body.innerHTML = topbar() + `
+<main class="col">
+  <div class="crumbs" style="margin-bottom:12px"><b style="font-size:16px">Синхронізація перекладу</b>
+    <span class="sep">›</span><span class="file">стара версія → нова версія кампанії</span></div>
+  <div class="row" style="gap:12px;margin-bottom:14px">
+    <div class="ins grow"><div class="dim" style="font-size:12px">Готовий переклад</div><b class="mono">ShadowsOfTheNorth_uk_v3.json</b></div>
+    <span class="dim" style="font-size:20px">→</span>
+    <div class="ins grow"><div class="dim" style="font-size:12px">Нова версія кампанії</div><b class="mono">ShadowsOfTheNorth_v4.w3n</b></div></div>
+  <div class="row" style="gap:8px;margin-bottom:8px"><span class="chip on">Усі</span><span class="chip">змінені · 1</span>
+    <span class="chip">нові · 1</span><span class="chip">видалені · 1</span>
+    <span class="grow"></span><span class="dim" style="font-size:12px">матч за тригером / об'єктом, не за номером рядка</span></div>
+  <div class="panel scroll grow">${syncRowsHTML()}${syncRowsHTML()}</div>
+  <div class="row" style="margin-top:14px"><span class="badge new">1 нова фраза без перекладу</span>
+    <span class="dim" style="font-size:12px">перенести готове автоматично, чіпати лише змінені й нові</span>
+    <span class="grow"></span><button class="btn">Вивантажити нові рядки для нейромережі</button>
+    <button class="btn primary">Перенести переклад у нову версію</button></div>
+</main>`;
+label(13, 'Синк: стара версія → нова, класифікація рядків');
+</script></body></html>

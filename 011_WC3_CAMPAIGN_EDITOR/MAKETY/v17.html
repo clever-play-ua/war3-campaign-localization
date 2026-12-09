@@ -1,0 +1,15 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const all = [].concat(ENT.heroes, ENT.units, ENT.structures, ENT.artifacts, ENT.objects);
+document.body.insertAdjacentHTML("beforeend", titlebar() + `
+  <div class="wrap scroll" style="height:calc(900px - 34px)">
+    <p class="eyebrow">Аудит іконок</p>
+    <h1 style="font-size:28px">Іконки з гри — <span class="gold">148</span> знайдено · <span style="color:var(--todo)">6</span> нема</h1>
+    <p class="meta">Де іконку дістати не вдалося — показуємо знак питання (лагодиться логікою доставання, не вручну).</p>
+    <div class="cards" style="grid-template-columns:repeat(4,1fr);margin-top:18px">
+      ${all.map(e => `<div class="gcard" style="flex-direction:column;align-items:center;text-align:center;gap:8px">
+        ${iconHTML(e, "lg")}<div class="sc" style="font-size:16px">${e.title}</div>
+        <span class="badge ${e.found ? "st-done" : "st-todo"}">${e.found ? "є" : "нема → ?"}</span></div>`).join("")}</div>
+  </div>`);
+label(17, "Аудит іконок: сітка сутностей, знак питання де іконки нема");
+</script></body></html>

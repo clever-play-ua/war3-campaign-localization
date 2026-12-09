@@ -1,0 +1,9 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+document.body.insertAdjacentHTML("beforeend", topCompact("missions") + `
+  <div class="scroll" style="height:${MH};padding:12px 40px 0;max-width:900px;margin:0 auto">
+    <div class="scene-head" style="margin-bottom:0">Chapter One: Southshore <code>WC2Human01.w3x</code></div>
+    ${SCENES.map(sceneHTML).join("")}
+  </div>`);
+label(6, "Місія: діалоги за тригерами — репліки з озвучкою та перекладом");
+</script></body></html>

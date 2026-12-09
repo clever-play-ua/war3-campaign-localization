@@ -1,0 +1,16 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+document.body.insertAdjacentHTML("beforeend", titlebar()
+  + `<div class="wrap scroll" style="height:calc(900px - 34px)">${header("artifacts")}${entityCard(ENT.artifacts[0], 1)}</div>`
+  + `<div class="modal"><div class="sheet">
+      <p class="eyebrow">Збереження</p><h1 style="font-size:26px;margin:0 0 4px">Зберегти переклад</h1>
+      <p class="muted" style="margin:0 0 16px">Переклад готовий. Як зберегти українську версію?</p>
+      <div class="omode on"><div class="oi">📦</div><div class="col"><b>Окрема версія — працює на будь-якій локалізації</b>
+        <div class="muted" style="font-size:13px">Створити окремий файл <b class="mono">CSW_Rise_of_the_Alliance_ukUA.w3n</b>, англійську всередині замінено. Побачать усі гравці.</div></div></div>
+      <div class="omode"><div class="oi">➕</div><div class="col"><b>Додати локалізацію в наявний файл</b>
+        <div class="muted" style="font-size:13px">Покласти в <b class="mono">_Locales\\ukUA.w3mod\\war3map.wts</b>. <span style="color:var(--stale)">Побачать лише ті, у кого клієнт гри українською.</span></div></div></div>
+      <div class="row" style="margin-top:16px"><span class="muted" style="font-size:12px">✔ перевірки пройдено · атомарний запис у копію</span>
+        <span class="grow"></span><button class="btn">Скасувати</button><button class="btn primary">Зберегти</button></div>
+    </div></div>`);
+label(12, "Збереження: два режими виводу (окремий файл / _Locales)");
+</script></body></html>

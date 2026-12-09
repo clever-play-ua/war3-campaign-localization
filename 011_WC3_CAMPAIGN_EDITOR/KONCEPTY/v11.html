@@ -1,0 +1,24 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="common2.css">
+<style>
+main { display: flex; height: calc(900px - 32px - 34px - 28px); }
+.c1 { width: 300px; border-right: 1px solid var(--line); padding: 8px; overflow: hidden; }
+.c2 { flex: 1; border-right: 1px solid var(--line); padding: 2px 10px; overflow: hidden; }
+.c3 { width: 440px; padding: 12px 16px; overflow: hidden; }
+.head { display: flex; align-items: center; gap: 8px; padding: 10px 8px 8px; }
+</style></head><body class="night"><script src="data.js"></script><script src="data2.js"></script><script>
+document.body.innerHTML = topbar() + `
+<main>
+  <div class="c1 col">
+    <div class="row" style="padding:8px 6px"><div class="emblem sm">${CAMP.letter}</div>
+      <div class="col"><b>${CAMP.name}</b><span class="dim mono" style="font-size:11px">${CAMP.file}</span></div></div>
+    <div class="head"><h3>Виберіть WTS для правки</h3></div>${wtsPickHTML()}</div>
+  <div class="c2 col"><div class="head"><h3>Репліки за тригерами — ${MAP.file}</h3><span class="grow"></span>
+    <span class="dim" style="font-size:12px">прив'язка: тригер, не номер рядка</span></div>
+    <div class="scroll col">${scriptHTML()}</div></div>
+  <div class="c3 col">${editor2HTML()}</div>
+</main>
+<div class="status"><span>${MAP.file}: ${MAP.done}/${MAP.strings}</span><span>● незбережено: 3 (авто-копія 1.5 с тому)</span>
+  <span class="grow"></span><span>робоча папка застосунку · UTF-8 · \\r\\n</span></div>`;
+label(11, 'Триггер-first: WTS · репліки за тригерами · редактор');
+</script></body></html>

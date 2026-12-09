@@ -1,0 +1,50 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+body.menu .pop { display: block; }
+.where { display: flex; align-items: center; gap: 0; padding: 14px 24px; border-bottom: 1px solid var(--line); }
+.pick { display: flex; align-items: center; gap: 10px; padding: 6px 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); }
+.pick .k { font-size: 11px; color: var(--dim); }
+.pick .v { font-size: 17px; font-weight: 700; }
+.pick.open { border-color: var(--accent); }
+.arrow { color: #6e6a58; font-size: 22px; padding: 0 14px; }
+main { display: flex; height: calc(900px - 32px - 34px - 85px - 28px); }
+.queue { width: 280px; border-right: 1px solid var(--line); padding: 10px 0; }
+.q { padding: 6px 16px; font-size: 13px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.q.cur { color: var(--fg); background: var(--sel); box-shadow: inset 3px 0 0 var(--accent); }
+.stage { flex: 1; display: flex; justify-content: center; padding: 26px; }
+.card { width: 760px; }
+.card .en { font-size: 20px; line-height: 1.5; color: #d8d4bd; }
+.card .uk { font-size: 22px; line-height: 1.5; min-height: 110px; padding: 14px 16px; }
+.pop { display: none; position: absolute; top: 160px; left: 250px; width: 470px; background: #2b2c25; border: 1px solid #55564a; border-radius: 10px;
+  box-shadow: 0 16px 50px #000c; padding: 8px; z-index: 5; }
+.side { width: 260px; border-left: 1px solid var(--line); padding: 16px; }
+.stat { font-size: 30px; font-weight: 700; }
+</style></head><body><script src="data.js"></script><script>
+const s = selStr();
+document.body.innerHTML = TITLE + MENU + `
+<div class="where"><div class="emblem">${CAMP.letter}</div><div style="width:12px"></div>
+  <div class="pick"><div class="col"><span class="k">Кампанія · ${CAMP.file}</span><span class="v">${CAMP.name}</span></div><span class="dim">▾</span></div>
+  <span class="arrow">›</span>
+  <div class="pick open"><div class="col"><span class="k">Завдання · ${MAP.file}</span><span class="v" style="color:var(--gold)">${MAP.title}</span></div><span class="dim">▴</span></div>
+  <span class="arrow">›</span>
+  <div class="pick"><div class="col"><span class="k">Рядок</span><span class="v mono" style="color:var(--blue)">STRING ${s[0]}</span></div></div>
+  <span class="grow"></span><span class="kbd">Ctrl+P</span><span class="dim" style="margin-left:8px">перейти куди завгодно</span></div>
+<div class="pop">${missionsHTML()}</div>
+<main>
+  <div class="queue col"><h3 style="padding:0 16px 8px">Черга: не перекладені</h3>
+    ${STR.filter(x => x[5] !== 'done').map(x => `<div class="q${x[0] === SEL ? ' cur' : ''}"><span class="mono" style="color:var(--blue)">${x[0]}</span>&nbsp; ${plain(x[3])}</div>`).join('')}</div>
+  <div class="stage"><div class="card col">
+    <div class="row"><span class="badge dlg">Діалог</span><span class="dim">${s[2]} · Розвідниця Міра</span></div>
+    <div class="en" style="margin-top:14px">${wc3(s[3])}</div>
+    <div class="field edit uk" style="margin-top:16px">${wc3raw(s[4])}<span class="caret"></span></div>
+    <div class="row" style="margin-top:12px"><button class="btn">← Назад</button><span class="grow"></span><span class="dim">Enter = готово і далі · Ctrl+Enter = лишити чернеткою</span>
+      <button class="btn primary">Готово →</button></div>
+    <div style="margin-top:22px">${dialoguePreview()}</div></div></div>
+  <div class="side col"><h3>Ця карта</h3><div class="stat">${pct(MAP)}%</div><div class="bar thick"><i style="width:${pct(MAP)}%"></i></div>
+    <div class="dim" style="margin-top:6px">${MAP.done} з ${MAP.strings}, лишилось ${MAP.strings - MAP.done}</div>
+    <h3 style="margin-top:24px">Уся кампанія</h3><div class="stat">42%</div><div class="bar thick"><i style="width:42%"></i></div>
+    <div class="dim" style="margin-top:6px">${CAMP.done} з ${CAMP.strings}</div></div>
+</main><div class="status"><span>фокус: один рядок за раз</span><span class="grow"></span><span>● не збережено</span></div>`;
+if (location.hash === '#menu') document.body.classList.add('menu');
+label(7, 'фокус: один рядок великим, вибір завдання списком, що випадає');
+</script></body></html>

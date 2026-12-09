@@ -1,0 +1,48 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+main { display: flex; height: calc(900px - 32px - 34px - 28px); }
+.tree { width: 400px; border-right: 1px solid var(--line); padding: 8px 6px; font-size: 13.5px; }
+.n { display: flex; align-items: center; gap: 7px; padding: 4px 6px; border-radius: 4px; white-space: nowrap; }
+.n:hover { background: var(--hover); }
+.n.sel { background: var(--sel); box-shadow: inset 3px 0 0 var(--accent); }
+.n .tw { width: 12px; color: var(--dim); font-size: 10px; }
+.n .cnt { margin-left: auto; font-size: 12px; color: var(--dim); }
+.n.camp { font-weight: 700; font-size: 15px; padding: 8px 6px; }
+.n.map b { font-weight: 600; }
+.ed { flex: 1; padding: 16px 24px; }
+.crumbbar { padding: 10px 14px; border-radius: 8px; background: var(--panel); border: 1px solid var(--line); }
+.two { display: flex; gap: 16px; }
+.two > div { flex: 1; }
+.big { font-size: 15px; min-height: 120px; }
+</style></head><body><script src="data.js"></script><script>
+const I = (d, html, cls = '') => `<div class="n ${cls}" style="padding-left:${6 + d * 18}px">${html}</div>`;
+const groups = [['map', 'Назва й опис карти', 2, 0], ['quest', 'Завдання', 4, 1], ['dlg', 'Діалоги', 5, 1], ['unit', 'Юніти й герої', 3, 2], ['abil', 'Здібності', 2, 0], ['hint', 'Підказки', 2, 2]];
+let tree = I(0, `<span class="tw">▼</span><div class="emblem sm">${CAMP.letter}</div>${CAMP.name}<span class="cnt">42%</span>`, 'camp');
+tree += I(1, `<span class="tw"></span>★ <span>Сама кампанія</span><span class="dim mono" style="font-size:11.5px">war3campaign.wts</span><span class="cnt">24</span>`);
+for (const m of CAMP.maps) {
+  tree += I(1, `<span class="tw">${m.sel ? '▼' : '▶'}</span><span class="dot ${pct(m) === 100 ? 'done' : pct(m) ? 'draft' : 'todo'}"></span><b>${m.title}</b><span class="cnt">${pct(m)}%</span>`, 'map');
+  if (m.sel) for (const [k, g, c, todo] of groups) {
+    tree += I(2, `<span class="tw">${k === 'dlg' ? '▼' : '▶'}</span><span class="badge ${k}">${KIND[k]}</span>${g}<span class="cnt">${c}${todo ? ` · <span style="color:var(--todo)">${todo} ✗</span>` : ''}</span>`);
+    if (k === 'dlg') for (const s of STR.filter(s => s[1] === 'dlg'))
+      tree += I(3, `<span class="dot ${s[5]}"></span><span class="mono" style="color:var(--blue);font-size:12px">STRING ${s[0]}</span><span class="dim" style="overflow:hidden;text-overflow:ellipsis">${plain(s[3])}</span>`, s[0] === SEL ? 'sel' : '');
+  }
+}
+const s = selStr();
+document.body.innerHTML = TITLE + MENU + `<main>
+  <div class="tree col"><div class="search" style="margin:4px 4px 10px">Пошук у кампанії…</div>${tree}</div>
+  <div class="ed col">
+    <div class="crumbbar crumbs"><div class="emblem sm">${CAMP.letter}</div><b>${CAMP.name}</b><span class="sep">›</span>
+      <b style="color:var(--gold)">${MAP.title}</b><span class="file">${MAP.file}</span><span class="sep">›</span>Діалоги<span class="sep">›</span>
+      <b class="mono" style="color:var(--blue)">STRING ${s[0]}</b><span class="grow"></span><span class="dim">рядок 9 з 412</span></div>
+    <div class="lbl" style="margin-top:16px">${s[2]} · мовець: <b style="color:#ddd">Розвідниця Міра</b> (STRING 35)</div>
+    <div class="two"><div><div class="lbl">Оригінал</div><div class="field src big">${wc3raw(s[3])}</div></div>
+      <div><div class="lbl">Переклад<span class="grow"></span><span class="badge">чернетка</span></div><div class="field edit big">${wc3raw(s[4])}<span class="caret"></span></div></div></div>
+    <div class="row" style="margin-top:12px"><button class="btn">Копіювати оригінал</button><button class="btn">Вставити колір |c</button><span class="grow"></span>
+      <button class="btn">← Alt+↑</button><button class="btn primary">Готово, далі ↓</button></div>
+    <div class="lbl" style="margin-top:22px">Як у грі</div>${dialoguePreview()}
+    <div class="lbl" style="margin-top:18px">Сусідні рядки цього тригера</div>
+    <div class="panel col">${STR.filter(x => x[1] === 'dlg').map(x => strRowHTML(x, { kind: false })).join('')}</div>
+  </div></main>
+<div class="status"><span>${CAMP.file}</span><span>›</span><span>${MAP.file}: ${MAP.done} / ${MAP.strings}</span><span class="grow"></span><span>● не збережено</span></div>`;
+label(2, 'одне дерево: кампанія › карти › розділи › рядки');
+</script></body></html>

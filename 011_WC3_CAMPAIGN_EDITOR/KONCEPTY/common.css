@@ -1,0 +1,117 @@
+/* concepts of a Warcraft III campaign / map localisation editor: shared colours and pieces (dark = Sublime-like) */
+:root {
+  --bg: #1e1f1c; --panel: #23241f; --field: #272822; --fg: #f8f8f2; --dim: #a59f85; --line: #3e3d32;
+  --hover: #33342c; --sel: #49483e; --accent: #a6e22e; --gold: #ffcc00; --blue: #66d9ef; --pink: #f92672;
+  --orange: #fd971f; --purple: #ae81ff; --ok: #a6e22e; --todo: #f92672; --draft: #e6db74;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { width: 1440px; height: 900px; overflow: hidden; background: var(--bg); color: var(--fg);
+  font: 14px "Segoe UI", system-ui, sans-serif; }
+.mono { font-family: Consolas, "Cascadia Mono", monospace; }
+.dim { color: var(--dim); }
+.grow { flex: 1; }
+.row { display: flex; align-items: center; gap: 8px; }
+.col { display: flex; flex-direction: column; min-height: 0; min-width: 0; }
+.scroll { overflow: hidden; }
+h3 { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
+
+/* the variant label in the corner of every screenshot */
+.vlabel { position: fixed; right: 10px; bottom: 8px; background: var(--pink); color: #fff; padding: 3px 10px;
+  border-radius: 10px; font-size: 12px; font-weight: 600; opacity: .9; z-index: 99; }
+
+/* title bar + menu (the same in every variant) */
+.titlebar { height: 32px; display: flex; align-items: center; gap: 10px; padding: 0 12px; background: #161714;
+  font-size: 12.5px; color: #cfcab0; border-bottom: 1px solid #000; }
+.titlebar .logo { width: 18px; height: 18px; border-radius: 4px; background: linear-gradient(135deg, #2b6fb5, #0e2c55);
+  color: var(--gold); font: 700 11px/18px Georgia, serif; text-align: center; }
+.titlebar .wc { margin-left: auto; letter-spacing: 18px; color: #888; }
+.menubar { height: 34px; display: flex; align-items: center; gap: 2px; padding: 0 8px; border-bottom: 1px solid var(--line); }
+.menubar span { padding: 4px 10px; border-radius: 4px; }
+.menubar .right { margin-left: auto; color: var(--dim); font-size: 13px; }
+
+/* campaign emblem */
+.emblem { width: 44px; height: 44px; border-radius: 50%; flex: none; display: grid; place-items: center;
+  background: radial-gradient(circle at 35% 30%, #4b7fbf, #10243f 70%); border: 2px solid #8a7a45;
+  color: var(--gold); font: 700 20px Georgia, serif; box-shadow: 0 0 0 3px #1a1a16, 0 2px 10px #000; }
+.emblem.sm { width: 28px; height: 28px; font-size: 13px; border-width: 1.5px; }
+.emblem.lg { width: 72px; height: 72px; font-size: 32px; }
+
+/* progress */
+.bar { height: 5px; border-radius: 3px; background: #3a3b33; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--accent); }
+.bar.thick { height: 8px; }
+.pct { font-size: 12px; color: var(--dim); min-width: 34px; text-align: right; }
+.ring { --p: 40; width: 34px; height: 34px; border-radius: 50%; flex: none; display: grid; place-items: center;
+  background: conic-gradient(var(--accent) calc(var(--p) * 1%), #3a3b33 0); font-size: 10px; }
+.ring::before { content: ""; position: absolute; }
+.ring > b { width: 26px; height: 26px; border-radius: 50%; background: var(--panel); display: grid; place-items: center;
+  font-weight: 600; font-size: 9.5px; }
+
+/* status */
+.dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.dot.done { background: var(--ok); } .dot.todo { background: var(--todo); } .dot.draft { background: var(--draft); }
+.dot.warn { background: var(--orange); }
+.badge { font-size: 11px; padding: 1px 7px; border-radius: 9px; background: #3a3b33; color: #ddd; white-space: nowrap; }
+.badge.quest { background: #4a3d12; color: #ffd75e; } .badge.dlg { background: #123c46; color: #8be4f6; }
+.badge.unit { background: #3a2650; color: #cdb2ff; } .badge.abil { background: #213d14; color: #b9ef8a; }
+.badge.map { background: #4a2216; color: #ffb38a; } .badge.hint { background: #3a3a3a; color: #ccc; }
+.badge.warn { background: #5a3a0a; color: #ffc46b; }
+
+/* mission rows */
+.mission { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 6px; cursor: default; }
+.mission:hover { background: var(--hover); }
+.mission.sel { background: var(--sel); box-shadow: inset 3px 0 0 var(--accent); }
+.mission .num { width: 26px; height: 26px; border-radius: 6px; background: #34352d; display: grid; place-items: center;
+  font: 600 12px Georgia, serif; color: var(--gold); flex: none; }
+.mission .t { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mission .f { font-size: 11.5px; color: var(--dim); }
+
+/* string rows */
+.srow { display: flex; align-items: center; gap: 8px; padding: 5px 10px; border-bottom: 1px solid #2c2d27;
+  white-space: nowrap; }
+.srow:hover { background: var(--hover); }
+.srow.sel { background: var(--sel); box-shadow: inset 3px 0 0 var(--accent); }
+.srow .id { font-family: Consolas, monospace; color: var(--blue); font-size: 12.5px; width: 82px; flex: none; }
+.srow .txt { overflow: hidden; text-overflow: ellipsis; flex: 1; min-width: 0; }
+.srow .tr { overflow: hidden; text-overflow: ellipsis; flex: 1; min-width: 0; color: #d8d4bd; }
+.srow .tr.empty { color: #6e6a58; font-style: italic; }
+
+/* editor */
+.field { background: var(--field); border: 1px solid var(--line); border-radius: 5px; padding: 9px 11px; line-height: 1.5; }
+.field.src { color: #d8d4bd; }
+.field.edit { border-color: var(--accent); box-shadow: 0 0 0 1px #a6e22e40; min-height: 74px; }
+.field.edit .caret { display: inline-block; width: 1.5px; height: 17px; background: var(--fg); vertical-align: -3px; }
+.code { font-family: Consolas, monospace; font-size: 12.5px; }
+.lbl { font-size: 12px; color: var(--dim); margin: 10px 0 4px; display: flex; align-items: center; gap: 8px; }
+.btn { background: #34352f; border: 1px solid #45463c; color: var(--fg); border-radius: 5px; padding: 5px 12px; font-size: 13px; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #1e1f1c; font-weight: 600; }
+.search { background: var(--field); border: 1px solid var(--line); border-radius: 5px; padding: 6px 10px; color: var(--dim); }
+.chip { font-size: 12px; padding: 3px 10px; border-radius: 12px; border: 1px solid var(--line); color: #ddd; white-space: nowrap; }
+.chip.on { background: #3d4a1e; border-color: #6f8f22; color: #e6ffb0; }
+
+/* in-game previews (no game art: drawn with CSS) */
+.preview { background: #0b0d12; border: 1px solid #3c3524; border-radius: 6px; padding: 12px; color: #fff;
+  font: 14px "Frutiger", "Segoe UI", sans-serif; }
+.pv-title { font-size: 11px; color: var(--dim); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 6px; }
+.portrait { width: 64px; height: 76px; flex: none; border: 2px solid #8a7a45; border-radius: 3px;
+  background: linear-gradient(160deg, #3b4b5e, #121820); display: grid; place-items: center; color: #8a9bb0; font-size: 26px; }
+.cine { background: linear-gradient(#000, #000) top / 100% 18px no-repeat, linear-gradient(#000, #000) bottom / 100% 18px no-repeat,
+  linear-gradient(160deg, #1d2b20, #0d1310 60%, #20160c); }
+.questlog { background: linear-gradient(#1b1710, #0f0d09); border: 2px solid #6b5a2c; border-radius: 4px; padding: 10px 12px; }
+.questlog .qt { color: var(--gold); font-weight: 700; margin-bottom: 4px; }
+.tooltip { background: rgba(0, 0, 0, .88); border: 1px solid #555; border-radius: 3px; padding: 8px 10px; font-size: 13px; }
+
+/* breadcrumbs: where am I */
+.crumbs { display: flex; align-items: center; gap: 8px; font-size: 13.5px; white-space: nowrap; }
+.crumbs .sep { color: #6e6a58; }
+.crumbs b { font-weight: 600; }
+.crumbs .file { font-family: Consolas, monospace; font-size: 12px; color: var(--dim); }
+
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.vsep { width: 1px; background: var(--line); align-self: stretch; }
+.hsep { height: 1px; background: var(--line); }
+.kbd { font-family: Consolas, monospace; font-size: 11px; border: 1px solid #55564a; border-bottom-width: 2px; border-radius: 4px;
+  padding: 0 5px; color: #ddd; }
+.status { height: 28px; display: flex; align-items: center; gap: 16px; padding: 0 12px; border-top: 1px solid var(--line);
+  font-size: 12.5px; color: var(--dim); }

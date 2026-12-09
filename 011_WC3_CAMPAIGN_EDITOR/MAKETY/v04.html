@@ -1,0 +1,17 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const list = ENT.heroes.concat(ENT.units, ENT.structures);
+document.body.insertAdjacentHTML("beforeend", topCompact("units") + `
+  <div class="col" style="height:${MH}">
+    <div class="etbl col scroll" style="padding:0 10px">
+      <div class="eh"><span style="width:40px"></span><span style="flex:1">сутність</span><span style="width:170px">категорія</span>
+        <span style="width:90px">текстів</span><span style="width:140px">прогрес</span><span style="width:16px"></span></div>
+      ${list.map(e => { const d = e.fields.filter(f => f.st === "done").length, p = Math.round(d / e.fields.length * 100);
+        return `<div class="er">${iconHTML(e, "sm")}<span class="t name ${e.cls || ""}" style="flex:1;font-size:17px">${e.title}</span>
+          <span class="muted ell" style="width:170px;font-size:13px">${e.kind}</span>
+          <span class="mono muted" style="width:90px">${d}/${e.fields.length}</span>
+          <span style="width:140px" class="row"><span class="bar grow"><i style="width:${p}%"></i></span><span class="pct">${p}%</span></span>
+          <span style="width:16px">${stDot(e.fields[0].st)}</span></div>`; }).join("")}
+    </div></div>`);
+label(4, "Таблиця сутностей: значок · назва · категорія · прогрес");
+</script></body></html>

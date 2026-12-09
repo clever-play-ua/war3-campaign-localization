@@ -1,0 +1,8 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const list = ENT.heroes.concat(ENT.units, ENT.structures, ENT.artifacts);
+document.body.insertAdjacentHTML("beforeend", topCompact("heroes") + `
+  <div class="col scroll" style="height:${MH};padding:16px 24px">
+    <div class="cards">${list.map(gcard).join("")}</div></div>`);
+label(5, "Сітка карток сутностей із прогресом");
+</script></body></html>

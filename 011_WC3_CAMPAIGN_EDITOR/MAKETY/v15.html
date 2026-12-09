@@ -1,0 +1,26 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const RES = [
+  ["Missions", "⟐ Intro Cinematic · Khadgar", "Indeed. The township of |cffffcc00Southshore|r...", "Саме так. Містечко Південний берег...", "draft"],
+  ["Artifacts", "Amulet of the Tidemother · Extended Tooltip", "Gives a permanent 150 bonus to hit points...", "", "todo"],
+  ["Heroes", "Anduin Lothar · Tooltip Extended", "The Lion of Azeroth, supreme commander...", "Лев Азероту, головнокомандувач...", "stale"],
+  ["Units", "Footman · Tooltip", "Train |cffffcc00Footman|r [|cffffcc00F|r]", "Навчити |cffffcc00піхотинця|r [|cffffcc00F|r]", "done"],
+  ["Other", "Hint · Message", "|cff999999Hint:|r Towers reveal the area...", "Порада: Башти відкривають місцевість...", "draft"],
+];
+document.body.insertAdjacentHTML("beforeend", titlebar() + `
+  <div class="wrap" style="height:calc(900px - 34px)">
+    <p class="eyebrow">Пошук по всій кампанії</p>
+    <div class="panel row" style="padding:10px 14px;margin:6px 0 4px"><span class="muted">🔍</span>
+      <span class="grow" style="font-size:17px">southshore</span><span class="muted" style="font-size:13px">знайдено 5 у 5 категоріях</span></div>
+    <div class="row" style="gap:8px;margin:10px 0"><button class="btn on">Усі</button><button class="btn">Не перекладено</button>
+      <button class="btn">Застаріло</button><button class="btn">З кодами</button></div>
+    <div class="panel scroll" style="max-height:620px">${RES.map(([cat, where, en, tr, st]) => `
+      <div class="erow" style="align-items:flex-start;padding:12px 14px">
+        <span class="badge" style="min-width:92px;text-align:center">${cat}</span>
+        <div class="col grow"><div class="muted sc" style="font-size:14px">${where}</div>
+          <div style="margin:3px 0">${wc3(en)}</div>
+          <div class="ftr ${tr ? "" : "empty"}" style="padding:5px 9px">${tr ? wc3(tr) : "не перекладено"}</div></div>
+        ${stDot(st)}</div>`).join("")}</div>
+  </div>`);
+label(15, "Пошук по всій кампанії: результати з усіх категорій");
+</script></body></html>

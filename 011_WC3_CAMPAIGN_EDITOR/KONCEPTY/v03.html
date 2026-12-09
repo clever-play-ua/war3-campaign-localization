@@ -1,0 +1,33 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.journey { padding: 14px 20px 16px; border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, #2a2b24, var(--bg)); }
+.track { position: relative; display: flex; justify-content: space-between; margin-top: 14px; padding: 0 30px; }
+.track::before { content: ""; position: absolute; left: 60px; right: 60px; top: 27px; height: 3px; background: #45463c; }
+.track::after { content: ""; position: absolute; left: 60px; width: 34%; top: 27px; height: 3px; background: var(--accent); }
+.node { position: relative; z-index: 1; width: 150px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; }
+.node .ring { width: 56px; height: 56px; } .node .ring > b { width: 46px; height: 46px; font: 700 16px Georgia, serif; color: var(--gold); }
+.node .nm { font-size: 12.5px; line-height: 1.3; }
+.node .pp { font-size: 11.5px; color: var(--dim); }
+.node.sel .ring { width: 70px; height: 70px; margin-top: -7px; box-shadow: 0 0 0 3px var(--accent), 0 0 22px #a6e22e55; }
+.node.sel .ring > b { width: 58px; height: 58px; font-size: 20px; }
+.node.sel .nm { color: var(--gold); font-weight: 700; font-size: 13.5px; }
+main { display: flex; height: calc(900px - 32px - 34px - 190px - 28px); }
+.list { flex: 1; border-right: 1px solid var(--line); }
+.ed { width: 560px; padding: 12px 18px; }
+</style></head><body><script src="data.js"></script><script>
+const node = (m, own) => `<div class="node${m.sel ? ' sel' : ''}"><div class="ring" style="--p:${pct(m)}"><b>${m.n}</b></div>
+  <div class="nm">${own ? 'Сама кампанія' : m.title.replace(': ', ':<br>')}</div><div class="pp">${pct(m)}% · ${m.strings}</div></div>`;
+document.body.innerHTML = TITLE + MENU + `
+<div class="journey"><div class="row"><div class="emblem">${CAMP.letter}</div><div class="col"><b style="font-size:18px">${CAMP.name}</b>
+  <span class="mono dim" style="font-size:12px">${CAMP.path}</span></div><span class="grow"></span>
+  <span class="dim">шлях кампанії: клік по точці відкриває карту</span><button class="btn primary">Зберегти</button></div>
+  <div class="track">${node({ ...CAMP.own, n: '★' }, true)}${CAMP.maps.map(m => node(m)).join('')}</div></div>
+<main>
+  <div class="list col"><div class="row" style="padding:10px 12px"><b style="color:var(--gold);font-size:15px">${MAP.title}</b>
+    <span class="mono dim" style="font-size:12px">${MAP.file}</span><span class="grow"></span><div class="search" style="width:240px">Пошук…</div></div>
+    ${stringsHTML()}</div>
+  <div class="ed col">${editorHTML()}</div></main>
+<div class="status"><span>${MAP.file}: ${MAP.done} / ${MAP.strings}</span><span class="grow"></span><span>● не збережено</span></div>`;
+label(3, 'шлях кампанії вгорі, як екран вибору місії');
+</script></body></html>

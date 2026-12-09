@@ -1,0 +1,34 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="common2.css">
+<style>
+main { display: flex; height: calc(900px - 32px - 34px); }
+.focus { flex: 1; padding: 22px 46px; overflow: hidden; }
+.queue { width: 300px; border-left: 1px solid var(--line); padding: 14px; overflow: hidden; }
+.qrow { display: flex; align-items: center; gap: 8px; padding: 7px 8px; border-radius: 6px; }
+.qrow:hover { background: var(--hover); }
+</style></head><body class="night"><script src="data.js"></script><script src="data2.js"></script><script>
+const line = TRIG[0].lines[2];
+const todos = [].concat(...TRIG.map(t => t.lines)).filter(l => !l.uk);
+document.body.innerHTML = topbar() + `
+<main>
+  <div class="focus col">
+    <div class="trig" style="margin-top:0"><span class="lab">⟐ Intro Cinematic</span><span class="ln"></span>
+      <span class="frag">репліка 3 з 4 · ${MAP.title}</span></div>
+    <div class="row" style="gap:14px;margin:12px 0 14px">${speakerIc(line, true)}
+      <div class="col"><b style="font-size:17px">${line.who}</b>${audioBtn(line.audio)}</div>
+      <span class="grow"></span><span class="dim" style="font-size:12px">прив'язка: тригер</span></div>
+    <div class="lbl">Оригінал (English)</div><div class="field src" style="font-size:16px">${wc3raw(line.en)}</div>
+    <div class="lbl">Переклад</div><div class="field edit" style="font-size:16px;min-height:92px">${wc3raw(line.uk)}<span class="caret"></span></div>
+    <div class="lbl">Як у грі</div><div class="preview cine" style="padding:22px 16px"><div class="row" style="align-items:flex-start;gap:12px">
+      ${speakerIc(line, true)}<div><div style="color:var(--gold);font-weight:700;margin-bottom:4px">${line.who}</div><div>${wc3(line.uk)}</div></div></div></div>
+    <div class="valid ok" style="margin-top:10px">✔ коди збалансовано — збереження дозволено</div>
+    <div class="row" style="margin-top:16px"><button class="btn">← Попередній</button><span class="grow"></span>
+      <span class="kbd">Ctrl</span><span class="kbd">↵</span><button class="btn primary">Наступний неперекладений →</button></div>
+  </div>
+  <div class="queue col"><h3>Черга: не перекладено (${todos.length})</h3>
+    <div class="col scroll" style="margin-top:8px">${todos.map(l => `<div class="qrow">${speakerIc(l)}
+      <div class="col grow"><span class="dim" style="font-size:11px">${l.who || 'Нарація'}</span>
+      <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${plain(l.en)}</span></div></div>`).join('')}</div></div>
+</main>`;
+label(16, 'Фокус: один рядок великим, черга неперекладених');
+</script></body></html>

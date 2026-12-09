@@ -1,0 +1,54 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="common2.css">
+<style>
+main { display: flex; gap: 24px; padding: 24px 30px; height: calc(900px - 32px - 34px); overflow: hidden; }
+.half { flex: 1; overflow: hidden; }
+.tcard { border: 2px solid var(--line); border-radius: 12px; overflow: hidden; margin-bottom: 8px; }
+.tcard.on { border-color: var(--accent); }
+.tcap { padding: 8px 12px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.tprev { height: 120px; padding: 12px; font-size: 13px; }
+.lng { display: flex; align-items: center; gap: 11px; padding: 10px 13px; border: 1px solid var(--line);
+  border-radius: 8px; margin-bottom: 8px; }
+.lng.on { border-color: var(--accent); background: var(--hover); }
+.lng .big { width: 22px; height: 15px; border-radius: 3px; border: 1px solid #0004; }
+</style></head><body class="night"><script src="data.js"></script><script src="data2.js"></script><script>
+const LANGS = [
+  ['Українська', 'linear-gradient(#0057b7 50%,#ffd700 50%)', true],
+  ['English', 'linear-gradient(135deg,#00247d,#cf142b)', false],
+  ['Deutsch', 'linear-gradient(#000 33%,#dd0000 33% 66%,#ffce00 66%)', false],
+  ['Español', 'linear-gradient(#aa151b 25%,#f1bf00 25% 75%,#aa151b 75%)', false],
+  ['Polski', 'linear-gradient(#fff 50%,#dc143c 50%)', false],
+  ['Français', 'linear-gradient(90deg,#0055a4 33%,#fff 33% 66%,#ef4135 66%)', false],
+  ['中文', 'linear-gradient(135deg,#de2910,#de2910)', false],
+  ['Italiano', 'linear-gradient(90deg,#009246 33%,#fff 33% 66%,#ce2b37 66%)', false],
+];
+document.body.innerHTML = topbar() + `
+<main>
+  <div class="half col"><h3>Тема оформлення</h3>
+    <div style="margin:12px 0 18px">
+      <div class="tcard"><div class="tcap"><span class="sun" style="color:#9a6b14">☀</span> День</div>
+        <div class="tprev" style="background:#efe9da;color:#2b2a22">
+          <div style="color:#9a6b14;font-weight:700">Розвідниця Міра</div>
+          <div style="margin-top:4px">Вершники на північному березі! Їх десятки, <span style="color:#9a6b14">капітане</span>!</div>
+          <div class="row" style="margin-top:10px;gap:6px"><span style="background:#4f7a1e;color:#fff;padding:2px 8px;border-radius:9px;font-size:11px">готово</span>
+            <span style="border:1px solid #d8cfb8;padding:1px 7px;border-radius:10px;font-size:11px">▶ 0:05</span></div></div></div>
+      <div class="tcard on"><div class="tcap"><span class="moon" style="color:var(--blue)">☾</span> Ніч <span class="dim" style="font-weight:400;font-size:12px">· активна</span></div>
+        <div class="tprev" style="background:#1e1f1c;color:#f8f8f2">
+          <div style="color:#ffcc00;font-weight:700">Розвідниця Міра</div>
+          <div style="margin-top:4px">Вершники на північному березі! Їх десятки, <span style="color:#ffcc00">капітане</span>!</div>
+          <div class="row" style="margin-top:10px;gap:6px"><span style="background:#a6e22e;color:#1e1f1c;padding:2px 8px;border-radius:9px;font-size:11px">готово</span>
+            <span style="border:1px solid #3e3d32;padding:1px 7px;border-radius:10px;font-size:11px">▶ 0:05</span></div></div></div>
+    </div>
+    <h3>Іконки та аудіо</h3>
+    <div class="ins" style="margin-top:10px">${objCardHTML(OBJ[0])}${objCardHTML(OBJ[3])}</div>
+  </div>
+  <div class="half col"><h3>Мова інтерфейсу</h3>
+    <div class="col scroll" style="margin-top:12px">
+      ${LANGS.map(([n, fg, on]) => `<div class="lng${on ? ' on' : ''}"><span class="big" style="background:${fg}"></span>
+        <span class="grow">${n}</span>${on ? '<span style="color:var(--accent)">✓</span>' : '<span class="dim" style="font-size:12px">обрати</span>'}</div>`).join('')}
+    </div>
+    <div class="dim" style="font-size:12px;margin-top:10px">Мова інтерфейсу не залежить від мови перекладу кампанії.</div>
+  </div>
+</main>`;
+label(20, 'Вигляд і мова: день/ніч тема + мова інтерфейсу, іконки з «?»');
+</script></body></html>

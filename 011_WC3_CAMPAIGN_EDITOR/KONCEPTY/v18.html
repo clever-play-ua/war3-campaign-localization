@@ -1,0 +1,38 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="common2.css">
+<style>
+main { display: flex; gap: 18px; padding: 18px 24px; height: calc(900px - 32px - 34px); overflow: hidden; }
+.left { width: 380px; flex: none; overflow: hidden; }
+.right { flex: 1; overflow: hidden; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.stat { display: flex; align-items: center; gap: 10px; padding: 8px 0; }
+.stat .n { font: 700 20px Georgia, serif; width: 46px; text-align: right; }
+</style></head><body class="night"><script src="data.js"></script><script src="data2.js"></script><script>
+const c = counts();
+document.body.innerHTML = topbar() + `
+<main>
+  <div class="left col">
+    <div class="card"><div class="row" style="gap:14px"><div class="emblem lg">${CAMP.letter}</div>
+      <div class="col"><div style="font-size:18px;font-weight:700">${CAMP.name}</div>
+        <div class="dim">${CAMP.en}</div><div class="dim mono" style="font-size:11px;margin-top:3px">${CAMP.file}</div></div></div>
+      <div class="row" style="margin-top:14px"><span class="dim" style="font-size:12px">Уся кампанія</span><span class="grow"></span>
+        <span>${CAMP.done} / ${CAMP.strings}</span></div>
+      <div class="bar thick" style="margin-top:6px"><i style="width:${Math.round(CAMP.done / CAMP.strings * 100)}%"></i></div></div>
+    <div class="head" style="padding:14px 4px 6px"><h3>Прогрес за WTS</h3></div>${wtsPickHTML()}</div>
+  <div class="right col">
+    <div class="row" style="gap:16px">
+      <div class="card grow"><h3>Статуси</h3>
+        <div class="stat"><span class="dot done"></span><span>Перекладено</span><span class="grow"></span><span class="n" style="color:var(--ok)">${c.done}</span></div>
+        <div class="stat"><span class="dot draft"></span><span>Чернетка</span><span class="grow"></span><span class="n" style="color:var(--draft)">1</span></div>
+        <div class="stat"><span class="dot stale"></span><span>Застаріло (змінився оригінал)</span><span class="grow"></span><span class="n" style="color:var(--orange)">1</span></div>
+        <div class="stat"><span class="dot todo"></span><span>Не перекладено</span><span class="grow"></span><span class="n" style="color:var(--todo)">${c.todo}</span></div></div>
+      <div class="card grow"><h3>Медіа</h3>
+        <div class="stat">🖼<span>Іконки знайдено</span><span class="grow"></span><span class="n">148</span></div>
+        <div class="stat">${gameIcon(false)}<span>Іконок нема → «?»</span><span class="grow"></span><span class="n" style="color:var(--orange)">6</span></div>
+        <div class="stat">🔊<span>Аудіо витягнуто</span><span class="grow"></span><span class="n">92</span></div></div></div>
+    <div class="card grow col" style="margin-top:16px"><h3>Інспектор: GLOBAL-об'єкти</h3>
+      <div class="scroll col" style="margin-top:10px">${OBJ.map(objCardHTML).join('')}</div></div>
+  </div>
+</main>`;
+label(18, 'Панель кампанії: картка, прогрес за WTS, статуси, медіа, інспектор');
+</script></body></html>

@@ -1,0 +1,23 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+document.body.insertAdjacentHTML("beforeend", topCompact("missions") + `
+  <div class="scroll" style="height:${MH};padding:16px 40px 0;max-width:1000px;margin:0 auto">
+    <div class="sc gold" style="font-size:17px">Chapter One: Southshore · Загрузочний екран</div>
+    <div class="row" style="gap:20px;align-items:flex-start;margin-top:14px">
+      <div class="col" style="width:460px">
+        <div class="ls"><div class="im">🖼</div><div class="tx"><div class="t">Rise of the Alliance</div>
+          <div style="color:#e6e0cf;font-size:13px;margin-top:3px">Chapter One: Southshore</div></div></div>
+        <div class="row" style="margin-top:10px"><button class="btn">Замінити / додати картинку…</button><span class="muted" style="font-size:12px">BLP / TGA / DDS</span></div></div>
+      <div class="col grow">
+        <div class="flabel">Заголовок</div><div class="ftr edit">Rise of the Alliance<span class="caret"></span></div>
+        <div class="flabel" style="margin-top:10px">Підзаголовок</div><div class="ftr edit">Chapter One: Southshore</div>
+        <div class="flabel" style="margin-top:10px">Текст завантаження</div>
+        <div class="fen" style="margin-top:4px">${wc3raw("Hold |cffffcc00Southshore|r until Lothar's fleet arrives.")}</div>
+        <div class="ftr" style="margin-top:4px">Утримайте |cffffcc00Південний берег|r, доки не прибуде флот Лотара.</div>
+        <div class="valid ok" style="margin-top:12px">✔ коди збалансовано · стандартний екран (war3map.w3i)</div></div></div>
+    <div class="row" style="margin-top:18px;gap:8px"><button class="btn on">Текст: стандартний екран</button>
+      <button class="btn">Замінити / додати текст</button><button class="btn">Замінити / додати картинку</button>
+      <span class="grow"></span><span class="muted" style="font-size:12px">повний кастомний .mdx — поза межами</span><button class="btn primary">Застосувати</button></div>
+  </div>`);
+label(14, "Редактор загрузочного екрана: текст (w3i) + заміна картинки");
+</script></body></html>

@@ -1,0 +1,115 @@
+/* Easy WC3 Localizations — concepts v11..v20: day/night theme + components for the locked decisions
+   (trigger-first, in-game icons + "?" fallback, audio, two save modes, sync, protected JSON, loading screen). */
+
+/* ---- DAY theme: override the dark vars from common.css when <body class="day"> ---- */
+body.day {
+  --bg: #efe9da; --panel: #f6f1e6; --field: #fffdf7; --fg: #2b2a22; --dim: #7d7760; --line: #d8cfb8;
+  --hover: #ebe3cf; --sel: #e4dabb; --accent: #4f7a1e; --gold: #9a6b14; --blue: #1f6f8b; --pink: #b11f52;
+  --orange: #b5610b; --purple: #6a3fb0; --ok: #4f7a1e; --todo: #b11f52; --draft: #8a6d12;
+  background: var(--bg); color: var(--fg);
+}
+body.day .titlebar { background: #e2d9c2; color: #4a443a; border-bottom: 1px solid #c9bfa3; }
+body.day .titlebar .logo { background: linear-gradient(135deg, #3f7fc0, #1c3f6b); }
+body.day .emblem { box-shadow: 0 0 0 3px #e9e1cc, 0 2px 10px #0003; }
+body.day .field.src { color: #4a4636; }
+body.day .preview { color: #fff; }           /* in-game previews stay dark (it is the game screen) */
+
+/* ---- theme + language switch (shown in every v11..v20) ---- */
+.tgls { display: flex; align-items: center; gap: 6px; }
+.tgl { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border: 1px solid var(--line);
+  border-radius: 14px; font-size: 12px; color: var(--dim); background: var(--field); cursor: default; }
+.tgl b { color: var(--fg); font-weight: 600; }
+.tgl .sun { color: var(--gold); } .tgl .moon { color: var(--blue); }
+.langsel { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border: 1px solid var(--line);
+  border-radius: 14px; font-size: 12px; background: var(--field); color: var(--fg); }
+.flag { width: 16px; height: 11px; border-radius: 2px; display: inline-block; border: 1px solid #0003; }
+
+/* ---- wts picker: GLOBAL + one wts per level (decision §7, no aggregation) ---- */
+.wtspick { display: flex; flex-direction: column; gap: 2px; }
+.wts { display: flex; align-items: center; gap: 9px; padding: 7px 10px; border-radius: 6px; }
+.wts:hover { background: var(--hover); } .wts.sel { background: var(--sel); box-shadow: inset 3px 0 0 var(--accent); }
+.wts .ic { width: 24px; height: 24px; border-radius: 5px; display: grid; place-items: center; flex: none;
+  background: #34352d; color: var(--gold); font: 600 12px Georgia, serif; }
+body.day .wts .ic { background: #e4dabb; }
+.wts.global .ic { background: linear-gradient(135deg, #5a4a8a, #2a2050); color: #e0d0ff; }
+.wts .nm { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wts .fn { font-size: 11px; color: var(--dim); }
+
+/* ---- in-game icon chip + "?" (narration) fallback (decision §14) ---- */
+.gic { width: 40px; height: 40px; flex: none; border-radius: 6px; border: 2px solid #8a7a45;
+  background: radial-gradient(circle at 40% 30%, #3b4b5e, #121820 72%); display: grid; place-items: center;
+  color: #cfe0ef; font-size: 20px; box-shadow: inset 0 0 0 1px #0006; }
+.gic.sm { width: 30px; height: 30px; font-size: 15px; border-width: 1.5px; }
+.gic.unit { background: radial-gradient(circle at 40% 30%, #3b5e4b, #0f1a14 72%); }
+.gic.abil { background: radial-gradient(circle at 40% 30%, #5e3b57, #1a0f18 72%); }
+.gic.bldg { background: radial-gradient(circle at 40% 30%, #5e4f3b, #1a140f 72%); }
+.gic.q { background: radial-gradient(circle at 42% 32%, #c0392b, #5a140d 74%); color: #ffdede;
+  font: 800 22px Georgia, serif; text-shadow: 0 1px 2px #0008; }   /* Blizzard red "?" = BTNSelectHeroOn */
+.gic.miss { color: #c0392b; }   /* icon not found: red ? sits in a normal frame */
+
+/* ---- dialogue line (trigger-first script, decision §10 + audio §15) ---- */
+.trig { margin: 14px 0 6px; display: flex; align-items: center; gap: 10px; }
+.trig .lab { font: 600 12px/1 Consolas, monospace; color: var(--gold); letter-spacing: .04em; white-space: nowrap; }
+body.day .trig .lab { color: var(--gold); }
+.trig .ln { height: 1px; background: var(--line); flex: 1; }
+.trig .frag { font-size: 11px; color: var(--dim); }
+.tline { display: flex; gap: 11px; padding: 9px 10px; border-radius: 8px; align-items: flex-start; }
+.tline:hover { background: var(--hover); } .tline.sel { background: var(--sel); }
+.tline .who { display: flex; align-items: center; gap: 7px; min-width: 150px; flex: none; }
+.tline .who .nm { font-weight: 600; }
+.tline .en { color: var(--fg); } .tline .uk { color: var(--accent); } body.day .tline .uk { color: var(--accent); }
+.tline .uk.empty { color: var(--todo); font-style: italic; }
+.audio { display: inline-flex; align-items: center; gap: 5px; padding: 1px 7px 1px 5px; border: 1px solid var(--line);
+  border-radius: 10px; font: 600 11px Consolas, monospace; color: var(--dim); background: var(--field); flex: none; }
+.audio .pl { color: var(--accent); font-size: 10px; }
+
+/* ---- status incl. STALE (English changed, decision §10/§11) ---- */
+.dot.stale { background: var(--orange); }
+.badge.stale { background: #5a3a0a; color: #ffc46b; } body.day .badge.stale { background: #f3e2c0; color: #8a5a06; }
+.badge.new { background: #123c46; color: #8be4f6; } body.day .badge.new { background: #cfe9f0; color: #155b70; }
+.badge.rem { background: #3a3a3a; color: #bbb; text-decoration: line-through; }
+
+/* ---- two save modes (decision §6) ---- */
+.modal { position: fixed; inset: 0; background: #000a; display: grid; place-items: center; z-index: 50; }
+.sheet { width: 640px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px;
+  box-shadow: 0 20px 60px #000a; }
+.sheet h2 { margin: 0 0 4px; font-size: 18px; } .sheet p.sub { margin: 0 0 16px; color: var(--dim); font-size: 13px; }
+.omode { display: flex; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 9px; cursor: default; }
+.omode + .omode { margin-top: 10px; } .omode:hover { border-color: var(--accent); }
+.omode.on { border-color: var(--accent); background: var(--hover); }
+.omode .oi { width: 40px; height: 40px; flex: none; border-radius: 8px; display: grid; place-items: center; font-size: 20px;
+  background: var(--field); border: 1px solid var(--line); }
+.omode .ot { font-weight: 700; } .omode .od { color: var(--dim); font-size: 12.5px; margin-top: 2px; }
+.omode .warn { color: var(--orange); }
+
+/* ---- loading screen editor (decision §8) ---- */
+.ls { aspect-ratio: 16/10; border: 2px solid #6b5a2c; border-radius: 6px; overflow: hidden; position: relative;
+  background: linear-gradient(160deg, #26384a, #0b1118); color: #fff; }
+.ls .lsimg { position: absolute; inset: 0; display: grid; place-items: center; color: #4a6a86; font-size: 40px; }
+.ls .lstext { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 16px;
+  background: linear-gradient(#0000, #000c); }
+.ls .lstext .t { font: 700 18px Georgia, serif; color: var(--gold); }
+.ls .lstext .s { font-size: 13px; color: #e6e0cf; margin-top: 3px; }
+
+/* ---- sync rows (decision §11) ---- */
+.syncrow { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+.syncrow .arw { color: var(--dim); } .syncrow .old { color: var(--dim); flex: 1; min-width: 0; }
+.syncrow .neu { flex: 1; min-width: 0; }
+.syncrow.changed { box-shadow: inset 3px 0 0 var(--orange); }
+.syncrow.new { box-shadow: inset 3px 0 0 var(--blue); }
+.syncrow.rem { box-shadow: inset 3px 0 0 #777; opacity: .6; }
+.syncrow.keep { box-shadow: inset 3px 0 0 var(--ok); }
+
+/* ---- protected JSON panel (decision §9/§12) ---- */
+.jsonbox { background: var(--field); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px;
+  font: 12.5px/1.6 Consolas, monospace; color: var(--fg); white-space: pre; overflow: hidden; }
+.jsonbox .k { color: var(--blue); } .jsonbox .s { color: var(--draft); } .jsonbox .ph { color: var(--pink); }
+.valid { display: flex; align-items: center; gap: 8px; padding: 8px 11px; border-radius: 6px; font-size: 12.5px; }
+.valid.ok { background: #243; color: #bdf6a0; } body.day .valid.ok { background: #e2f0d0; color: #3c6212; }
+.valid.err { background: #422; color: #ffb3a0; } body.day .valid.err { background: #f4d8cf; color: #8a2a14; }
+
+/* dropzone */
+.drop { border: 2px dashed var(--line); border-radius: 10px; padding: 22px; text-align: center; color: var(--dim); }
+
+/* small inspector card */
+.ins { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }

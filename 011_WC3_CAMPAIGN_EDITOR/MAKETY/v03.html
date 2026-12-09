@@ -1,0 +1,12 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+document.body.insertAdjacentHTML("beforeend", titlebar() + `
+  <div class="row" style="height:calc(900px - 34px);align-items:stretch">
+    ${catrail("artifacts")}
+    <div class="col" style="width:360px;border-right:1px solid var(--line)">
+      <div class="muted sc" style="padding:14px 14px 6px;font-size:16px">Artifacts</div>
+      <div class="col scroll">${ENT.artifacts.map((e, i) => entityRow(e, i === 0)).join("")}</div></div>
+    <div class="col grow scroll" style="padding:18px 24px">${entityCard(ENT.artifacts[0], 1)}</div>
+  </div>`);
+label(3, "Вертикальний рейл категорій · список · редактор (3 панелі)");
+</script></body></html>

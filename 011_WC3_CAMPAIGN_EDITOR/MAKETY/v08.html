@@ -1,0 +1,25 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const MISS = [["WC2Human01.w3x", "Chapter One: Southshore", true], ["WC2Human02.w3x", "Chapter Two: The Raid"],
+  ["WC2Human03.w3x", "Chapter Three: Tol Barad"], ["WC2HumanInt.w3x", "Interlude"], ["WC2Human04.w3x", "Chapter Four: Lordaeron"]];
+const l = SCENES[0].lines[2];
+document.body.insertAdjacentHTML("beforeend", topCompact("missions") + `
+  <div class="row" style="height:${MH};align-items:stretch">
+    <div class="col" style="width:280px;border-right:1px solid var(--line)">
+      <div class="muted sc" style="padding:12px 14px 6px;font-size:15px">Missions · 5</div>
+      ${MISS.map(([f, t, on]) => `<div class="erow${on ? " on" : ""}"><span class="icon sm">🗺️</span>
+        <div class="col grow"><div class="t" style="font-size:16px">${t}</div><div class="f mono">${f}</div></div></div>`).join("")}</div>
+    <div class="col grow scroll" style="padding:10px 20px">${SCENES.map(sceneHTML).join("")}</div>
+    <div class="col" style="width:380px;border-left:1px solid var(--line);padding:16px">
+      <div class="sc gold" style="font-size:15px">⟐ Intro Cinematic</div>
+      <div class="row" style="gap:10px;margin:8px 0 10px"><span class="icon hero">✨</span>
+        <div class="col"><b class="name human">${l.who}</b><span class="audio"><span class="pl">▶</span>${l.audio}</span></div></div>
+      <div class="flabel">Оригінал (English)</div><p class="fen">${wc3(l.en)}</p>
+      <div class="flabel" style="margin-top:8px">Переклад</div><div class="ftr edit">${wc3(l.tr)}<span class="caret"></span></div>
+      <div class="flabel" style="margin-top:10px">Як у грі</div>
+      <div class="pv" style="margin-top:4px"><div class="row" style="align-items:flex-start;gap:10px"><span class="icon hero">✨</span>
+        <div><div class="gold" style="font-weight:700">${l.who}</div><div>${wc3(l.tr)}</div></div></div></div>
+      <div class="valid ok" style="margin-top:10px">✔ коди збалансовано</div></div>
+  </div>`);
+label(8, "Місія в 3 панелі: список місій · діалоги · редактор репліки");
+</script></body></html>

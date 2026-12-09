@@ -1,0 +1,25 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const e = ENT.heroes[0];
+document.body.insertAdjacentHTML("beforeend", titlebar() + `
+  <div class="wrap scroll" style="height:calc(900px - 34px)">
+    <div class="sc muted" style="font-size:15px;margin-bottom:12px">Heroes <span class="muted">›</span> <b class="gold">${e.title}</b></div>
+    <div class="row" style="gap:18px;align-items:flex-start">
+      <div class="col grow">
+        <div class="card" style="margin-top:0"><div class="card-head">${iconHTML(e, "lg")}
+          <div><span class="badge">${e.kind}</span><h3 class="name ${e.cls}">${e.title}</h3>
+            <p class="sub">${e.fields.length} перекладних текстів</p></div></div>
+          <div class="texts"><div class="sec-h">Texts</div>${e.fields.map((f, i) => fieldHTML(f, i === 2)).join("")}</div></div></div>
+      <div class="col" style="width:330px">
+        <div class="sc gold" style="font-size:15px">Як у грі</div>
+        <div class="pv" style="margin-top:8px"><div class="row" style="gap:10px;align-items:flex-start"><span class="icon hero">⚔️</span>
+          <div><div class="gold" style="font-weight:700">Андуїн Лотар</div>
+            <div class="muted" style="font-size:13px;margin-top:3px">Лев Азероту, головнокомандувач армій Альянсу.</div></div></div></div>
+        <div class="valid ok" style="margin-top:12px">✔ коди збалансовані</div>
+        <div class="valid err" style="margin-top:8px">✘ «Tooltip Extended» застаріло — оригінал змінився</div>
+        <div class="panel" style="margin-top:12px;padding:12px 14px;font-size:13px">
+          <div class="muted sc" style="font-size:13px">Підказка</div>
+          <div style="margin-top:4px">Усі тексти героя в одному місці: ім'я, власні назви, розширений опис, гаряча клавіша.</div></div></div>
+    </div></div>`);
+label(20, "Одна сутність повністю: усі тексти героя + превью + статуси");
+</script></body></html>

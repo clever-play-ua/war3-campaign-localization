@@ -1,0 +1,160 @@
+/* Easy WC3 Localizations — mockups built on the SITE's logic (category tabs → entity cards → Texts).
+   Dark theme only. Palette/fonts copied from the real site (tools/dialogue_page.py CSS). */
+:root{
+  --bg:#0e1013; --panel:#161a20; --panel2:#1b2028; --ink:#e9e3d5; --muted:#958e80; --gold:#d9b45f; --line:#2b3038;
+  --human:#93b8ee; --undead:#9fd27f; --neutral:#c4bcae; --orc:#e38f6a; --elf:#c6a2ef; --hero:#e7c46e; --frame:#6b5631;
+  --ok:#9fd27f; --draft:#d9b45f; --todo:#e38f6a; --stale:#e0a94a; --blue:#93b8ee;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.55 "Alegreya",Georgia,serif;
+  width:1440px;height:900px;overflow:hidden}
+.sc{font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;letter-spacing:.03em}
+.sans{font-family:"Alegreya Sans",system-ui,sans-serif}
+.mono{font-family:ui-monospace,Consolas,monospace}
+.muted{color:var(--muted)} .gold{color:var(--gold)} .grow{flex:1} .row{display:flex;align-items:center;gap:10px}
+.col{display:flex;flex-direction:column;min-height:0;min-width:0} .scroll{overflow:hidden}
+
+/* variant label */
+.vlabel{position:fixed;right:12px;bottom:10px;background:#3a2d12;color:var(--gold);border:1px solid var(--gold);
+  padding:4px 11px;border-radius:12px;font:600 12px "Alegreya Sans",system-ui,sans-serif;z-index:99}
+
+/* app chrome */
+.titlebar{height:34px;display:flex;align-items:center;gap:10px;padding:0 14px;background:#0a0c0e;color:#b9b19c;
+  font:500 13px "Alegreya Sans",system-ui,sans-serif;border-bottom:1px solid #000}
+.titlebar .logo{width:18px;height:18px;border-radius:4px;background:linear-gradient(135deg,#2b6fb5,#0e2c55);
+  color:var(--gold);font:700 10px/18px Georgia,serif;text-align:center}
+.titlebar .right{margin-left:auto;display:flex;gap:8px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border:1px solid var(--line);border-radius:12px;
+  font:500 12px "Alegreya Sans",system-ui,sans-serif;color:var(--muted)}
+.pill .flag{width:16px;height:11px;border-radius:2px;border:1px solid #0005;background:linear-gradient(#0057b7 50%,#ffd700 50%)}
+
+/* header block (like the site) */
+.wrap{padding:26px 40px 0;height:calc(900px - 34px);overflow:hidden}
+.eyebrow{font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;letter-spacing:.08em;color:var(--gold);
+  font-size:15px;margin:0 0 4px}
+h1{font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;font-weight:700;font-size:40px;line-height:1.05;
+  margin:0 0 8px;letter-spacing:.01em}
+.meta{color:var(--muted);font-size:15px;margin:0;max-width:70ch}
+.btn{padding:6px 13px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--muted);
+  font:500 13px "Alegreya Sans",system-ui,sans-serif;cursor:pointer}
+.btn.on,.btn:hover{color:var(--gold);border-color:var(--gold)}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:#17120a;font-weight:700}
+
+/* category tabs (the heart of the site logic) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:20px 0 0}
+.tab{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 15px;
+  color:var(--muted);font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;font-size:18px;
+  letter-spacing:.05em;cursor:pointer;display:inline-flex;gap:7px;align-items:baseline}
+.tab:hover{color:var(--ink)}
+.tab b{font-size:13px;color:var(--muted);font-family:ui-monospace,Consolas,monospace;font-variant:normal}
+.tab.on{color:var(--gold);border-bottom-color:var(--gold)}
+.tab.on b{color:var(--gold)}
+
+/* vertical category rail (for some variants) */
+.catrail{width:208px;flex:none;border-right:1px solid var(--line);padding:10px 8px}
+.cat{display:flex;align-items:center;gap:10px;padding:9px 11px;border-radius:7px;color:var(--muted);
+  font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;font-size:17px;letter-spacing:.04em}
+.cat:hover{background:var(--panel)} .cat.on{background:var(--panel2);color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
+.cat .n{margin-left:auto;font:12px ui-monospace,Consolas,monospace}
+
+/* icon with the game's bevel frame + "?" fallback */
+.icon{width:56px;height:56px;flex:none;border-radius:5px;display:grid;place-items:center;font-size:26px;
+  background:radial-gradient(circle at 36% 28%,#38506a,#121820 72%);color:#cfe0ef;
+  box-shadow:0 0 0 1px #000,0 0 0 2px var(--frame),0 3px 8px rgba(0,0,0,.35)}
+.icon.sm{width:40px;height:40px;font-size:18px} .icon.lg{width:64px;height:64px;font-size:30px}
+.icon.hero{background:radial-gradient(circle at 36% 28%,#6a5a2a,#1a140a 72%)}
+.icon.unit{background:radial-gradient(circle at 36% 28%,#2e4a3a,#0f1a14 72%)}
+.icon.bldg{background:radial-gradient(circle at 36% 28%,#4a3f2a,#1a140a 72%)}
+.icon.item{background:radial-gradient(circle at 36% 28%,#3a4a6a,#0f1420 72%)}
+.icon.q{background:radial-gradient(circle at 42% 30%,#b8402e,#4e1109 74%);color:#ffdede;
+  font-family:"Alegreya SC",Georgia,serif;font-weight:700;font-size:28px}
+.icon.mono{font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;font-weight:700;font-size:19px;color:#f1e2b8}
+
+/* entity card (like the site card) */
+.card{margin:18px 0 0;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.card-head{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.badge{display:inline-block;font:600 11px "Alegreya Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;
+  padding:4px 7px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
+.badge.main{color:var(--gold);border-color:var(--gold)}
+.card-head h3{font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;font-weight:700;font-size:25px;
+  margin:7px 0 4px}
+.card-head .sub{color:var(--muted);font-size:14px;margin:0}
+.name.hero{color:var(--hero)}.name.human{color:var(--human)}.name.undead{color:var(--undead)}.name.orc{color:var(--orc)}
+
+/* Texts section with translatable fields */
+.texts{padding:10px 18px 16px}
+.texts .sec-h{font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;color:var(--gold);font-size:17px;
+  letter-spacing:.06em;margin:8px 0 6px}
+.fld{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:10px 0;border-top:1px solid var(--line)}
+.fld:first-of-type{border-top:0}
+.flabel{font:600 11px "Alegreya Sans",system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);
+  display:flex;align-items:center;gap:7px;padding-top:3px}
+.fen{color:var(--ink);margin:0 0 7px}
+.ftr{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:7px 10px;color:var(--undead);line-height:1.45}
+.ftr.edit{border-color:var(--gold);box-shadow:0 0 0 1px #d9b45f33}
+.ftr.empty{color:var(--todo);font-style:italic}
+.caret{display:inline-block;width:1.5px;height:17px;background:var(--ink);vertical-align:-3px}
+.wc{color:var(--gold);font-weight:600}.wc.g{color:var(--undead)}.wc.r{color:var(--orc)}.wc.m{color:var(--muted)}
+
+/* status */
+.dot{width:8px;height:8px;border-radius:50%;flex:none}
+.dot.done{background:var(--ok)}.dot.draft{background:var(--draft)}.dot.todo{background:var(--todo)}.dot.stale{background:var(--stale)}
+.ids{display:none;margin-top:5px;font:12px/1.3 ui-monospace,Consolas,monospace;color:var(--muted)}
+body.show-ids .ids{display:block}
+.badge.st-done{color:var(--ok);border-color:#3c5a30}.badge.st-todo{color:var(--todo);border-color:#5a3326}
+.badge.st-stale{color:var(--stale);border-color:#5a4316}.badge.st-draft{color:var(--draft);border-color:#5a4a1e}
+
+/* compact entity list + table + grid (variants) */
+.erow{display:flex;align-items:center;gap:12px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.erow:hover{background:var(--panel)} .erow.on{background:var(--panel2);box-shadow:inset 3px 0 0 var(--gold)}
+.erow .t{font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;font-size:18px}
+.erow .f{color:var(--muted);font-size:13px}
+.bar{height:5px;border-radius:3px;background:#2a2f36;overflow:hidden;min-width:60px}
+.bar>i{display:block;height:100%;background:var(--gold)}
+.pct{font:12px ui-monospace,Consolas,monospace;color:var(--muted);min-width:34px;text-align:right}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gcard{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:14px;display:flex;gap:12px}
+.etbl .eh,.etbl .er{display:flex;align-items:center;gap:12px;padding:8px 14px;border-bottom:1px solid var(--line)}
+.etbl .eh{color:var(--muted);font:600 11px "Alegreya Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.er:hover{background:var(--panel)} .ell{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* dialogue scene (Missions: trigger-anchored) */
+.scene{margin:24px 0 0}
+.scene-head{display:flex;align-items:center;gap:10px;font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;
+  letter-spacing:.07em;color:var(--gold);font-size:16px;margin:0 0 10px}
+.scene-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.scene-head code{font:12px ui-monospace,Consolas,monospace;color:var(--muted)}
+.lines{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 16px}
+.line{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;padding:11px 0;align-items:start}
+.line+.line{border-top:1px solid var(--line)}
+.line .nm{font:600 15px "Alegreya Sans",system-ui,sans-serif;margin:2px 0 3px}
+.audio{display:inline-flex;align-items:center;gap:5px;padding:2px 8px 2px 6px;border:1px solid var(--line);border-radius:11px;
+  font:600 11px ui-monospace,Consolas,monospace;color:var(--muted);align-self:center}
+.audio .pl{color:var(--ok);font-size:10px}
+
+/* previews, validation, sync, save, json */
+.pv{background:#07090d;border:1px solid #3c3524;border-radius:8px;padding:16px;color:#fff;
+  background-image:linear-gradient(#000 0 0),linear-gradient(#000 0 0);background-size:100% 16px,100% 16px;
+  background-position:top,bottom;background-repeat:no-repeat}
+.valid{display:flex;gap:8px;align-items:center;padding:8px 11px;border-radius:6px;font:500 13px "Alegreya Sans",system-ui,sans-serif}
+.valid.ok{background:#1b2a1a;color:#bdf6a0}.valid.err{background:#2a1a17;color:#ffb3a0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.syncrow{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.syncrow.changed{box-shadow:inset 3px 0 0 var(--stale)}.syncrow.new{box-shadow:inset 3px 0 0 var(--blue)}
+.syncrow.rem{box-shadow:inset 3px 0 0 #777;opacity:.55}.syncrow.keep{box-shadow:inset 3px 0 0 var(--ok)}
+.modal{position:fixed;inset:34px 0 0;background:#000b;display:grid;place-items:center;z-index:40}
+.sheet{width:660px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;box-shadow:0 20px 60px #000c}
+.omode{display:flex;gap:12px;padding:14px;border:1px solid var(--line);border-radius:9px}
+.omode+.omode{margin-top:10px}.omode.on{border-color:var(--gold);background:var(--panel2)}
+.omode .oi{width:40px;height:40px;flex:none;border-radius:8px;display:grid;place-items:center;font-size:20px;background:var(--panel2);border:1px solid var(--line)}
+.jsonbox{background:#0a0c10;border:1px solid var(--line);border-radius:8px;padding:12px 14px;font:13px/1.6 ui-monospace,Consolas,monospace;white-space:pre;color:var(--ink)}
+.jsonbox .k{color:var(--blue)}.jsonbox .s{color:var(--undead)}.jsonbox .ph{color:var(--orc)}
+.drop{border:2px dashed var(--line);border-radius:10px;padding:20px;text-align:center;color:var(--muted)}
+.ls{aspect-ratio:16/9;border:2px solid var(--frame);border-radius:8px;overflow:hidden;position:relative;background:linear-gradient(160deg,#26384a,#0b1118);color:#fff}
+.ls .im{position:absolute;inset:0;display:grid;place-items:center;color:#4a6a86;font-size:44px}
+.ls .tx{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;background:linear-gradient(#0000,#000c)}
+.ls .tx .t{font-family:"Alegreya SC",Georgia,serif;font-variant-caps:all-small-caps;font-weight:700;font-size:22px;color:var(--gold)}
+.statusbar{position:fixed;left:0;right:0;bottom:0;height:28px;display:flex;align-items:center;gap:16px;padding:0 14px;
+  border-top:1px solid var(--line);background:#0a0c0e;color:var(--muted);font:12px "Alegreya Sans",system-ui,sans-serif}

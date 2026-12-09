@@ -1,0 +1,28 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const l = SCENES[0].lines[3];
+const todos = [].concat(...SCENES.map(s => s.lines)).filter(x => !x.tr);
+document.body.insertAdjacentHTML("beforeend", titlebar() + `
+  <div class="row" style="height:calc(900px - 34px);align-items:stretch">
+    <div class="col grow scroll" style="padding:22px 46px">
+      <div class="sc muted" style="font-size:15px;margin-bottom:18px">Missions <span class="muted">›</span> Chapter One
+        <span class="muted">›</span> ⟐ Intro Cinematic <span class="muted">›</span> <b class="gold">${l.who}</b></div>
+      <div class="row" style="gap:14px;margin-bottom:14px"><span class="icon lg hero">⚔️</span>
+        <div class="col"><b class="name human" style="font-size:18px">${l.who}</b><span class="audio"><span class="pl">▶</span>${l.audio}</span></div></div>
+      <div class="flabel">Оригінал (English)</div><p class="fen" style="font-size:19px">${wc3(l.en)}</p>
+      <div class="flabel" style="margin-top:10px">Переклад</div>
+      <div class="ftr edit" style="font-size:18px;min-height:64px">Дякую, мере Маркусе. Розумію, ви небагато можете виділити, але ми вдячні за будь-яку поміч.<span class="caret"></span></div>
+      <div class="flabel" style="margin-top:12px">Як у грі</div>
+      <div class="pv" style="margin-top:4px;padding:22px 16px"><div class="row" style="align-items:flex-start;gap:12px"><span class="icon hero">⚔️</span>
+        <div><div class="gold" style="font-weight:700">${l.who}</div><div>Дякую, мере Маркусе. Розумію, ви небагато можете виділити, але ми вдячні за будь-яку поміч.</div></div></div></div>
+      <div class="valid ok" style="margin-top:12px">✔ коди збалансовано — збереження дозволено</div>
+      <div class="row" style="margin-top:16px"><button class="btn">← Попередня</button><span class="grow"></span><button class="btn primary">Наступна неперекладена →</button></div></div>
+    <div class="col" style="width:300px;border-left:1px solid var(--line);padding:14px">
+      <div class="muted sc" style="font-size:15px">Черга: не перекладено (${todos.length})</div>
+      <div class="col scroll" style="margin-top:8px">${todos.map(x => `<div class="erow" style="border:0;padding:8px 6px">
+        <span class="icon sm ${x.who ? "hero" : "q"}">${x.who ? x.e : "?"}</span>
+        <div class="col grow"><div class="muted" style="font-size:11px">${x.who || "Narration"}</div>
+        <div class="ell" style="font-size:13px">${plain(x.en)}</div></div></div>`).join("")}</div></div>
+  </div>`);
+label(9, "Фокус на одному тексті: оригінал · переклад · превью · черга");
+</script></body></html>

@@ -1,0 +1,6 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+document.body.insertAdjacentHTML("beforeend", titlebar() + `<div class="wrap scroll">${header("artifacts")}
+  ${ENT.artifacts.map((e, i) => entityCard(e, i === 0 ? 1 : undefined)).join("")}</div>`);
+label(1, "Як на сайті: вкладки-категорії + картки з секцією Texts");
+</script></body></html>

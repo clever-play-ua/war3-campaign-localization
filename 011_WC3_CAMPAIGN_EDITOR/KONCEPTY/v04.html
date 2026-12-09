@@ -1,0 +1,42 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+main { display: flex; height: calc(900px - 32px - 34px - 28px); }
+.rail { width: 78px; border-right: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 12px 0; background: #1a1b18; }
+.ri { display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 10.5px; color: var(--dim); padding: 4px; border-radius: 8px; width: 64px; }
+.ri .ring > b { color: var(--gold); font-family: Georgia, serif; font-size: 11px; }
+.ri.sel { background: var(--sel); color: var(--fg); box-shadow: inset 3px 0 0 var(--accent); }
+.body { flex: 1; }
+.hero { padding: 14px 18px; display: flex; gap: 16px; align-items: center; border-bottom: 1px solid var(--line);
+  background: linear-gradient(90deg, #2c2a1c, var(--bg) 70%); }
+.hero .mt { font-size: 24px; font-weight: 700; color: var(--gold); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { text-align: left; font-weight: 600; color: var(--dim); font-size: 12px; padding: 7px 10px; border-bottom: 1px solid var(--line); background: var(--panel); }
+td { padding: 6px 10px; border-bottom: 1px solid #2c2d27; vertical-align: top; }
+td.id { font-family: Consolas, monospace; color: var(--blue); white-space: nowrap; }
+td.w { color: var(--dim); font-size: 12px; white-space: nowrap; }
+td.e { color: #6e6a58; font-style: italic; }
+tr.sel td { background: var(--sel); }
+tr.sel td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+tr.open td { background: #2b2c25; padding: 10px 14px 14px; }
+</style></head><body><script src="data.js"></script><script>
+const rail = [{ ...CAMP.own, n: '★' }, ...CAMP.maps].map(m => `<div class="ri${m.sel ? ' sel' : ''}"><div class="ring" style="--p:${pct(m)}"><b>${m.n}</b></div>${m.file.replace(/\.w3x|\.wts/, '')}</div>`).join('');
+const rows = STR.slice(0, 15).map(s => {
+  const r = `<tr class="${s[0] === SEL ? 'sel' : ''}"><td><span class="dot ${s[5] === 'warn' ? 'warn' : s[5]}" style="display:inline-block"></span></td>
+    <td class="id">${s[0]}</td><td><span class="badge ${s[1]}">${KIND[s[1]]}</span></td><td class="w">${s[2]}</td>
+    <td>${wc3(s[3])}</td><td class="${s[4] ? '' : 'e'}">${s[4] ? wc3(s[4]) : 'не перекладено'}</td></tr>`;
+  if (s[0] !== SEL) return r;
+  return r + `<tr class="open"><td></td><td colspan="5"><div class="row" style="align-items:stretch;gap:14px">
+    <div class="col grow"><div class="lbl" style="margin-top:0">Переклад STRING 33 (редагування в самій таблиці)</div><div class="field edit">${wc3raw(s[4])}<span class="caret"></span></div>
+    <div class="row" style="margin-top:8px"><button class="btn primary">Готово ↵</button><button class="btn">Скасувати Esc</button><span class="dim" style="font-size:12px">Tab = наступний неперекладений</span></div></div>
+    <div style="width:420px">${dialoguePreview()}</div></div></td></tr>`;
+}).join('');
+document.body.innerHTML = TITLE + MENU + `<main><div class="rail">${rail}</div><div class="body col">
+  <div class="hero"><div class="emblem">${CAMP.letter}</div><div class="col"><span class="dim" style="font-size:12px">${CAMP.name} · ${CAMP.file}</span>
+    <div class="mt">${MAP.title}</div><span class="mono dim" style="font-size:12px">${MAP.file} › war3map.wts</span></div><span class="grow"></span>
+    <div class="col" style="width:260px"><div class="row" style="font-size:13px">Перекладено<span class="grow"></span><b>${MAP.done} / ${MAP.strings}</b></div>
+    <div class="bar thick" style="margin-top:6px"><i style="width:${pct(MAP)}%"></i></div></div>
+    <div class="search" style="width:260px">Фільтр: тип, текст, ID…</div></div>
+  <table><tr><th></th><th>ID</th><th>Тип</th><th>Де</th><th>Оригінал</th><th>Переклад</th></tr>${rows}</table></div></main>
+<div class="status"><span>${CAMP.file} › ${MAP.file}</span><span class="grow"></span><span>● не збережено</span></div>`;
+label(4, 'таблиця на весь екран + вузька смуга карт');
+</script></body></html>

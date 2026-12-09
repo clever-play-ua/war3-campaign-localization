@@ -1,0 +1,43 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.hdr { display: flex; align-items: center; gap: 14px; padding: 10px 16px; border-bottom: 1px solid var(--line); }
+.qbox { flex: 1; font-size: 15px; padding: 9px 14px; color: var(--fg); border-color: #6f8f22; }
+main { display: flex; height: calc(900px - 32px - 34px - 61px - 28px); }
+.facets { width: 270px; border-right: 1px solid var(--line); padding: 12px; gap: 4px; }
+.f { display: flex; align-items: center; gap: 8px; font-size: 13px; padding: 3px 2px; }
+.f .c { margin-left: auto; color: var(--dim); font-size: 12px; }
+.cb { width: 14px; height: 14px; border: 1px solid #6e6a58; border-radius: 3px; flex: none; }
+.cb.on { background: var(--accent); border-color: var(--accent); }
+.res { flex: 1; }
+.r { padding: 8px 12px; border-bottom: 1px solid #2c2d27; }
+.r.sel { background: var(--sel); box-shadow: inset 3px 0 0 var(--accent); }
+.r .m { font-size: 11.5px; color: var(--gold); }
+.r mark { background: #6f8f2255; color: #e6ffb0; border-radius: 2px; }
+.ed { width: 480px; border-left: 1px solid var(--line); padding: 12px 16px; }
+</style></head><body><script src="data.js"></script><script>
+const cb = (on, t, c) => `<div class="f"><div class="cb${on ? ' on' : ''}"></div>${t}<span class="c">${c}</span></div>`;
+const hits = [
+  ['Глава 1: Сніги Дарголу', 210, 'dlg', '<mark>Captain</mark>, the pass is blocked by snow.', 'Капітане, перевал завалило снігом.', 'done'],
+  ['Глава 2: Залізний брід', 15, 'quest', '- Keep <mark>Captain</mark> Haldrin alive', '- Збережіть життя капітанові Гальдріну', 'done'],
+  ['Глава 2: Залізний брід', 32, 'dlg', '<mark>Captain</mark> Haldrin', 'Капітан Гальдрін', 'done'],
+  ['Глава 2: Залізний брід', 33, 'dlg', 'Riders on the north bank! Dozens of them, <mark>Captain</mark>!', 'Вершники на північному березі! Їх десятки, капітане!', 'draft'],
+  ['Глава 3: Голос із криги', 140, 'dlg', 'The <mark>captain</mark>’s horn! He still lives!', '', 'todo'],
+  ['Глава 4: Остання варта', 12, 'quest', '<mark>Captain</mark>’s Last Stand', '', 'todo'],
+  ['Епілог', 5, 'dlg', '<mark>Captain</mark> Haldrin was never found.', '', 'todo'],
+];
+const rows = hits.map(h => `<div class="r${h[1] === SEL ? ' sel' : ''}"><div class="row"><span class="dot ${h[5]}"></span><span class="m">${h[0]}</span>
+  <span class="mono" style="color:var(--blue);font-size:12px">STRING ${h[1]}</span><span class="badge ${h[2]}">${KIND[h[2]]}</span></div>
+  <div style="margin:3px 0 0 16px">${h[3]}</div><div style="margin:2px 0 0 16px;color:${h[4] ? '#d8d4bd' : '#6e6a58'};${h[4] ? '' : 'font-style:italic'}">${h[4] || 'не перекладено'}</div></div>`).join('');
+document.body.innerHTML = TITLE + MENU + `
+<div class="hdr"><div class="emblem sm">${CAMP.letter}</div><div class="col"><b>${CAMP.name}</b><span class="mono dim" style="font-size:11px">${CAMP.file}</span></div>
+  <div class="search qbox">captain</div><span class="dim">7 збігів у 5 картах</span></div>
+<main>
+  <div class="facets col"><h3>Карти</h3>${cb(true, '★ Сама кампанія', 0)}${CAMP.maps.map(m => cb(true, m.title.split(':')[0], { 'Chapter01.w3x': 1, 'Chapter02.w3x': 3, 'Chapter03.w3x': 1, 'Chapter04.w3x': 1, 'Epilogue.w3x': 1 }[m.file] || 0)).join('')}
+    <h3 style="margin-top:14px">Стан</h3>${cb(true, '<span class="dot todo"></span>не перекладено', 3)}${cb(true, '<span class="dot draft"></span>чернетка', 1)}${cb(true, '<span class="dot done"></span>готово', 3)}${cb(false, '<span class="dot warn"></span>з попередженням', 0)}
+    <h3 style="margin-top:14px">Тип</h3>${Object.entries(KIND).map(([k, v]) => cb(true, `<span class="badge ${k}">${v}</span>`, { dlg: 5, quest: 2 }[k] || 0)).join('')}
+    <h3 style="margin-top:14px">Збережені пошуки</h3><div class="f">⭐ Усі імена героїв</div><div class="f">⭐ Рядки з |c кольором</div></div>
+  <div class="res col">${rows}</div>
+  <div class="ed col"><div class="crumbs" style="margin-bottom:4px"><span class="dim">відкрито:</span><b style="color:var(--gold)">${MAP.title}</b><span class="file">${MAP.file}</span></div>${editorHTML()}</div>
+</main><div class="status"><span>пошук по всій кампанії: ${CAMP.strings} рядків у 7 картах</span><span class="grow"></span><span>● не збережено</span></div>`;
+label(10, 'пошук і фільтри по всій кампанії одразу');
+</script></body></html>

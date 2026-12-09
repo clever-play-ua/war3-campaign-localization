@@ -1,0 +1,18 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const lines = SCENES[0].lines;
+document.body.insertAdjacentHTML("beforeend", titlebar() + `
+  <div class="wrap scroll" style="height:calc(900px - 34px)">
+    <p class="eyebrow">Озвучка</p><h1 style="font-size:28px">Chapter One: Southshore · діалоги з аудіо</h1>
+    <p class="meta">Аудіо витягнуто з файлу кампанії — можна слухати прямо під час перекладу.</p>
+    <div class="panel" style="padding:4px 16px;margin-top:16px">
+      ${lines.map(l => `<div class="row" style="padding:13px 0;border-bottom:1px solid var(--line);gap:14px;align-items:flex-start">
+        <span class="icon ${l.who ? (l.cls === "neutral" ? "" : "hero") : "q"}">${l.who ? l.e : "?"}</span>
+        <div class="col grow"><div class="name ${l.cls || "muted"}" style="font-weight:600">${l.who || "Narration"}</div>
+          <div class="muted" style="font-size:14px">${plain(l.en)}</div>
+          <div class="row" style="margin-top:9px;gap:10px"><button class="btn" style="color:var(--ok);border-color:#3c5a30;padding:4px 12px">▶</button>
+            <span class="bar grow" style="height:8px"><i style="width:34%;background:var(--ok)"></i></span>
+            <span class="mono muted" style="font-size:12px">0:01 / ${l.audio}</span></div></div></div>`).join("")}</div>
+  </div>`);
+label(18, "Озвучка: репліки місії з програвачами аудіо");
+</script></body></html>

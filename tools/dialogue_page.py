@@ -6,9 +6,9 @@ Dark-first theme with a light variant; Google Fonts with Cyrillic (Alegreya fami
 """
 import base64, html, io, os, re, struct
 
-from PIL import Image
-
-from casc import Casc
+# PIL and casc (the game CASC reader) are imported lazily, inside the few methods that render icons: this lets the
+# object-data / WTS / trigger parsers in this module be imported and used with no Pillow installed and no game present
+# (e.g. the standalone string extractor on any platform). Only the icon paths below need them.
 
 FACTION = {"h": "human", "u": "undead", "n": "neutral", "o": "orc", "e": "elf"}
 
@@ -229,6 +229,7 @@ class Icons:
         mods = {"de": ("_DE.w3mod:", "_HD.w3mod:", ""), "hd": ("_HD.w3mod:", "_DE.w3mod:", "")}[style]
         self.prefixes = ["War3.w3mod:" + m for m in mods]
         if game not in Icons._game_cache:          # one CASC read per game folder, shared by all maps of a page
+            from casc import Casc
             casc = Casc(game)
             skin = casc.get("War3.w3mod:Units/UnitSkin.txt").decode("utf-8", "replace")
             Icons._game_cache[game] = (casc, {p.lower(): p for p in casc.root()}, {
@@ -248,6 +249,7 @@ class Icons:
         return None
 
     def image(self, art):
+        from PIL import Image
         stem = os.path.splitext(art.replace("/", "\\"))[0]
         for arc in self.archives:
             for pre in ("_HD.w3mod\\", ""):
@@ -282,6 +284,7 @@ class Icons:
 
 
 def webp(im, size=128):
+    from PIL import Image
     buf = io.BytesIO()
     im.convert("RGBA").resize((size, size), Image.LANCZOS).save(buf, "WEBP", quality=88)
     return base64.b64encode(buf.getvalue()).decode()
@@ -392,7 +395,7 @@ color:var(--muted);font:500 17px/1 "Alegreya SC",Georgia,serif;letter-spacing:.0
 padding:4px 7px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
 .badge.main{color:var(--gold);border-color:var(--gold)}
 .quest h3{font:700 26px/1.15 "Alegreya SC",Georgia,serif;margin:8px 0 6px}
-.quest-desc{margin:0 0 10px}
+.quest-desc{margin:0 0 10px}.quest-sub{margin:0 0 6px}
 .req-title{margin:0;font:600 12px/1.4 "Alegreya Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .req{list-style:none;padding:0;margin:4px 0 0}
 .req li::before{content:"\\2013";color:var(--gold);margin-right:.5em}
@@ -507,10 +510,18 @@ def quest_html(cast, q):
     icon = ('<span class="icon" aria-hidden="true" style="background-image:url(data:image/webp;base64,%s)"></span>' % q["icon"]
             if q["icon"] else '<span class="icon mono" aria-hidden="true">%s</span>' % esc(initials(q["title"])))
     reqs = "".join("<li>%s</li>" % wc3_html(t) for t in q["items"])
-    head = ('<div class="quest-head">%s<div><span class="badge%s">%s</span><h3>%s</h3><p class="quest-desc">%s</p>%s'
+    # Split a leading coloured subtitle (location/"where" line) into its own block so its translation rows group with it
+    # instead of being stranded after the body. desc = "|cff..Location|r|n|n<body>".
+    desc_html = wc3_html(q["desc"])
+    if desc_html.startswith('<span class="wc') and "<br><br>" in desc_html:
+        sub, body = desc_html.split("<br><br>", 1)
+        desc_block = '<p class="quest-sub">%s</p><p class="quest-desc">%s</p>' % (sub, body)
+    else:
+        desc_block = '<p class="quest-desc">%s</p>' % desc_html
+    head = ('<div class="quest-head">%s<div><span class="badge%s">%s</span><h3>%s</h3>%s%s'
             '<div class="ids">%s</div></div></div>' % (
                 icon, " main" if q["kind"].startswith("Main") else "", esc(q["kind"]), wc3_html(q["title"]),
-                wc3_html(q["desc"]), ('<p class="req-title">Requirements</p><ul class="req">%s</ul>' % reqs) if reqs else "",
+                desc_block, ('<p class="req-title">Requirements</p><ul class="req">%s</ul>' % reqs) if reqs else "",
                 esc(q["ids"])))
     phases = []
     for label, ids, steps in q["phases"]:

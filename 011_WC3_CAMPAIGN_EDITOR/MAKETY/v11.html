@@ -1,0 +1,30 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const SYNC = [["keep", "", "Establish a Base", "Establish a Base"], ["changed", "Gather 500 gold", "Gather 800 gold"],
+  ["new", "", "Hold the eastern gate until dawn."], ["rem", "Find the lost caravan.", ""],
+  ["keep", "", "Mission accomplished!", "Mission accomplished!"]];
+const sr = ([state, o, n]) => {
+  const lab = { changed: "змінився оригінал", "new": "нова фраза", rem: "видалено" }[state] || "без змін";
+  const b = { changed: "st-stale", "new": "st-done", rem: "" }[state] || "st-done";
+  return `<div class="syncrow ${state}"><span class="badge ${b}" style="min-width:120px">${lab}</span>
+    <span class="grow ell muted">${o || "—"}</span><span class="muted">→</span>
+    <span class="grow ell">${n || '<span class="muted">рядок зник</span>'}</span></div>`;
+};
+document.body.insertAdjacentHTML("beforeend", titlebar() + `
+  <div class="wrap" style="height:calc(900px - 34px)">
+    <p class="eyebrow">Синхронізація</p><h1 style="font-size:30px">Перенести переклад у нову версію</h1>
+    <div class="row" style="gap:12px;margin:14px 0">
+      <div class="panel grow" style="padding:12px 15px"><div class="muted" style="font-size:12px">Готовий переклад</div><b class="mono">RoA_uk_v3.json</b></div>
+      <span class="muted" style="font-size:20px">→</span>
+      <div class="panel grow" style="padding:12px 15px"><div class="muted" style="font-size:12px">Нова версія кампанії</div><b class="mono">CSW_Rise_of_the_Alliance_v4.w3n</b></div></div>
+    <div class="row" style="gap:8px;margin-bottom:8px"><button class="btn on">Усі</button><button class="btn">змінені · 1</button>
+      <button class="btn">нові · 1</button><button class="btn">видалені · 1</button>
+      <span class="grow"></span><span class="muted" style="font-size:13px">матч за тригером / полем об'єкта, не за номером рядка</span></div>
+    <div class="panel scroll" style="max-height:430px">${SYNC.map(sr).join("")}</div>
+    <div class="row" style="margin-top:14px"><span class="badge st-done">1 нова фраза без перекладу</span>
+      <span class="muted" style="font-size:12px">готове переноситься автоматично — чіпаємо лише змінене й нове</span>
+      <span class="grow"></span><button class="btn">Вивантажити нові рядки для нейромережі</button>
+      <button class="btn primary">Перенести переклад</button></div>
+  </div>`);
+label(11, "Синк: стара версія → нова, класифікація за тригер/об'єкт-якорем");
+</script></body></html>

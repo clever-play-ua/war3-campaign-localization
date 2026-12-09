@@ -1,0 +1,29 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.ctx { display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel); }
+.ctx .big { font-size: 18px; font-weight: 700; }
+main { display: flex; height: calc(900px - 32px - 34px - 65px - 28px); }
+.c1 { width: 310px; border-right: 1px solid var(--line); padding: 10px 8px; }
+.c2 { flex: 1; border-right: 1px solid var(--line); }
+.c3 { width: 500px; padding: 12px 16px; }
+.head { display: flex; align-items: center; gap: 8px; padding: 10px 10px 8px; }
+</style></head><body><script src="data.js"></script><script>
+document.body.innerHTML = TITLE + MENU + `
+<div class="ctx"><div class="emblem">${CAMP.letter}</div>
+  <div class="col"><div class="big">${CAMP.name}</div><div class="file mono dim" style="font-size:12px">${CAMP.path}</div></div>
+  <div class="vsep"></div>
+  <div class="col"><div class="dim" style="font-size:12px">Вибране завдання</div><div class="big" style="color:var(--gold)">${MAP.title}</div></div>
+  <div class="grow"></div>
+  <div class="col" style="width:220px"><div class="row dim" style="font-size:12px">Уся кампанія<span class="grow"></span>${CAMP.done} / ${CAMP.strings}</div>
+    <div class="bar thick" style="margin-top:6px"><i style="width:${Math.round(CAMP.done / CAMP.strings * 100)}%"></i></div></div>
+  <button class="btn primary">Зберегти кампанію</button></div>
+<main>
+  <div class="c1 col"><div class="head"><h3>Завдання кампанії</h3></div>${missionsHTML()}</div>
+  <div class="c2 col"><div class="head"><h3>Рядки: ${MAP.file}</h3><span class="grow"></span><span class="dim" style="font-size:12px">знайдено: 412</span></div>
+    <div style="padding:0 10px 8px" class="row"><div class="search grow">Пошук у рядках…</div><span class="chip on">Усі</span><span class="chip">Не перекладені</span><span class="chip">З попередженнями</span></div>
+    <div class="col">${stringsHTML()}</div></div>
+  <div class="c3 col">${editorHTML()}<div class="row" style="margin-top:14px"><button class="btn">← Попередній</button><button class="btn">Наступний неперекладений →</button></div></div>
+</main>
+<div class="status"><span>${MAP.file}: ${MAP.done} / ${MAP.strings} перекладено</span><span>● незбережені зміни: 3</span><span class="grow"></span><span>war3map.wts · UTF-8</span></div>`;
+label(1, 'три колонки: завдання · рядки · редактор');
+</script></body></html>

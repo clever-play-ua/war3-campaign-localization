@@ -1,0 +1,12 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+const list = ENT.artifacts.concat(ENT.heroes);
+document.body.insertAdjacentHTML("beforeend", topCompact("artifacts") + `
+  <div class="row" style="height:${MH};align-items:stretch">
+    <div class="col" style="width:400px;border-right:1px solid var(--line)">
+      <div class="muted sc" style="padding:12px 14px 6px;font-size:15px">Artifacts · 18</div>
+      <div class="col scroll">${list.map((e, i) => entityRow(e, i === 0)).join("")}</div></div>
+    <div class="col grow scroll" style="padding:16px 24px">${entityCard(ENT.artifacts[0], 1)}</div>
+  </div>`);
+label(2, "Дві панелі: список сутностей · редактор картки");
+</script></body></html>

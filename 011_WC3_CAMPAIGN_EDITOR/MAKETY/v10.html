@@ -1,0 +1,11 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body class="show-ids"><script src="data.js"></script><script>
+document.body.insertAdjacentHTML("beforeend", topCompact("missions") + `
+  <div class="scroll" style="height:${MH};padding:10px 40px 0;max-width:900px;margin:0 auto">
+    <div class="muted" style="font-size:13px;margin-bottom:8px">«Show IDs» увімкнено — прив'язка показана:
+      <b class="gold">тригер</b> для діалогів, <b class="gold">поле об'єкта</b> для сутностей; номер рядка — <b>не ключ</b>.</div>
+    ${sceneHTML(SCENES[0])}
+    ${entityCard(ENT.heroes[0])}
+  </div>`);
+label(10, "Show IDs: прив'язка до тригера / поля об'єкта, не до номера рядка");
+</script></body></html>

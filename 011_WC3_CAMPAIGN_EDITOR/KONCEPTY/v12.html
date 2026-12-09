@@ -1,0 +1,26 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="common2.css">
+<style>
+main { display: flex; height: calc(900px - 32px - 34px); }
+.doc { flex: 1; padding: 14px 26px; overflow: hidden; }
+.rail { width: 300px; border-left: 1px solid var(--line); padding: 14px; overflow: hidden; }
+</style></head><body class="day"><script src="data.js"></script><script src="data2.js"></script><script>
+document.body.innerHTML = topbar() + `
+<main>
+  <div class="doc col scroll">
+    <div class="crumbs" style="margin-bottom:8px"><b>${CAMP.name}</b><span class="sep">›</span>
+      <b style="color:var(--gold)">${MAP.title}</b><span class="sep">›</span><span class="file">сценарій за тригерами</span></div>
+    ${scriptHTML()}</div>
+  <div class="rail col">
+    <h3>Перевірки</h3>
+    <div class="valid ok" style="margin:10px 0 6px">✔ коди збалансовано</div>
+    <div class="valid err">✘ «Then we light…»: немає перекладу</div>
+    <div class="lbl">Глосарій</div>
+    <div class="ins" style="font-size:13px;line-height:1.7">Dun Varrok → Дун-Варрок<br>Thane → тан<br>beacon → маяк</div>
+    <div class="lbl">Мовці (іконки з гри)</div>
+    ${Object.keys(CAST).map(n => `<div class="row" style="padding:3px 0">${gameIcon(true, CAST[n].c, CAST[n].e)}<span>${n}</span></div>`).join('')}
+    <div class="row" style="padding:3px 0">${gameIcon(false)}<span class="dim">Нарація → знак питання</span></div>
+  </div>
+</main>`;
+label(12, 'Сценарій: репліки за тригерами, нарація зі знаком питання');
+</script></body></html>

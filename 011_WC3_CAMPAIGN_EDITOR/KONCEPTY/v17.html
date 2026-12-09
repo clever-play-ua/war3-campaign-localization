@@ -1,0 +1,36 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="common2.css">
+<style>
+main { display: flex; height: calc(900px - 32px - 34px); }
+.rail { width: 240px; border-right: 1px solid var(--line); padding: 8px; overflow: hidden; }
+.tbl { flex: 1; overflow: hidden; }
+.gh, .gr { display: flex; align-items: center; gap: 10px; padding: 7px 14px; border-bottom: 1px solid var(--line); }
+.gh { color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; }
+.gr:hover { background: var(--hover); }
+.c-ic { width: 40px; flex: none; } .c-tr { width: 150px; flex: none; }
+.c-en { flex: 1; min-width: 0; } .c-uk { flex: 1; min-width: 0; color: var(--accent); }
+.c-au { width: 56px; flex: none; } .c-st { width: 16px; flex: none; }
+.trg { font: 600 12px Consolas, monospace; color: var(--gold); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+</style></head><body class="day"><script src="data.js"></script><script src="data2.js"></script><script>
+const rows = [].concat(...TRIG.map(t => t.lines.map(l => ({ t: t.trigger, l }))));
+document.body.innerHTML = topbar() + `
+<main>
+  <div class="rail col"><div class="head" style="padding:8px 6px"><h3>WTS</h3></div>${wtsPickHTML()}</div>
+  <div class="tbl col">
+    <div class="gh"><span class="c-ic">значок</span><span class="c-tr">тригер (прив'язка)</span>
+      <span class="c-en">оригінал</span><span class="c-uk">переклад</span><span class="c-au">аудіо</span><span class="c-st"></span></div>
+    <div class="col scroll">${rows.map(r => `<div class="gr">
+      <span class="c-ic">${speakerIc(r.l)}</span><span class="c-tr trg">⟐ ${r.t}</span>
+      <span class="c-en ell">${plain(r.l.en)}</span>
+      <span class="c-uk ell">${r.l.uk ? plain(r.l.uk) : '<span class="todo" style="color:var(--todo);font-style:italic">не перекладено</span>'}</span>
+      <span class="c-au">${audioBtn(r.l.audio)}</span>
+      <span class="c-st"><span class="dot ${r.l.st === 'draft' ? 'draft' : r.l.st}"></span></span></div>`).join('')}
+      ${OBJ.map(o => `<div class="gr"><span class="c-ic">${gameIcon(o.found, o.c, o.e)}</span>
+      <span class="c-tr trg">◆ ${KINDUA[o.kind]}</span><span class="c-en ell">${o.en}</span>
+      <span class="c-uk ell">${o.uk || '<span style="color:var(--todo);font-style:italic">не перекладено</span>'}</span>
+      <span class="c-au dim" style="font-size:11px">—</span><span class="c-st"><span class="dot ${o.st}"></span></span></div>`).join('')}</div>
+  </div>
+</main>`;
+label(17, 'Таблиця: значок · тригер · оригінал · переклад · аудіо · статус');
+</script></body></html>

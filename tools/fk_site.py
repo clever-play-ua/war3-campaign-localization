@@ -742,9 +742,31 @@ FK_CSS = """
 .appendix .scene .lines{background:var(--bg)}
 .topnav{position:sticky;top:0;z-index:45;background:var(--bg);border-bottom:1px solid var(--line);
 box-shadow:0 2px 10px rgba(0,0,0,.12)}
-.tn-in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:8px 0;
+.tn-in{max-width:1240px;margin:0 auto;position:relative;display:flex;justify-content:flex-end;align-items:center;padding:8px 0;
 padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
 font:500 14px/1.2 "Alegreya Sans",system-ui,sans-serif}
+.tn-burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;width:46px;height:46px;
+padding:0;border:2px solid var(--gold);border-radius:50%;background:radial-gradient(circle at 50% 34%,#2b2118,#14100a);
+cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.tn-burger span{display:block;width:20px;height:2.5px;border-radius:2px;background:var(--gold)}
+.tn-burger:hover,.topnav.open .tn-burger{box-shadow:0 0 0 3px rgba(217,180,95,.28),0 2px 10px rgba(0,0,0,.45)}
+.tn-menu{display:none;position:absolute;top:calc(100% + 6px);right:max(16px,env(safe-area-inset-right,0px));z-index:70;
+width:min(380px,94vw);flex-direction:column;align-items:stretch;gap:10px;padding:14px;border:1px solid var(--line);
+border-radius:10px;background:var(--bg);box-shadow:0 14px 36px rgba(0,0,0,.42)}
+.topnav.open .tn-menu{display:flex}
+.tn-menu > *{width:100%}
+.tn-menu .tn-home{color:var(--gold);padding:2px 0}
+.tn-menu .tn-camps{display:flex}
+.tn-menu .tn-camps a{flex:1;text-align:center}
+.tn-nav{display:flex;gap:8px;align-items:center}
+.tn-menu .tn-go{flex:1 1 auto}
+.tn-menu .tn-lang{display:flex}
+.tn-menu .tn-langs{flex:1}
+.tn-menu .tn-langs summary{justify-content:space-between}
+.tn-menu .tl-pop{left:0;right:0;width:auto}
+.tn-menu .tn-theme{width:100%}
+.tn-menu .ed-bar{display:flex;flex-wrap:wrap;gap:8px}
+.tn-menu .ed-nick{flex:1 1 100%}
 .tn-in a{color:var(--gold);text-decoration:none}
 .tn-in a:hover{text-decoration:underline}
 .tn-camps{display:flex;gap:2px;padding:2px;border:1px solid var(--line);border-radius:7px;background:var(--panel)}
@@ -825,6 +847,19 @@ FK_NAV_JS = """
 })();
 """
 
+FK_BURGER_JS = """
+(function(){var nav=document.querySelector('.topnav');if(!nav)return;
+  var b=nav.querySelector('.tn-burger');if(!b)return;
+  function close(){nav.classList.remove('open');b.setAttribute('aria-expanded','false')}
+  b.addEventListener('click',function(e){e.stopPropagation();
+    var o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+  document.addEventListener('click',function(e){if(nav.classList.contains('open')&&!nav.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  var go=nav.querySelector('.tn-go');if(go)go.addEventListener('change',close);
+  [].forEach.call(nav.querySelectorAll('.tn-home,.tn-camps a'),function(a){a.addEventListener('click',close)});
+})();
+"""
+
 MAIN_LANG = "UK"          # the translation being made: always shown, right column in "2 col"
 
 
@@ -864,15 +899,22 @@ FK_TR_JS = """
     document.querySelectorAll('.ids').forEach(function(ids){var m=/strings? (\\d+)/.exec(ids.textContent);if(!m)return;
       var v=ids.closest('.view'),slug=v&&v.dataset.slug||'',line=ids.closest('.line'),step=ids.closest('.step'),
           msg=step&&step.querySelector(':scope > div > .msg'),got=[],qh=ids.closest('.quest-head');
-      if(qh){var tx=ids.textContent,parts=[[m[1],qh.querySelector('h3')]],dm=/description (\\d+)/.exec(tx),
-          rm=/requirements ([\\d, ]+)/.exec(tx);                 /* quest head: title, description, each requirement */
-        if(dm)parts.push([dm[1],qh.querySelector('.quest-desc')]);
-        if(rm){var lis=qh.querySelectorAll('.req li');rm[1].split(/,\\s*/).forEach(function(n,i){if(lis[i])parts.push([n,lis[i],1])})}
-        parts.forEach(function(pt){var after=pt[1];if(!after)return;
+      if(qh){var tx=ids.textContent,qsub=qh.querySelector('.quest-sub'),qd=qh.querySelector('.quest-desc'),
+          parts=[[m[1],qh.querySelector('h3')]],dm=/description ([\\d+, ]+)/.exec(tx),
+          rm=/requirements ([\\d, ]+)/.exec(tx);   /* quest head: title, subtitle(s), description body, each requirement */
+        if(dm){var dids=dm[1].split(/[+,\\s]+/).filter(Boolean),
+            wcs=qsub?[].slice.call(qsub.querySelectorAll('.wc')):[],
+            subEn=qsub?(qsub.textContent||'').trim():'',bodyEn=qd?(qd.textContent||'').trim():'';
+          dids.forEach(function(did,i){var body=i===dids.length-1;   /* last id = body text; earlier = leading subtitle(s) */
+            parts.push([did,body?qd:(qsub||qd),0,body?bodyEn:((wcs[i]&&(wcs[i].textContent||'').trim())||subEn)])})}
+        if(rm){var lis=qh.querySelectorAll('.req li');rm[1].split(/,\\s*/).forEach(function(n,i){if(lis[i])parts.push([n,lis[i],1,(lis[i].textContent||'').trim()])})}
+        var cur=null,curA=null;
+        parts.forEach(function(pt){
           codes.forEach(function(c,i){var t=(ds[i][slug]||{})[pt[0]];if(!t&&c!==MAIN)return;
             var e=document.createElement('div');e.className='tr-line tr-q'+(c===MAIN?' tr-main':' tr-extra');e.lang=c.toLowerCase();
+            e.dataset.sid=pt[0];e.dataset.view=slug;var en=pt[3]!=null?pt[3]:(pt[1]?(pt[1].textContent||'').trim():'');if(en)e.dataset.en=en;
             e.innerHTML=badge(c)+'<div class="tr-text">'+(t?wc(t):'<span class="tr-missing">no '+c+' translation yet</span>')+'</div>';
-            if(pt[2])pt[1].appendChild(e);else{after.after(e);after=e}})});
+            if(pt[2]){pt[1].appendChild(e)}else{var base=(curA===pt[1]&&cur)?cur:pt[1];base.after(e);cur=e;curA=pt[1]}})});
         return}
       codes.forEach(function(c,i){var d=ds[i],t=(d[slug]||{})[m[1]];if(!t&&c!==MAIN)return;got.push([c,t,d])});
       var extras=got.length-1,anchor=null;
@@ -880,19 +922,23 @@ FK_TR_JS = """
           txt=t?wc(t):'<span class="tr-missing">no '+c+' translation yet</span>';
         if(line){var nb=line.querySelector('.name'),en=nb?(nb.childNodes[0]&&nb.childNodes[0].nodeType===3?nb.childNodes[0].textContent:nb.textContent).trim():'',
             row=document.createElement('div');row.className='tr-row'+cls;row.lang=c.toLowerCase();
+          row.dataset.sid=m[1];row.dataset.view=slug;var _te=line.querySelector('.text');if(_te)row.dataset.en=(_te.textContent||'').trim();
           if(main)row.style.setProperty('--span',extras+1);
           row.innerHTML=badge(c)+'<div><div class="name tr-who">'+esc((d.names&&d.names[en])||en)+'</div><p class="text tr-text">'+txt+'</p></div>';
           line.appendChild(row);return}
         if(msg){var st=document.createElement('div');st.className='tr-step'+cls;st.lang=c.toLowerCase();
+          st.dataset.sid=m[1];st.dataset.view=slug;if(msg)st.dataset.en=(msg.textContent||'').trim();
           if(main)st.style.setProperty('--span',extras+1);
           st.innerHTML=badge(c)+'<p class="msg tr-text">'+txt+'</p>';step.appendChild(st);return}
         var holder=ids.parentNode,el=anchor||holder.querySelector('.msg,.text')||holder.querySelector('h3');if(!el)return;
         var p=document.createElement('p');p.className='tr-line'+cls;p.lang=c.toLowerCase();
+        p.dataset.sid=m[1];p.dataset.view=slug;if(el)p.dataset.en=(el.textContent||'').trim();
         p.innerHTML='<span class="tl">'+c+'</span>'+txt;el.after(p);anchor=p})});
     var md=ds[codes.length-1];
     document.querySelectorAll('.chip').forEach(function(n){var nm=n.textContent.trim().replace(/\\s*\\d+$/,''),
       t=md.names&&md.names[nm];if(!t||t===nm)return;var s=document.createElement('span');s.className='tr-name';s.textContent=t;
-      var sm=n.querySelector('small');if(sm)n.insertBefore(s,sm);else n.appendChild(s)})}
+      var sm=n.querySelector('small');if(sm)n.insertBefore(s,sm);else n.appendChild(s)});
+    if(window.__afterTrRender)window.__afterTrRender()}
   function chosen(){return checks.filter(function(x){return x.checked}).map(function(x){return x.value})}
   function apply(save){var codes=chosen();
     if(sum)sum.textContent=['EN'].concat(codes).join(' · ')+' + '+MAIN;
@@ -932,29 +978,46 @@ def nav_html(doc, data, campaign, langs):
         groups.append(("Heroes", ['<option value="%s">%s</option>' % (s, n) for s, n in heroes]))
     opts = '<option value="">Overview · all missions</option>' + "".join(
         '<optgroup label="%s">%s</optgroup>' % (esc(h), "".join(o)) for h, o in groups)
-    return ('<nav class="topnav" aria-label="Site"><div class="tn-in"><a class="tn-home" href="../">&lsaquo; All campaigns</a>'
-            '<span class="tn-camps">%s</span><a class="tn-step tn-prev" aria-label="Previous">&lsaquo;</a>'
-            '<select class="tn-go" aria-label="Go to mission">%s</select><a class="tn-step tn-next" aria-label="Next">'
-            '&rsaquo;</a><span class="tn-lang">%s</span><button type="button" class="tn-theme">Auto</button></div></nav>'
-            % (camps, opts, langs_html(langs, LANG_NAMES)))
+    from site_editor import toolbar_html
+    bar, _modal = toolbar_html(MAIN_LANG)
+    # everything lives inside .tn-menu, collapsed behind the burger so the top bar stays out of the way
+    return ('<nav class="topnav" aria-label="Site"><div class="tn-in">'
+            '<button type="button" class="tn-burger" aria-label="Menu" aria-expanded="false" aria-controls="tnMenu">'
+            '<span></span><span></span><span></span></button>'
+            '<div class="tn-menu" id="tnMenu">'
+            '<a class="tn-home" href="../">&lsaquo; All campaigns</a>'
+            '<span class="tn-camps">%s</span>'
+            '<div class="tn-nav"><a class="tn-step tn-prev" aria-label="Previous">&lsaquo;</a>'
+            '<select class="tn-go" aria-label="Go to mission">%s</select>'
+            '<a class="tn-step tn-next" aria-label="Next">&rsaquo;</a></div>'
+            '<span class="tn-lang">%s</span><button type="button" class="tn-theme">Auto</button>%s'
+            '</div></div></nav>'
+            % (camps, opts, langs_html(langs, LANG_NAMES), bar))
 
 
 def site_extras(doc, data, campaign, site_dir, game):
     """Voice lines, translation switch (rows or two columns) and light-theme colours of the shared site_tr module;
     gameplay scenes framed like cinematics; top navigation bar with a theme switch."""
     from site_tr import LIGHT_RULES, TR_CSS, TR_JS, lang_badge_css, light_css
+    from site_editor import EDITOR_CSS, editor_js, toolbar_html
     doc, voiced = add_voices(doc, game, site_dir)
     langs = write_translations(doc, data, campaign, site_dir)
-    doc = doc.replace("</style>", "\n%s\n%s\n%s</style>" % (TR_CSS.strip(), light_css(LIGHT_RULES), FK_CSS.strip()), 1)
-    doc = doc.replace("</script>", "\n%s\n%s\n%s</script>" % (TR_JS.strip(), FK_NAV_JS.strip(), FK_TR_JS.strip()),
-                      1)
+    doc = doc.replace("</style>", "\n%s\n%s\n%s\n%s</style>" % (
+        TR_CSS.strip(), light_css(LIGHT_RULES), FK_CSS.strip(), EDITOR_CSS.strip()), 1)
+    # editor_js last: it defines window.__afterTrRender, which FK_TR_JS calls after it renders
+    doc = doc.replace("</script>", "\n%s\n%s\n%s\n%s\n%s</script>" % (
+        TR_JS.strip(), FK_NAV_JS.strip(), FK_BURGER_JS.strip(), FK_TR_JS.strip(), editor_js(MAIN_LANG).strip()), 1)
+    _bar, _modal = toolbar_html(MAIN_LANG)
     import hashlib                                   # new version tag when a translation file changes (phone caches)
     l10n_dir = os.path.join(site_dir, "l10n", SHORT.get(campaign, campaign))
     ver = hashlib.sha1(b"".join(open(os.path.join(l10n_dir, f), "rb").read() for f in sorted(os.listdir(l10n_dir)))
                        ).hexdigest()[:10]
-    doc = doc.replace("<body>", '<body data-ls-key="fk" data-l10n="l10n/%s/" data-l10n-v="%s">\n%s' % (
-        SHORT.get(campaign, campaign), ver, nav_html(doc, data, campaign, langs)), 1)
-    doc = doc.replace("</head>", "<style>%s</style>\n</head>" % lang_badge_css([c for c, _ in langs]), 1)
+    # nav + reset dialog go at the top of <body>, i.e. BEFORE the script block, so the editor finds #edModal on init
+    doc = doc.replace("<body>", '<body data-ls-key="fk" data-l10n="l10n/%s/" data-l10n-v="%s">\n%s\n%s' % (
+        SHORT.get(campaign, campaign), ver, nav_html(doc, data, campaign, langs), _modal), 1)
+    # MAIN_LANG (UK) is always shown by the editor even when the campaign has no UK data yet, so its badge must be styled
+    badge_codes = [c for c, _ in langs] + ([MAIN_LANG] if MAIN_LANG not in [c for c, _ in langs] else [])
+    doc = doc.replace("</head>", "<style>%s</style>\n</head>" % lang_badge_css(badge_codes), 1)
     doc = doc.replace("</head>", THEME_HEAD + "\n</head>", 1)    # before paint: no flash of the other theme
     return doc, voiced, langs
 

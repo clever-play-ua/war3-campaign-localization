@@ -79,7 +79,7 @@ color:var(--muted);font:500 17px/1 "Alegreya SC",Georgia,serif;letter-spacing:.0
 padding:4px 7px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
 .badge.main{color:var(--gold);border-color:var(--gold)}
 .quest h3{font:700 26px/1.15 "Alegreya SC",Georgia,serif;margin:8px 0 6px}
-.quest-desc{margin:0 0 10px}
+.quest-desc{margin:0 0 10px}.quest-sub{margin:0 0 6px}
 .req-title{margin:0;font:600 12px/1.4 "Alegreya Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .req{list-style:none;padding:0;margin:4px 0 0}
 .req li::before{content:"\2013";color:var(--gold);margin-right:.5em}
@@ -327,12 +327,109 @@ color:var(--ink);font:600 14px/1.2 "Alegreya Sans",system-ui,sans-serif}
 color:var(--muted);font:600 13px/1 "Alegreya Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 .tn-in .ls-layout[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
 @media (max-width:700px){.tn-home{display:none}.tn-go{flex:1 1 100%;order:5}.tn-lang{order:6;flex:1 1 100%}
-.tn-langs{flex:1}.tn-langs summary{justify-content:space-between}.tl-pop{left:0;right:auto;width:auto;min-width:240px}}</style>
+.tn-langs{flex:1}.tn-langs summary{justify-content:space-between}.tl-pop{left:0;right:auto;width:auto;min-width:240px}}
+.ed-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;order:9;flex:1 1 100%;margin-top:4px;padding-top:8px;
+border-top:1px dashed var(--line)}
+.ed-nick{height:32px;min-width:150px;flex:0 1 200px;padding:0 10px;border:1px solid var(--line);border-radius:6px;
+background:var(--panel);color:var(--ink);font:500 14px/1 "Alegreya Sans",system-ui,sans-serif}
+.ed-nick:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.ed-count{font:600 12px/1.3 "Alegreya Sans",system-ui,sans-serif;color:var(--muted);white-space:nowrap}
+.ed-count b{color:var(--ok,#6b9b4a)}
+.ed-btn{height:32px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel);
+color:var(--ink);font:600 13px/1 "Alegreya Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.ed-btn:hover{border-color:var(--gold)}
+.ed-btn.danger:hover{border-color:#c0504a;color:#e06a62}
+.ed-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.ed-spring{flex:1 1 auto}
+/* editable main-language text + its per-string controls */
+.tr-main .tr-text.ed-on{outline:1px dashed rgba(201,164,71,.5);outline-offset:3px;border-radius:3px;
+min-height:1.2em;cursor:text}
+.tr-main .tr-text.ed-on:focus{outline:2px solid var(--gold);background:rgba(201,164,71,.07)}
+.tr-main .tr-text.ed-dirty{outline-color:var(--gold)}
+/* "Reviewed" toggle — same pill, box, spacing and colours as the voice-line play button (.vo/.vo-play/.vo-t) */
+.ed-rev{display:inline-flex;align-items:center;gap:6px;margin-left:10px;padding:2px 8px 2px 2px;vertical-align:middle;
+border:1px solid #6b5a2e;border-radius:6px;background:linear-gradient(180deg,#1d1a14,#141210);cursor:pointer}
+.ed-rev .ed-box{flex:0 0 auto;width:22px;height:22px;border:1px solid #c9a447;border-radius:4px;position:relative;
+background:linear-gradient(180deg,#3a2f17,#211a0d)}
+.ed-rev .ed-t{font:600 12px/1 "Alegreya Sans",system-ui,sans-serif;color:#cdb98a}
+.ed-rev:hover .ed-box{border-color:#f0cf6a}
+.ed-rev:focus-visible{outline:2px solid #f0c65a;outline-offset:2px}
+.ed-rev.on{border-color:#c9a447}
+.ed-rev.on .ed-box{background:linear-gradient(180deg,#5aa23a,#3f7d28);border-color:#6fb04a}
+.ed-rev.on .ed-box::after{content:"";position:absolute;left:8px;top:4px;width:4px;height:9px;border:solid #fff;
+border-width:0 2px 2px 0;transform:rotate(45deg)}
+.ed-rev.on .ed-t{color:#8fd06a}
+/* light theme — mirror the .vo / .vo-play / .vo-t light overrides */
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .ed-rev{border-color:#d3c196;background:linear-gradient(180deg,#fffaf0,#f2e6cb)}
+:root:not([data-theme="dark"]) .ed-rev .ed-box{border-color:#a37a24;background:linear-gradient(180deg,#f7e8c3,#e9d29b)}
+:root:not([data-theme="dark"]) .ed-rev:hover .ed-box{border-color:#6b4e12}
+:root:not([data-theme="dark"]) .ed-rev .ed-t{color:#6b4e12}
+:root:not([data-theme="dark"]) .ed-rev.on{border-color:#a37a24}
+:root:not([data-theme="dark"]) .ed-rev.on .ed-box{border-color:#3f7d28}
+:root:not([data-theme="dark"]) .ed-rev.on .ed-t{color:#2f6a16}}
+:root[data-theme="light"] .ed-rev{border-color:#d3c196;background:linear-gradient(180deg,#fffaf0,#f2e6cb)}
+:root[data-theme="light"] .ed-rev .ed-box{border-color:#a37a24;background:linear-gradient(180deg,#f7e8c3,#e9d29b)}
+:root[data-theme="light"] .ed-rev:hover .ed-box{border-color:#6b4e12}
+:root[data-theme="light"] .ed-rev .ed-t{color:#6b4e12}
+:root[data-theme="light"] .ed-rev.on{border-color:#a37a24}
+:root[data-theme="light"] .ed-rev.on .ed-box{border-color:#3f7d28}
+:root[data-theme="light"] .ed-rev.on .ed-t{color:#2f6a16}
+/* holder for the Reviewed pill on blocks with no speaker name (quest parts, cinematic captions) */
+.ed-ctl{display:flex;align-items:center;margin-top:6px}
+/* quests: a dashed rule after each translatable string so title / description / each requirement read apart,
+   even with several languages stacked */
+.quest-head .tr-q.tr-main{margin-bottom:12px;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+.quest-head .req li{margin-bottom:10px;padding-bottom:6px;border-bottom:1px dashed var(--line)}
+.quest-head .req li:last-child{margin-bottom:0;border-bottom:0}
+.quest-head .req li .tr-q.tr-main{margin-bottom:0;padding-bottom:0;border-bottom:0}
+/* reset dialog */
+.ed-modal{position:fixed;inset:0;z-index:100;display:none;place-items:center;background:rgba(0,0,0,.6);
+padding:16px}
+.ed-modal.open{display:grid}
+.ed-card{width:min(560px,100%);background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:22px 24px;box-shadow:0 12px 40px rgba(0,0,0,.5);font:400 15px/1.5 "Alegreya Sans",system-ui,sans-serif;
+color:var(--ink)}
+.ed-card h2{margin:0 0 12px;font:700 22px/1.2 "Alegreya",Georgia,serif;color:var(--ink)}
+.ed-card p{margin:0 0 12px;color:var(--muted)}
+.ed-card code{background:rgba(201,164,71,.14);color:var(--gold);padding:1px 6px;border-radius:4px;
+font:600 14px/1 ui-monospace,monospace}
+.ed-card input[type=text]{width:100%;height:40px;margin:4px 0 14px;padding:0 12px;border:1px solid var(--line);
+border-radius:7px;background:var(--bg);color:var(--ink);font:500 15px/1 "Alegreya Sans",system-ui,sans-serif}
+.ed-card input:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.ed-row{display:flex;justify-content:flex-end;gap:10px}
+.ed-card .ed-btn.go{border-color:#c0504a;color:#e06a62}
+.ed-card .ed-btn.go:disabled{opacity:.45;cursor:not-allowed;border-color:var(--line);color:var(--muted)}
+@media (max-width:700px){.ed-nick{flex:1 1 100%}}</style>
 <style>.lb-CN b,.lb-CN i{background-image:linear-gradient(90deg,#e1657b,#d86593,#cc65ac,#a85dcf,#955ae1,#a85dcf,#cc65ac,#d86593,#e1657b)}.lb-CN i::before{content:"中文"}.lb-CN{--lbs:11.0px}.lb-CN::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2NjNjVhYycgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPkNOPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+Q048L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-DE b,.lb-DE i{background-image:linear-gradient(90deg,#c7a8ff,#d5b6e8,#e2c4cf,#edcfae,#f5d88c,#edcfae,#e2c4cf,#d5b6e8,#c7a8ff)}.lb-DE i::before{content:"DEUTSCH"}.lb-DE{--lbs:10.8px}.lb-DE::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2UyYzRjZicgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPkRFPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+REU8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-ES b,.lb-ES i{background-image:linear-gradient(90deg,#f1a45f,#f3b264,#f5c068,#f6cb6b,#f6d26c,#f6cb6b,#f5c068,#f3b264,#f1a45f)}.lb-ES i::before{content:"ESPAÑOL"}.lb-ES{--lbs:10.8px}.lb-ES::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2Y1YzA2OCcgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPkVTPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+RVM8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-FR b,.lb-FR i{background-image:linear-gradient(90deg,#82affd,#88b8f6,#8fc4fa,#97d1f8,#a3e1fb,#97d1f8,#8fc4fa,#88b8f6,#82affd)}.lb-FR i::before{content:"FRANÇAIS"}.lb-FR{--lbs:9.5px}.lb-FR::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nIzhmYzRmYScgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPkZSPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+RlI8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-IT b,.lb-IT i{background-image:linear-gradient(90deg,#ffdf8f,#f8c97d,#eeb26e,#e49a62,#d98358,#e49a62,#eeb26e,#f8c97d,#ffdf8f)}.lb-IT i::before{content:"ITALIANO"}.lb-IT{--lbs:9.5px}.lb-IT::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2VlYjI2ZScgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPklUPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+SVQ8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-KR b,.lb-KR i{background-image:linear-gradient(90deg,#6a80d0,#937ace,#c57ac7,#d989a6,#eba16c,#d989a6,#c57ac7,#937ace,#6a80d0)}.lb-KR i::before{content:"한국어"}.lb-KR{--lbs:11.0px}.lb-KR::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2M1N2FjNycgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPktSPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+S1I8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-MX b,.lb-MX i{background-image:linear-gradient(90deg,#f1a45f,#f3b264,#f5c068,#f6cb6b,#f6d26c,#f6cb6b,#f5c068,#f3b264,#f1a45f)}.lb-MX i::before{content:"ESPAÑOL"}.lb-MX{--lbs:10.8px}.lb-MX::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2Y1YzA2OCcgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPk1YPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+TVg8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-PL b,.lb-PL i{background-image:linear-gradient(90deg,#ffe6ee,#f6d6f0,#e6c6f8,#cfb6ff,#b8a6ff,#cfb6ff,#e6c6f8,#f6d6f0,#ffe6ee)}.lb-PL i::before{content:"POLSKI"}.lb-PL{--lbs:11.0px}.lb-PL::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2U2YzZmOCcgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPlBMPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+UEw8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-PT b,.lb-PT i{background-image:linear-gradient(90deg,#94de5b,#a4e35f,#aee361,#bbe463,#c4e465,#bbe463,#aee361,#a4e35f,#94de5b)}.lb-PT i::before{content:"PORTUGUÊS"}.lb-PT{--lbs:8.4px}.lb-PT::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2FlZTM2MScgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPlBUPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+UFQ8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-RU b,.lb-RU i{background-image:linear-gradient(90deg,#f2f5ff,#c9d4ff,#a0b2ff,#7890ff,#566fff,#7890ff,#a0b2ff,#c9d4ff,#f2f5ff)}.lb-RU i::before{content:"РУССКИЙ"}.lb-RU{--lbs:10.8px}.lb-RU::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2EwYjJmZicgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPlJVPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+UlU8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-TW b,.lb-TW i{background-image:linear-gradient(90deg,#e1657b,#d86593,#cc65ac,#a85dcf,#955ae1,#a85dcf,#cc65ac,#d86593,#e1657b)}.lb-TW i::before{content:"中文"}.lb-TW{--lbs:11.0px}.lb-TW::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2NjNjVhYycgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPlRXPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+VFc8L3RleHQ+PC9nPjwvc3ZnPg==)}.lb-UK b,.lb-UK i{background-image:linear-gradient(90deg,#76cbd4,#99d1bb,#afd4a9,#cad997,#e5de84,#cad997,#afd4a9,#99d1bb,#76cbd4)}.lb-UK i::before{content:"УКРАЇНСЬКА"}.lb-UK{--lbs:7.6px}.lb-UK::before{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMicgaGVpZ2h0PSczMic+PGcgZmlsbD0nI2FmZDRhOScgb3BhY2l0eT0nLjI4JyBmb250LWZhbWlseT0nQXJpYWwnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nOCcgdHJhbnNmb3JtPSdyb3RhdGUoLTE0IDE2IDE2KSc+PHRleHQgeD0nMScgeT0nMTEnPlVLPC90ZXh0Pjx0ZXh0IHg9JzE3JyB5PScyNyc+VUs8L3RleHQ+PC9nPjwvc3ZnPg==)}</style>
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+
+<style id="burger-css">
+.tn-in{display:flex;justify-content:flex-end;align-items:center;position:relative;flex-wrap:nowrap}
+.tn-burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;width:46px;height:46px;padding:0;border:2px solid var(--gold);border-radius:50%;background:radial-gradient(circle at 50% 34%,#2b2118,#14100a);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.tn-burger span{display:block;width:20px;height:2.5px;border-radius:2px;background:var(--gold)}
+.tn-burger:hover,.topnav.open .tn-burger{box-shadow:0 0 0 3px rgba(217,180,95,.28),0 2px 10px rgba(0,0,0,.45)}
+.tn-menu{display:none;position:absolute;top:calc(100% + 6px);right:max(16px,env(safe-area-inset-right,0px));z-index:70;width:min(380px,94vw);flex-direction:column;align-items:stretch;gap:10px;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);box-shadow:0 14px 36px rgba(0,0,0,.42)}
+.topnav.open .tn-menu{display:flex}
+.tn-menu > *{width:100%}
+.tn-menu .tn-home{color:var(--gold);padding:2px 0;display:block}
+.tn-menu .tn-camps{display:flex}
+.tn-menu .tn-camps a{flex:1;text-align:center}
+.tn-nav{display:flex;gap:8px;align-items:center}
+.tn-menu .tn-go{flex:1 1 auto}
+.tn-menu .tn-lang{display:flex}
+.tn-menu .tn-langs{flex:1}
+.tn-menu .tn-langs summary{justify-content:space-between}
+.tn-menu .tl-pop{left:0;right:0;width:auto}
+.tn-menu .tn-theme{width:100%}
+.tn-menu .ed-bar{display:flex;flex-wrap:wrap;gap:8px}
+.tn-menu .ed-nick{flex:1 1 100%}
+.ed-nick:placeholder-shown{border-style:dashed}
+.ed-nick.ed-need{border-color:#c0603a;box-shadow:0 0 0 2px rgba(192,96,58,.35)}
+</style>
 </head>
 <body data-ls-key="fk" data-l10n="l10n/prequel/" data-l10n-v="decb5f85dd">
-<nav class="topnav" aria-label="Site"><div class="tn-in"><a class="tn-home" href="../">&lsaquo; All campaigns</a><span class="tn-camps"><a href="../prequel/" aria-current="page">Prequel</a><a href="../main/">Main campaign</a></span><a class="tn-step tn-prev" aria-label="Previous">&lsaquo;</a><select class="tn-go" aria-label="Go to mission"><option value="">Overview · all missions</option><optgroup label="Missions"><option value="humanre01">Mission 1 · Homecoming</option><option value="humanre02">Mission 2 · Treachery</option><option value="humanre02interlude">Interlude · Lightbringer</option><option value="humanre03">Mission 3 · Siege</option><option value="humanre04">Mission 4 · Vengeance</option></optgroup><optgroup label="Heroes"><option value="hero-hctl">Landen</option><option value="hero-hctr">Garek</option><option value="hero-hjsm">Ilastar</option></optgroup></select><a class="tn-step tn-next" aria-label="Next">&rsaquo;</a><span class="tn-lang"><details class="tn-langs"><summary title="Reference languages shown between English and UK"><span class="tl-sum">EN + UK</span></summary><div class="tl-pop" role="group" aria-label="Reference languages"><p class="tl-note">Always shown: <b>EN</b> English and <b>UK</b> Українська. Add languages to compare:</p><label class="tl-opt"><input type="checkbox" value="CN"><b>CN</b> 中文</label><label class="tl-opt"><input type="checkbox" value="DE"><b>DE</b> Deutsch</label><label class="tl-opt"><input type="checkbox" value="ES"><b>ES</b> Español</label><label class="tl-opt"><input type="checkbox" value="FR"><b>FR</b> Français</label><label class="tl-opt"><input type="checkbox" value="IT"><b>IT</b> Italiano</label><label class="tl-opt"><input type="checkbox" value="KR"><b>KR</b> 한국어</label><label class="tl-opt"><input type="checkbox" value="MX"><b>MX</b> Español (México)</label><label class="tl-opt"><input type="checkbox" value="PL"><b>PL</b> Polski</label><label class="tl-opt"><input type="checkbox" value="PT"><b>PT</b> Português</label><label class="tl-opt"><input type="checkbox" value="RU"><b>RU</b> Русский</label><label class="tl-opt"><input type="checkbox" value="TW"><b>TW</b> 中文（台灣）</label><button type="button" class="tl-none">Clear</button></div></details><button type="button" class="ls-layout" aria-pressed="false" title="Two columns: English and the reference languages left, UK right">⇆ 2 col</button></span><button type="button" class="tn-theme">Auto</button></div></nav>
+<nav class="topnav" aria-label="Site"><div class="tn-in"><button type="button" class="tn-burger" aria-label="Menu" aria-expanded="false" aria-controls="tnMenu"><span></span><span></span><span></span></button><div class="tn-menu" id="tnMenu"><a class="tn-home" href="../">&lsaquo; All campaigns</a><span class="tn-camps"><a href="../prequel/" aria-current="page">Prequel</a><a href="../main/">Main campaign</a></span><div class="tn-nav"><a class="tn-step tn-prev" aria-label="Previous">&lsaquo;</a><select class="tn-go" aria-label="Go to mission"><option value="">Overview · all missions</option><optgroup label="Missions"><option value="humanre01">Mission 1 · Homecoming</option><option value="humanre02">Mission 2 · Treachery</option><option value="humanre02interlude">Interlude · Lightbringer</option><option value="humanre03">Mission 3 · Siege</option><option value="humanre04">Mission 4 · Vengeance</option></optgroup><optgroup label="Heroes"><option value="hero-hctl">Landen</option><option value="hero-hctr">Garek</option><option value="hero-hjsm">Ilastar</option></optgroup></select><a class="tn-step tn-next" aria-label="Next">&rsaquo;</a></div><span class="tn-lang"><details class="tn-langs"><summary title="Reference languages shown between English and UK"><span class="tl-sum">EN + UK</span></summary><div class="tl-pop" role="group" aria-label="Reference languages"><p class="tl-note">Always shown: <b>EN</b> English and <b>UK</b> Українська. Add languages to compare:</p><label class="tl-opt"><input type="checkbox" value="CN"><b>CN</b> 中文</label><label class="tl-opt"><input type="checkbox" value="DE"><b>DE</b> Deutsch</label><label class="tl-opt"><input type="checkbox" value="ES"><b>ES</b> Español</label><label class="tl-opt"><input type="checkbox" value="FR"><b>FR</b> Français</label><label class="tl-opt"><input type="checkbox" value="IT"><b>IT</b> Italiano</label><label class="tl-opt"><input type="checkbox" value="KR"><b>KR</b> 한국어</label><label class="tl-opt"><input type="checkbox" value="MX"><b>MX</b> Español (México)</label><label class="tl-opt"><input type="checkbox" value="PL"><b>PL</b> Polski</label><label class="tl-opt"><input type="checkbox" value="PT"><b>PT</b> Português</label><label class="tl-opt"><input type="checkbox" value="RU"><b>RU</b> Русский</label><label class="tl-opt"><input type="checkbox" value="TW"><b>TW</b> 中文（台灣）</label><button type="button" class="tl-none">Clear</button></div></details><button type="button" class="ls-layout" aria-pressed="false" title="Two columns: English and the reference languages left, UK right">⇆ 2 col</button></span><button type="button" class="tn-theme">Auto</button><div class="ed-bar" role="group" aria-label="Translation editor"><input class="ed-nick" id="edNick" type="text" autocomplete="off" spellcheck="false" placeholder="Your name / nickname (required)" aria-label="Your name, saved with every line you edit — required"><span class="ed-count" id="edCount" aria-live="polite"></span><span class="ed-spring"></span><button class="ed-btn" id="edExport" type="button">Export JSON</button><button class="ed-btn" id="edImport" type="button">Import JSON</button><input id="edFile" type="file" accept="application/json,.json" hidden><button class="ed-btn danger" id="edReset" type="button">Reset</button></div></div></div></nav>
+<div class="ed-modal" id="edModal" role="dialog" aria-modal="true" aria-labelledby="edModalT"><div class="ed-card"><h2 id="edModalT">Reset all my changes</h2><p>This deletes <b>every</b> edit and review you made on this site in <b>this browser</b>. Exported files are not affected — export first if you want to keep your work.</p><p>Type <code>RESET</code> to confirm, then wait for the countdown.</p><input id="edConfirm" type="text" autocomplete="off" spellcheck="false" aria-label="Type RESET to confirm"><div class="ed-row"><button class="ed-btn" id="edCancel" type="button">Cancel</button><button class="ed-btn go" id="edGo" type="button" disabled>Reset</button></div></div></div>
 <div class="wrap">
 <section class="view" data-slug="">
 <header><p class="eyebrow">Forsaken Kingdom · Prequel</p><h1>The Last Days of Lordaeron</h1><p class="intro">Every mission of the prequel campaign in story order: the spoken lines scene by scene, and each quest with all of its texts. Pick a mission to start.</p></header>
@@ -3077,15 +3174,22 @@ n
     document.querySelectorAll('.ids').forEach(function(ids){var m=/strings? (\d+)/.exec(ids.textContent);if(!m)return;
       var v=ids.closest('.view'),slug=v&&v.dataset.slug||'',line=ids.closest('.line'),step=ids.closest('.step'),
           msg=step&&step.querySelector(':scope > div > .msg'),got=[],qh=ids.closest('.quest-head');
-      if(qh){var tx=ids.textContent,parts=[[m[1],qh.querySelector('h3')]],dm=/description (\d+)/.exec(tx),
-          rm=/requirements ([\d, ]+)/.exec(tx);                 /* quest head: title, description, each requirement */
-        if(dm)parts.push([dm[1],qh.querySelector('.quest-desc')]);
-        if(rm){var lis=qh.querySelectorAll('.req li');rm[1].split(/,\s*/).forEach(function(n,i){if(lis[i])parts.push([n,lis[i],1])})}
-        parts.forEach(function(pt){var after=pt[1];if(!after)return;
+      if(qh){var tx=ids.textContent,qsub=qh.querySelector('.quest-sub'),qd=qh.querySelector('.quest-desc'),
+          parts=[[m[1],qh.querySelector('h3')]],dm=/description ([\d+, ]+)/.exec(tx),
+          rm=/requirements ([\d, ]+)/.exec(tx);   /* quest head: title, subtitle(s), description body, each requirement */
+        if(dm){var dids=dm[1].split(/[+,\s]+/).filter(Boolean),
+            wcs=qsub?[].slice.call(qsub.querySelectorAll('.wc')):[],
+            subEn=qsub?(qsub.textContent||'').trim():'',bodyEn=qd?(qd.textContent||'').trim():'';
+          dids.forEach(function(did,i){var body=i===dids.length-1;   /* last id = body text; earlier = leading subtitle(s) */
+            parts.push([did,body?qd:(qsub||qd),0,body?bodyEn:((wcs[i]&&(wcs[i].textContent||'').trim())||subEn)])})}
+        if(rm){var lis=qh.querySelectorAll('.req li');rm[1].split(/,\s*/).forEach(function(n,i){if(lis[i])parts.push([n,lis[i],1,(lis[i].textContent||'').trim()])})}
+        var cur=null,curA=null;
+        parts.forEach(function(pt){
           codes.forEach(function(c,i){var t=(ds[i][slug]||{})[pt[0]];if(!t&&c!==MAIN)return;
             var e=document.createElement('div');e.className='tr-line tr-q'+(c===MAIN?' tr-main':' tr-extra');e.lang=c.toLowerCase();
+            e.dataset.sid=pt[0];e.dataset.view=slug;var en=pt[3]!=null?pt[3]:(pt[1]?(pt[1].textContent||'').trim():'');if(en)e.dataset.en=en;
             e.innerHTML=badge(c)+'<div class="tr-text">'+(t?wc(t):'<span class="tr-missing">no '+c+' translation yet</span>')+'</div>';
-            if(pt[2])pt[1].appendChild(e);else{after.after(e);after=e}})});
+            if(pt[2]){pt[1].appendChild(e)}else{var base=(curA===pt[1]&&cur)?cur:pt[1];base.after(e);cur=e;curA=pt[1]}})});
         return}
       codes.forEach(function(c,i){var d=ds[i],t=(d[slug]||{})[m[1]];if(!t&&c!==MAIN)return;got.push([c,t,d])});
       var extras=got.length-1,anchor=null;
@@ -3093,19 +3197,23 @@ n
           txt=t?wc(t):'<span class="tr-missing">no '+c+' translation yet</span>';
         if(line){var nb=line.querySelector('.name'),en=nb?(nb.childNodes[0]&&nb.childNodes[0].nodeType===3?nb.childNodes[0].textContent:nb.textContent).trim():'',
             row=document.createElement('div');row.className='tr-row'+cls;row.lang=c.toLowerCase();
+          row.dataset.sid=m[1];row.dataset.view=slug;var _te=line.querySelector('.text');if(_te)row.dataset.en=(_te.textContent||'').trim();
           if(main)row.style.setProperty('--span',extras+1);
           row.innerHTML=badge(c)+'<div><div class="name tr-who">'+esc((d.names&&d.names[en])||en)+'</div><p class="text tr-text">'+txt+'</p></div>';
           line.appendChild(row);return}
         if(msg){var st=document.createElement('div');st.className='tr-step'+cls;st.lang=c.toLowerCase();
+          st.dataset.sid=m[1];st.dataset.view=slug;if(msg)st.dataset.en=(msg.textContent||'').trim();
           if(main)st.style.setProperty('--span',extras+1);
           st.innerHTML=badge(c)+'<p class="msg tr-text">'+txt+'</p>';step.appendChild(st);return}
         var holder=ids.parentNode,el=anchor||holder.querySelector('.msg,.text')||holder.querySelector('h3');if(!el)return;
         var p=document.createElement('p');p.className='tr-line'+cls;p.lang=c.toLowerCase();
+        p.dataset.sid=m[1];p.dataset.view=slug;if(el)p.dataset.en=(el.textContent||'').trim();
         p.innerHTML='<span class="tl">'+c+'</span>'+txt;el.after(p);anchor=p})});
     var md=ds[codes.length-1];
     document.querySelectorAll('.chip').forEach(function(n){var nm=n.textContent.trim().replace(/\s*\d+$/,''),
       t=md.names&&md.names[nm];if(!t||t===nm)return;var s=document.createElement('span');s.className='tr-name';s.textContent=t;
-      var sm=n.querySelector('small');if(sm)n.insertBefore(s,sm);else n.appendChild(s)})}
+      var sm=n.querySelector('small');if(sm)n.insertBefore(s,sm);else n.appendChild(s)});
+    if(window.__afterTrRender)window.__afterTrRender()}
   function chosen(){return checks.filter(function(x){return x.checked}).map(function(x){return x.value})}
   function apply(save){var codes=chosen();
     if(sum)sum.textContent=['EN'].concat(codes).join(' · ')+' + '+MAIN;
@@ -3118,6 +3226,148 @@ n
   if(none)none.addEventListener('click',function(){checks.forEach(function(x){x.checked=false});apply(true)});
   document.addEventListener('click',function(e){if(box&&box.open&&!box.contains(e.target))box.open=false});
   apply(false);
+})();
+(function(){
+  var body=document.body,KEY=(body.dataset.lsKey||'roa'),MAIN='UK',
+      EDITS=KEY+'-edits',NICK=KEY+'-nick';
+  function load(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var edits=load(EDITS)||{},nick=localStorage.getItem(NICK)||'';
+  // drop junk left by earlier builds: whitespace-only, un-reviewed "edits" that would otherwise hide the draft
+  (function(){var ch=false;for(var k in edits){var r=edits[k];
+    if(r&&(r.uk==null||(''+r.uk).trim()==='')&&!r.reviewed){delete edits[k];ch=true}}if(ch)save(EDITS,edits)})();
+  function keyOf(view,sid){return view+':'+sid}
+  function today(){return new Date().toISOString().slice(0,10)}
+  function txtToStore(el){ // contenteditable DOM -> game text: <br> -> \n, strip other tags
+    var h=el.innerHTML.replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]+>/g,'');
+    var d=document.createElement('div');d.innerHTML=h;return d.textContent.replace(/ /g,' ')}
+  // nearest .ids metadata for a main block: label, trigger var, speaker string id
+  function metaOf(el){
+    var host=el.closest('.line,.step,.quest-head,.req li,.view')||el.parentNode,
+        ids=host&&host.querySelector(':scope > .ids, :scope .ids');
+    if(!ids){var q=el.closest('.quest-head');ids=q&&q.querySelector('.ids')}
+    var t=ids?ids.textContent:'',m={};
+    var sp=/name (\d+)/.exec(t);if(sp)m.speaker_string_id=sp[1];
+    var tg=/^([A-Za-z_]\w*) /.exec(t.trim());if(tg&&/trigger category/.test(t))m.trigger=tg[1];
+    m.label=(t.split(' · ')[0]||'').trim();
+    return m}
+  // ---- per-string editing ----
+  function counts(){var n=0,r=0;for(var k in edits){n++;if(edits[k]&&edits[k].reviewed)r++}return[n,r]}
+  function refreshCount(){var c=document.getElementById('edCount');if(!c)return;var a=counts();
+    c.innerHTML=a[0]?('edited '+a[0]+' · <b>'+a[1]+' reviewed</b>'):'no local changes yet'}
+  // the same string can be shown several times on one page (a line in dialogue AND in a quest flow); they share one
+  // record under view:sid, so editing/reviewing one occurrence is mirrored to the others instantly
+  var widgets={};
+  function syncSiblings(key,src){var a=widgets[key];if(a)a.forEach(function(w){if(w!==src)w.apply()})}
+  function enhance(el){
+    var sid=el.dataset.sid,view=el.dataset.view;if(!sid||!view)return;
+    var tx=el.querySelector('.tr-text');if(!tx||tx.dataset.edReady)return;
+    var missing=tx.querySelector('.tr-missing');
+    var machine=missing?'':txtToStore(tx);              // l10n text = the machine translation = the draft
+    tx.dataset.machine=machine;tx.dataset.edReady='1';
+    var key=keyOf(view,sid),rec=edits[key];
+    // a real human edit = has visible text and differs from the draft; otherwise always show the machine draft
+    var hasEdit=!!(rec&&rec.uk!=null&&(''+rec.uk).trim()!==''&&rec.uk!==machine);
+    tx.innerHTML=esc(hasEdit?rec.uk:machine).replace(/\n/g,'<br>');
+    tx.contentEditable='true';tx.spellcheck=false;tx.classList.add('ed-on');tx.classList.toggle('ed-dirty',hasEdit);
+    // Reviewed pill — next to the speaker name if there is one, else on its own line under the text
+    var pill=document.createElement('button');pill.type='button';pill.className='ed-rev';
+    pill.setAttribute('aria-pressed','false');pill.title='Mark this line reviewed';
+    pill.innerHTML='<span class="ed-box"></span><span class="ed-t">Reviewed</span>';
+    var nameEl=el.querySelector('.tr-who');
+    if(nameEl)nameEl.appendChild(pill);
+    else{var ctl=document.createElement('div');ctl.className='ed-ctl';ctl.appendChild(pill);el.appendChild(ctl)}
+    var reviewed=!!(rec&&rec.reviewed);
+    function setRev(on){reviewed=on;pill.classList.toggle('on',on);pill.setAttribute('aria-pressed',on?'true':'false')}
+    setRev(reviewed);
+    // controller: re-read storage and reflect it here (used to mirror edits made on another occurrence)
+    var ctrl={apply:function(){var r=edits[key];
+      var he=!!(r&&r.uk!=null&&(''+r.uk).trim()!==''&&r.uk!==machine);
+      tx.innerHTML=esc(he?r.uk:machine).replace(/\n/g,'<br>');
+      tx.classList.toggle('ed-dirty',he);setRev(!!(r&&r.reviewed))}};
+    (widgets[key]=widgets[key]||[]).push(ctrl);
+    function write(){
+      var uk=txtToStore(tx);if(uk.trim()==='')uk='';     // a blank box is "no translation", not a whitespace edit
+      var r=edits[key]||{},changed=uk!==machine&&uk!=='';
+      if(!changed&&!reviewed){delete edits[key]}
+      else{r.uk=uk;r.reviewed=reviewed;r.by=(localStorage.getItem(NICK)||'');r.date=today();
+        r.en=el.dataset.en||'';r.machine=machine;var m=metaOf(el);
+        r.string_id=sid;r.view=view;r.label=m.label||'';r.trigger=m.trigger||'';
+        r.speaker_string_id=m.speaker_string_id||'';edits[key]=r}
+      save(EDITS,edits);tx.classList.toggle('ed-dirty',changed);refreshCount();syncSiblings(key,ctrl)}
+    tx.addEventListener('input',write);
+    // emptying the box and leaving it = drop the edit and bring the machine draft back (replaces the revert link)
+    tx.addEventListener('blur',function(){write();if(txtToStore(tx).trim()===''&&machine){
+      tx.innerHTML=esc(machine).replace(/\n/g,'<br>');tx.classList.remove('ed-dirty');syncSiblings(key,ctrl)}});
+    pill.addEventListener('click',function(){setRev(!reviewed);write()})}  // review needs no nickname; export backfills it
+  function esc(t){var e=document.createElement('div');e.textContent=t==null?'':t;return e.innerHTML}
+  function enhanceAll(){widgets={};document.querySelectorAll('.tr-main').forEach(enhance);refreshCount()}
+  window.__afterTrRender=enhanceAll;                     // FK_TR_JS calls this after it (re)builds the blocks
+  // ---- toolbar ----
+  var nickIn=document.getElementById('edNick');
+  if(nickIn){nickIn.value=nick;nickIn.addEventListener('input',function(){localStorage.setItem(NICK,nickIn.value);
+    if(nickIn.value.trim())nickIn.classList.remove('ed-need')})}
+  function haveNick(){return (localStorage.getItem(NICK)||'').trim()}
+  function nickWarn(){var ni=document.getElementById('edNick');if(ni){ni.classList.add('ed-need');ni.scrollIntoView({block:'nearest'});ni.focus()}
+    alert('Enter your name / nickname first.\nIt is saved with every line you review, so we know who did it.')}
+  function stamp(){var d=new Date(),p=function(n){return('0'+n).slice(-2)};
+    return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+'_'+p(d.getHours())+'-'+p(d.getMinutes())+'-'+p(d.getSeconds())}
+  function safeName(s){return (s||'').trim().replace(/[\\/:*?"<>|]+/g,'').replace(/\s+/g,'_')||'anon'}
+  var exp=document.getElementById('edExport');
+  if(exp)exp.addEventListener('click',function(){
+    var who=haveNick();if(!who){nickWarn();return}                   // a nickname is required so every export is attributed
+    var out=[];for(var k in edits){var r=edits[k];if(!r||!r.reviewed)continue;   // only reviewed lines are exported
+      out.push({string_id:r.string_id||k.split(':').pop(),view:r.view||k.split(':')[0],label:r.label||'',
+        trigger:r.trigger||'',speaker_string_id:r.speaker_string_id||'',en:r.en||'',
+        uk:r.uk!=null?r.uk:'',reviewed:true,by:r.by||who,date:r.date||''})}
+    if(!out.length){alert('Nothing is marked “Reviewed” yet.\nEdit the lines, press the Reviewed button on each one you have checked, then export.');return}
+    out.sort(function(a,b){return (a.view+a.string_id<b.view+b.string_id)?-1:1});
+    var doc={meta:{site:KEY,main:MAIN,by:who,exported:new Date().toISOString(),
+      count:out.length,reviewed:out.filter(function(x){return x.reviewed}).length},strings:out};
+    var blob=new Blob([JSON.stringify(doc,null,1)],{type:'application/json'}),
+        a=document.createElement('a');a.href=URL.createObjectURL(blob);
+    a.download=KEY+'-uk-'+safeName(who)+'-'+stamp()+'.json';document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},0)});
+  var impBtn=document.getElementById('edImport'),impFile=document.getElementById('edFile');
+  if(impBtn&&impFile){impBtn.addEventListener('click',function(){impFile.click()});
+    impFile.addEventListener('change',function(){var f=impFile.files[0];if(!f)return;var rd=new FileReader();
+      rd.onload=function(){try{var d=JSON.parse(rd.result),arr=d.strings||d,add=0;
+        arr.forEach(function(r){var view=r.view,sid=r.string_id;if(!view||sid==null)return;
+          edits[keyOf(view,sid)]={uk:r.uk,reviewed:!!r.reviewed,by:r.by||'',date:r.date||'',en:r.en||'',
+            machine:r.uk_machine||r.machine||'',string_id:''+sid,view:view,label:r.label||'',trigger:r.trigger||'',
+            speaker_string_id:r.speaker_string_id||''};add++});
+        save(EDITS,edits);alert('Imported '+add+' lines. They are applied now.');
+        if(window.__afterTrRender)window.__afterTrRender()}
+        catch(e){alert('Could not read this file: '+e.message)}impFile.value=''};rd.readAsText(f)})}
+  // ---- reset with typed phrase + 10s countdown ----
+  var modal=document.getElementById('edModal'),openB=document.getElementById('edReset'),
+      cancel=document.getElementById('edCancel'),go=document.getElementById('edGo'),
+      confirm=document.getElementById('edConfirm'),timer=null,left=0;
+  function closeModal(){if(timer){clearInterval(timer);timer=null}modal.classList.remove('open');
+    confirm.value='';go.disabled=true;go.textContent='Reset'}
+  function tick(){left--;if(left<=0){clearInterval(timer);timer=null;gate()}else{go.textContent='Reset ('+left+')';gate()}}
+  function gate(){go.disabled=!(confirm.value.trim().toUpperCase()==='RESET'&&left<=0)}
+  if(openB)openB.addEventListener('click',function(){modal.classList.add('open');left=10;
+    go.textContent='Reset ('+left+')';go.disabled=true;confirm.value='';confirm.focus();
+    if(timer)clearInterval(timer);timer=setInterval(tick,1000)});
+  if(confirm)confirm.addEventListener('input',gate);
+  if(cancel)cancel.addEventListener('click',closeModal);
+  if(modal)modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
+  if(go)go.addEventListener('click',function(){if(go.disabled)return;
+    edits={};try{localStorage.removeItem(EDITS)}catch(e){}closeModal();
+    if(window.__afterTrRender)window.__afterTrRender();refreshCount()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))closeModal()});
+  enhanceAll();   // in case FK_TR_JS already rendered (cached l10n); otherwise its render calls __afterTrRender
+})();</script>
+<script id="burger-js">(function(){var nav=document.querySelector('.topnav');if(!nav)return;
+  var b=nav.querySelector('.tn-burger');if(!b)return;
+  function close(){nav.classList.remove('open');b.setAttribute('aria-expanded','false')}
+  b.addEventListener('click',function(e){e.stopPropagation();
+    var o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+  document.addEventListener('click',function(e){if(nav.classList.contains('open')&&!nav.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  var go=nav.querySelector('.tn-go');if(go)go.addEventListener('change',close);
+  [].forEach.call(nav.querySelectorAll('.tn-home,.tn-camps a'),function(a){a.addEventListener('click',close)});
 })();</script>
 </body>
 </html>

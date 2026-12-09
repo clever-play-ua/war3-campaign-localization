@@ -1,0 +1,26 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><link rel="stylesheet" href="site.css"></head>
+<body><script src="data.js"></script><script>
+document.body.insertAdjacentHTML("beforeend", topCompact("artifacts") + `
+  <div class="row" style="height:${MH};align-items:stretch">
+    <div class="col" style="width:380px;border-right:1px solid var(--line);padding:18px 20px">
+      <div class="sc gold" style="font-size:17px">Експорт / імпорт (JSON)</div>
+      <div class="panel" style="padding:12px 14px;margin:12px 0"><b>Експортувати все</b><div class="muted" style="font-size:12.5px">Усі рядки для перекладу деінде.</div></div>
+      <div class="panel" style="padding:12px 14px;margin-bottom:10px"><b>Лише нові / неперекладені</b><div class="muted" style="font-size:12.5px">Малий файл для нейромережі — офлайн, без ключа.</div></div>
+      <div class="panel" style="padding:12px 14px;margin-bottom:12px"><b>Імпортувати JSON</b><div class="muted" style="font-size:12.5px">Коди перевіряються на вході.</div></div>
+      <div class="drop">⬇ Перетягніть перекладений JSON</div></div>
+    <div class="col grow scroll" style="padding:18px 22px">
+      <div class="flabel">Структура (коди сховані в плейсхолдери <span class="mono" style="color:var(--orc)">{1}…{/1}</span> — зламати не можна)</div>
+      <div class="jsonbox" style="margin-top:6px"><span class="k">"Amulet_uber"</span>: {
+  <span class="k">"object"</span>: <span class="s">"A01I : Extended Tooltip"</span>,
+  <span class="k">"en"</span>: <span class="s">"<span class="ph">{1}</span>Artifact<span class="ph">{/1}</span>{n}Gives a permanent 150 bonus to hit points."</span>,
+  <span class="k">"tr"</span>: <span class="s">"<span class="ph">{1}</span>Артефакт<span class="ph">{/1}</span>{n}Дає сталий бонус +150 до здоров'я."</span>,
+  <span class="k">"hash"</span>: <span class="s">"a4f9…"</span>
+}</div>
+      <div class="flabel" style="margin-top:16px">Перевірка на імпорті</div>
+      <div class="valid ok" style="margin-top:6px">✔ Amulet_uber: плейсхолдери й теги збігаються з оригіналом</div>
+      <div class="valid err" style="margin-top:8px">✘ Khadgar_uber: у перекладі бракує <span class="mono">{/1}</span> — рядок не імпортовано</div>
+      <div class="panel" style="margin-top:16px;padding:12px 14px;font-size:13.5px"><b>Гомер бачить лише текст.</b>
+        <span class="muted">Кольори, <span class="mono">{n}</span> та лицеві теги захищені плейсхолдерами. У застосунку — ще й живе превью «як у грі».</span></div>
+    </div></div>`);
+label(13, "JSON: захищена структура з плейсхолдерами, валідація на імпорті");
+</script></body></html>
