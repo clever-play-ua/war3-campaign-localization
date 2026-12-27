@@ -1,39 +1,299 @@
 {
  "map": "UndeadRE02_02",
  "locale": "ukUA",
- "note": "Machine UK draft for the site editor (EN->UK), game codes/tags preserved. Proofread via the in-page editor.",
+ "note": "RU-based re-translation checked against EN and the warcraft-in-ua dictionary, 2026-12-26; under review",
  "strings": {
+  "3": {
+   "en": "Act Two - Tirisfal Glades",
+   "uk": "Акт 2. Тірісфальське перелісся"
+  },
+  "4": {
+   "en": "Blizzard Entertainment",
+   "uk": "Blizzard Entertainment"
+  },
+  "6": {
+   "en": "Force 1",
+   "uk": "Сторона 1"
+  },
+  "347": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "349": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "351": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "352": {
+   "en": "Citizen",
+   "uk": "Мешканець"
+  },
+  "354": {
+   "en": "Hire Citizen",
+   "uk": "Найняти мешканця"
+  },
+  "355": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "358": {
+   "en": "Hire Citizen",
+   "uk": "Найняти мешканця"
+  },
+  "359": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "369": {
+   "en": "Burns nearby enemy units for <APeI,DataA1> points of damage per second.",
+   "uk": "Обпікає ближні ворожі війська, завдаючи <APeI,DataA1> шкоди за секунду."
+  },
+  "711": {
+   "en": "Possessed",
+   "uk": "Одержимість"
+  },
+  "738": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "739": {
+   "en": "Scarlet Crusade",
+   "uk": "Багряний орден"
+  },
+  "740": {
+   "en": "The Player",
+   "uk": "Гравець"
+  },
+  "741": {
+   "en": "Undead Scourge",
+   "uk": "Скара Невмерлих"
+  },
+  "742": {
+   "en": "Forsaken",
+   "uk": "Відречені"
+  },
+  "744": {
+   "en": "Forsaken Village",
+   "uk": "Селище Відречених"
+  },
+  "745": {
+   "en": "Argent Dawn",
+   "uk": "Сріблястий Світанок"
+  },
+  "746": {
+   "en": "Force 2",
+   "uk": "Сторона 2"
+  },
+  "747": {
+   "en": "Force 3",
+   "uk": "Сторона 3"
+  },
+  "808": {
+   "en": "Darkhound Biter",
+   "uk": "Темний гончак-кусака"
+  },
+  "829": {
+   "en": "Blackrock Raiders",
+   "uk": "Нападники з клану Чорного Каменю"
+  },
+  "830": {
+   "en": "Force 4",
+   "uk": "Сторона 4"
+  },
+  "831": {
+   "en": "Deathknell",
+   "uk": "Похоронний Дзвін"
+  },
+  "834": {
+   "en": "Murloc Fisherman",
+   "uk": "Мурлок-рибалка"
+  },
+  "835": {
+   "en": "Rululmmrllur",
+   "uk": "Рулулммрллур"
+  },
+  "836": {
+   "en": "Clue",
+   "uk": "Зачіпка"
+  },
+  "857": {
+   "en": "Brings back to life the corpse of a  friendly nearby unit.  Cannot bring back other Diviners.",
+   "uk": "Повертає до життя тіло дружньої одиниці поблизу. Інших провидців воскресити не може."
+  },
+  "893": {
+   "en": "Farmer",
+   "uk": "Фермер"
+  },
+  "895": {
+   "en": "Train Farmer",
+   "uk": "Тренувати фермера"
+  },
+  "896": {
+   "en": "Forsaken farm owner. Can harvest gold and lumber, build structures and Repair. |n|n|cffffcc00Attacks land units and trees.|r",
+   "uk": "Фермер-Відречений. Може збирати золото та деревину, будувати споруди та їх ремонтувати. |n|n|cffffcc00Атакує наземні війська та дерева.|r"
+  },
+  "905": {
+   "en": "Ogre Hut",
+   "uk": "Оґрська хижа"
+  },
+  "906": {
+   "en": "Ogre Hut",
+   "uk": "Оґрська хижа"
+  },
+  "957": {
+   "en": "Dummy",
+   "uk": "Манекен"
+  },
+  "987": {
+   "en": "Great Death Revenant",
+   "uk": "Великий ревенант смерті"
+  },
+  "988": {
+   "en": "Essence of Fear",
+   "uk": "Есенція Страху"
+  },
+  "1019": {
+   "en": "Dummy",
+   "uk": "Манекен"
+  },
+  "1034": {
+   "en": "Murloc Cliffrunner",
+   "uk": "Мурлок-скелебіг"
+  },
+  "1035": {
+   "en": "Murloc Blood-Gill",
+   "uk": "Кривавозябрий мурлок"
+  },
+  "1036": {
+   "en": "Murloc Tidewarrior",
+   "uk": "Мурлок-воїн припливу"
+  },
+  "1037": {
+   "en": "Murloc Snarecaster",
+   "uk": "Мурлок-сітколов"
+  },
+  "1038": {
+   "en": "Murloc Marauder",
+   "uk": "Мурлок-мародер"
+  },
+  "1039": {
+   "en": "Murloc Shadowcaster",
+   "uk": "Мурлок-темночар"
+  },
+  "1042": {
+   "en": "Ghost",
+   "uk": "Привид"
+  },
+  "1044": {
+   "en": "Garren's Homestead",
+   "uk": "Садиба Ґаррена"
+  },
+  "1047": {
+   "en": "Tirisfal Wolf",
+   "uk": "Тірісфальський вовк"
+  },
+  "1048": {
+   "en": "Giant Tirisfal Wolf",
+   "uk": "Велетенський тірісфальський вовк"
+  },
+  "1049": {
+   "en": "Dire Tirisfal Wolf",
+   "uk": "Лютий тірісфальський вовк"
+  },
+  "1050": {
+   "en": "Shard of Courage",
+   "uk": "Уламок відваги"
+  },
+  "1059": {
+   "en": "Vampire Bat Matriarch",
+   "uk": "Матріарх кажанів-вампірів"
+  },
+  "1060": {
+   "en": "Longfang",
+   "uk": "Довгоікл"
+  },
+  "1063": {
+   "en": "Old Whitehair",
+   "uk": "Старий Білошерст"
+  },
+  "1064": {
+   "en": "Vampire Bat",
+   "uk": "Кажан-вампір"
+  },
+  "1065": {
+   "en": "Magistrate Sevren",
+   "uk": "Мировий суддя Севрен"
+  },
+  "1067": {
+   "en": "Rooz the Crafty",
+   "uk": "Руз Умілець"
+  },
+  "1074": {
+   "en": "This unit has been shredded; its armor is temporarily reduced.",
+   "uk": "Броню цієї одиниці пробито й тимчасово зменшено."
+  },
+  "1171": {
+   "en": "Goblin Shredder MkIV",
+   "uk": "Ґоблінський дробитель мод. IV"
+  },
+  "1172": {
+   "en": "Shredderizer 9000",
+   "uk": "Дробитель 9000"
+  },
+  "1173": {
+   "en": "Dummy",
+   "uk": "Манекен"
+  },
+  "1175": {
+   "en": "Dummy",
+   "uk": "Манекен"
+  },
+  "1177": {
+   "en": "Sedrick Calston",
+   "uk": "Седрік Калстон"
+  },
+  "1181": {
+   "en": "Saloman",
+   "uk": "Саломан"
+  },
+  "1206": {
+   "en": "|cff32cd32HINT|r - There are no clues beyond this point.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Далі зачіпок немає."
+  },
   "1314": {
    "en": "That smoke is coming from Brill! It must be the Scarlet Crusade!",
-   "uk": "Той дим іде з Брілла! Це напевно Багряний хрестовий похід!"
+   "uk": "Над Бриллем дим! Певно, це Багряний орден!"
   },
   "1315": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1316": {
    "en": "Then we have no time to spare. Let's move!",
-   "uk": "Тоді не можна гаяти часу. Рушаймо!"
+   "uk": "Тоді не гаймо часу. Вперед!"
   },
   "1317": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1318": {
    "en": "The Argent Dawn sent you here alone?",
-   "uk": "Срібний Світанок послав тебе сюди самого?"
+   "uk": "Сріблястий Світанок послав тебе сюди самого?"
   },
   "1321": {
    "en": "Stay back! You profane the Light with your every action!",
-   "uk": "Назад! Ви оскверняєте Світло кожним своїм учинком!"
+   "uk": "Назад! Кожен ваш учинок ганьбить Світло!"
   },
   "1322": {
    "en": "He's Forsaken! Quickly, we have to help him!",
-   "uk": "Він із Відрекнутих! Швидше, ми мусимо йому допомогти!"
+   "uk": "Він Відречений! Швидше, треба йому допомогти!"
   },
   "1323": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1326": {
    "en": "Leonid",
@@ -41,119 +301,123 @@
   },
   "1329": {
    "en": "It seems we’re too late. We should search for survivors.",
-   "uk": "Схоже, ми запізнилися. Нам слід пошукати вцілілих."
+   "uk": "Схоже, ми запізнилися. Пошукаймо вцілілих."
   },
   "1330": {
    "en": "The village was ransacked. Almost as if it were raided for supplies.",
-   "uk": "Село сплюндрували. Майже так, ніби його пограбували заради припасів."
+   "uk": "Село розграбовано. Ніби нападники шукали припаси."
   },
   "1333": {
    "en": "Wolf tracks. If we follow them, they'll lead us back to the orcs.",
-   "uk": "Вовчі сліди. Якщо підемо за ними, вони приведуть нас до орків."
+   "uk": "Вовчі сліди. Вони приведуть нас до орків."
   },
   "1334": {
    "en": "It might be a good idea to root them out. They're not the Crusade, but they can still pose a threat.",
-   "uk": "Можливо, варто їх викорінити. Вони не Хрестовий похід, але все одно можуть становити загрозу."
+   "uk": "Непогано б їх викурити. Це не Багряний орден, але все одно загроза."
   },
   "1335": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1336": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1340": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1341": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1342": {
    "en": "Leonid, you are a knight of the Argent Dawn, but not a paladin?",
-   "uk": "Леоніде, ти лицар Срібного Світанку, але не паладин?"
+   "uk": "Леоніде, ти лицар Сріблястого Світанку, але не паладин?"
   },
   "1346": {
    "en": "Justice, compassion, holiness, protection. Yet the Crusade seems to value only retribution.",
-   "uk": "Справедливість, співчуття, святість, захист. Та Хрестовий похід, здається, цінує лише відплату."
+   "uk": "Справедливість, співчуття, святість, захист... А Орден, здається, цінує лише відплату."
   },
   "1351": {
    "en": "How did you come to join the Argent Dawn, and not the Forsaken?",
-   "uk": "Як сталося, що ти приєднався до Срібного Світанку, а не до Відрекнутих?"
+   "uk": "Чому ти приєднався до Сріблястого Світанку, а не до Відречених?"
   },
   "1354": {
    "en": "You're a delusional fool. Better to accept what you are than to cling to what you used to be.",
-   "uk": "Ти самообманутий дурень. Краще прийняти те, ким ти є, ніж чіплятися за те, ким ти був."
+   "uk": "Ти дурень, що живе ілюзіями. Краще прийняти себе таким, як є, ніж чіплятися за те, ким був колись."
   },
   "1356": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1360": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1364": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1367": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
+  },
+  "1394": {
+   "en": "Executor Arren",
+   "uk": "Екзекутор Аррен"
   },
   "1395": {
    "en": "The recent fighting has given rise to a death revenant in the town's graveyard.  It could pose a threat if we don't deal with it soon.",
-   "uk": "Нещодавні бої породили ревенанта смерті на цвинтарі містечка. Він може стати загрозою, якщо ми скоро з ним не впораємося."
+   "uk": "Після недавніх боїв на міському цвинтарі з'явився ревенант смерті. Якщо швидко з ним не покінчити, буде лихо."
   },
   "1396": {
    "en": "Executor Arren",
-   "uk": "Виконавець Аррен"
+   "uk": "Екзекутор Аррен"
   },
   "1397": {
    "en": "Glad you're here, Captain Bandarion. We have a situation on our hands.",
-   "uk": "Радий, що ти тут, Капітане Бандаріоне. У нас тут клопіт."
+   "uk": "Добре, що ви тут, капітане Бандаріоне. У нас халепа."
   },
   "1398": {
    "en": "Executor Arren",
-   "uk": "Виконавець Аррен"
+   "uk": "Екзекутор Аррен"
   },
   "1403": {
    "en": "Captain Bandarion, we are in need of your assistance.",
-   "uk": "Капітане Бандаріоне, нам потрібна твоя допомога."
+   "uk": "Капітане Бандаріоне, нам потрібна ваша допомога."
   },
   "1404": {
    "en": "Magistrate Sevren",
-   "uk": "Магістрат Севрен"
+   "uk": "Мировий суддя Севрен"
   },
   "1406": {
    "en": "Repairs have been halted because a group of goblins raided our stockpile of lumber. Can you reclaim it for us?",
-   "uk": "Ремонт спинився, бо гурт ґоблінів розграбував наш запас деревини. Можеш повернути її нам?"
+   "uk": "Відбудова стала: зграя ґоблінів розграбувала наш склад деревини. Чи не могли б ви повернути її?"
   },
   "1407": {
    "en": "Magistrate Sevren",
-   "uk": "Магістрат Севрен"
+   "uk": "Мировий суддя Севрен"
   },
   "1414": {
    "en": "Of course. Leave it to us, Sevren.",
-   "uk": "Звісно. Полиш це на нас, Севрене."
+   "uk": "Звісно. Лиши це нам, Севрене."
   },
   "1415": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1417": {
    "en": "With the revenant gone, we can focus on repairing the damage from the attack. Deathknell thanks you yet again.",
-   "uk": "Коли ревенанта не стало, ми можемо зосередитися на ремонті після нападу. Смертний Дзвін знову дякує тобі."
+   "uk": "Ревенанта більше немає, і ми можемо спокійно відбудовуватися після нападу. Похоронний Дзвін знову вам дякує."
   },
   "1418": {
    "en": "Executor Arren",
-   "uk": "Виконавець Аррен"
+   "uk": "Екзекутор Аррен"
   },
   "1420": {
    "en": "Ah, Captain Bandarion! Perhaps you can help me with this predicament.",
-   "uk": "А, Капітане Бандаріоне! Можливо, ти допоможеш мені з цією халепою."
+   "uk": "О, капітане Бандаріоне! Може, ви допоможете мені з цією заковикою."
   },
   "1421": {
    "en": "Sedrick Calston",
@@ -161,7 +425,7 @@
   },
   "1423": {
    "en": "The only predicament is you haven't yet arrested this murderer!",
-   "uk": "Єдина халепа — це те, що ти досі не заарештував цього вбивцю!"
+   "uk": "Яка ще заковика? Давно час заарештувати цього вбивцю!"
   },
   "1424": {
    "en": "Olson",
@@ -169,7 +433,7 @@
   },
   "1426": {
    "en": "Me?! He was clearly poisoned! That makes you the prime suspect!",
-   "uk": "Мене?! Його ж явно отруїли! А отже, головний підозрюваний — ти!"
+   "uk": "Мене?! Та його ж явно отруїли! Отже, головний підозрюваний — ти!"
   },
   "1427": {
    "en": "Andre",
@@ -181,11 +445,11 @@
   },
   "1430": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1432": {
    "en": "Someone used the Scarlet Crusade's attack to cover up a murder. Poor Saloman here was found dead, but he was nowhere near the battle.",
-   "uk": "Хтось скористався нападом Багряного хрестового походу, щоб приховати вбивство. Сердегу Саломана знайшли мертвим, та він і близько не був до бою."
+   "uk": "Хтось скористався нападом Багряного ордену, щоб приховати вбивство. Бідолаху Саломана знайшли мертвим, хоча він і близько не був до бою."
   },
   "1433": {
    "en": "Sedrick Calston",
@@ -193,7 +457,7 @@
   },
   "1438": {
    "en": "These two were the only villagers unaccounted for during the fray. Olson, the town alchemist, and Andre, the town huntsman.",
-   "uk": "Лише цих двох селян не могли знайти під час сутички. Олсон, сільський алхімік, і Андре, сільський мисливець."
+   "uk": "Під час сутички не бачили лише цих двох. Це Олсон, місцевий алхімік, і Андре, місцевий мисливець."
   },
   "1439": {
    "en": "Sedrick Calston",
@@ -201,7 +465,7 @@
   },
   "1441": {
    "en": "Can you please investigate this matter for me? I have my hands full trying to get the town in order.",
-   "uk": "Можеш, будь ласка, розслідувати цю справу за мене? У мене повно клопотів, щоб дати лад містечку."
+   "uk": "Чи не могли б ви розслідувати цю справу? У мене клопоту по вуха: треба дати лад містечку."
   },
   "1442": {
    "en": "Sedrick Calston",
@@ -209,163 +473,171 @@
   },
   "1446": {
    "en": "I'm not much of an investigator, Sedrick. But I'll do what I can.",
-   "uk": "З мене кепський слідчий, Седріку. Та я зроблю, що зможу."
+   "uk": "З мене кепський слідчий, Седріку. Та зроблю, що зможу."
   },
   "1447": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
+  },
+  "1450": {
+   "en": "Chest of Gold",
+   "uk": "Скриня золота"
+  },
+  "1461": {
+   "en": "This unit is bound in a repair beam; it will recover health over time.",
+   "uk": "Ця одиниця під ремонтним променем; вона відновлюватиме здоров'я з часом."
   },
   "1477": {
    "en": "Are you all right, friend? I'm Garek Bandarion, captain of--",
-   "uk": "Ти цілий, друже? Я Гарек Бандаріон, капітан--"
+   "uk": "Ти цілий, друже? Я Ґарек Бандаріон, капітан—"
   },
   "1478": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1480": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Anya?! What are you doing?! He's Forsaken! One of us![/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Аню?! Що ти робиш?! Він із Відрекнутих! Один із нас![/\"Surprised\"]"
+   "uk": "Анія?! Що ти робиш?! Він Відречений! Один із нас!"
   },
   "1481": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1485": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]No. He could have been one of us. Instead he chose to walk away.[/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ні. Він міг би бути одним із нас. Натомість він обрав піти геть.[/\"Angry\"]"
+   "uk": "Ні. Він міг бути одним із нас. Але вирішив піти."
   },
   "1486": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1520": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1523": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "1524": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1534": {
    "en": "Like us, he was freed from the Scourge. And then he left the Dark Lady's side to join these paladins.",
-   "uk": "Як і нас, його звільнили від Погані. А потім він покинув Темну Пані, щоб пристати до цих паладинів."
+   "uk": "Як і ми, він звільнився від Скари. А тоді покинув Темну Пані й пристав до цих паладинів."
   },
   "1535": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1540": {
    "en": "I'm surprised they didn't slay you the moment you approached them.",
-   "uk": "Дивуюся, що вони не вбили тебе тієї ж миті, щойно ти до них наблизився."
+   "uk": "Дивно, що вони не вбили тебе, щойно побачили."
   },
   "1541": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1550": {
    "en": "You wear a different tabard, but it's cut from the same cloth.",
-   "uk": "Ти носиш інший табард, але він скроєний з того самого полотна."
+   "uk": "Накидка інша, а сукно те саме."
   },
   "1551": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1556": {
    "en": "Enough.  While we argue, the Scarlet Crusade continues to raze Tirisfal.",
-   "uk": "Досить. Поки ми сперечаємося, Багряний хрестовий похід і далі плюндрує Тирисфаль."
+   "uk": "Досить. Поки ми сперечаємося, Багряний орден плюндрує Тірісфаль."
   },
   "1557": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1565": {
    "en": "We need to act swiftly if we are to save the other villages.",
-   "uk": "Нам треба діяти швидко, якщо ми хочемо врятувати інші села."
+   "uk": "Якщо хочемо врятувати решту сіл, треба діяти швидко."
   },
   "1566": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1574": {
    "en": "Lordaeron must be purged of this undead filth!",
-   "uk": "Лордерон має бути очищений від цього нежитєвого бруду!"
+   "uk": "Лордерон треба очистити від цієї невмерлої скверни!"
   },
   "1575": {
    "en": "Sally Whitemane",
-   "uk": "Саллі Вайтмейн"
+   "uk": "Саллі Білогрива"
   },
   "1577": {
    "en": "That lunatic!  We have to stop her!",
-   "uk": "Ця божевільна! Ми мусимо її спинити!"
+   "uk": "От божевільна! Її треба спинити!"
   },
   "1578": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1579": {
    "en": "Murlocs. Always in need of culling.",
-   "uk": "Мурлоки. Їх завжди треба проріджувати."
+   "uk": "Мурлоки. Вічно їх треба проріджувати."
   },
   "1580": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1581": {
    "en": "Revenants are a dreadful foe, even for the undead.",
-   "uk": "Ревенанти — страшний ворог, навіть для нежиті."
+   "uk": "Ревенанти — страшні вороги. Навіть для невмерлих."
   },
   "1582": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1587": {
    "en": "Big mistake, pal!",
-   "uk": "Велика помилка, друзяко!"
+   "uk": "Оце ти дарма, друзяко!"
   },
   "1588": {
    "en": "Rooz the Crafty",
-   "uk": "Рооз Хитрий"
+   "uk": "Руз Умілець"
   },
   "1589": {
    "en": "More goblins in Tirisfal. I wonder what they're up to.",
-   "uk": "Ще ґобліни в Тирисфалі. Цікаво, що вони замислили."
+   "uk": "Знову ґобліни в Тірісфалі. Цікаво, що вони затіяли."
   },
   "1590": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1591": {
    "en": "We've seen enough violence today. We can get Brill the lumber it needs from elsewhere.",
-   "uk": "Ми вже досить насилля набачилися сьогодні. Деревину для Брілла можна дістати деінде."
+   "uk": "Досить на сьогодні крові. Деревину для Брилля можна дістати деінде."
   },
   "1592": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1594": {
    "en": "I take it you did not retrieve the lumber.  I suppose I will have to ask Bernd for more of it.",
-   "uk": "Як я розумію, деревину ти не повернув. Мабуть, доведеться попросити ще в Бернда."
+   "uk": "Бачу, деревину повернути не вдалося. Що ж, доведеться знову просити в Бернда."
   },
   "1595": {
    "en": "Magistrate Sevren",
-   "uk": "Магістрат Севрен"
+   "uk": "Мировий суддя Севрен"
   },
   "1597": {
    "en": "You have my gratitude. Now we can continue rebuilding Brill.",
-   "uk": "Маєш мою вдячність. Тепер ми можемо продовжити відбудову Брілла."
+   "uk": "Щиро дякую. Тепер ми зможемо відбудовувати Брилль далі."
   },
   "1598": {
    "en": "Magistrate Sevren",
-   "uk": "Магістрат Севрен"
+   "uk": "Мировий суддя Севрен"
   },
   "1601": {
    "en": "Speak to me once you've completed your investigation and have determined who did the deed.",
-   "uk": "Поговори зі мною, коли завершиш розслідування й визначиш, хто це скоїв."
+   "uk": "Поверніться до мене, коли завершите розслідування й з'ясуєте, чиїх це рук справа."
   },
   "1602": {
    "en": "Sedrick Calston",
@@ -373,7 +645,7 @@
   },
   "1605": {
    "en": "Well, Captain Bandarion?  What have you found?",
-   "uk": "Ну що, Капітане Бандаріоне? Що ти з'ясував?"
+   "uk": "Ну що, капітане Бандаріоне? Що ви з'ясували?"
   },
   "1606": {
    "en": "Sedrick Calston",
@@ -381,23 +653,23 @@
   },
   "1608": {
    "en": "It was both of them.  Olson poisoned Saloman's ale to get out of paying his debt.  Andre wanted revenge for being robbed of his pelts.",
-   "uk": "Це були вони обидва. Олсон отруїв Саломанів ель, щоб не сплачувати борг. Андре прагнув помсти за вкрадені шкури."
+   "uk": "Убивці — обидва. Олсон отруїв Саломанові ель, щоб не віддавати борг. А Андре мстився за вкрадені шкури."
   },
   "1609": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1611": {
    "en": "They both did the deed.  The Scarlet Crusade's attack was serendipity... and the perfect cover up.",
-   "uk": "Вони обидва це скоїли. Напад Багряного хрестового походу був щасливою нагодою... і ідеальним прикриттям."
+   "uk": "Вони обидва винні. Напад Багряного ордену стався просто вчасно... і став ідеальним прикриттям."
   },
   "1612": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1614": {
    "en": "I had no choice!  My debt would have ruined me!",
-   "uk": "Я не мав вибору! Борг мене б занапастив!"
+   "uk": "Я не мав вибору! Цей борг мене б розорив!"
   },
   "1615": {
    "en": "Olson",
@@ -405,7 +677,7 @@
   },
   "1617": {
    "en": "That thief got what was coming to him!",
-   "uk": "Цей злодій дістав по заслузі!"
+   "uk": "Той злодій дістав по заслузі!"
   },
   "1618": {
    "en": "Andre",
@@ -413,7 +685,7 @@
   },
   "1620": {
    "en": "Listen to yourselves!  You're both under arrest!  Come with me at once.",
-   "uk": "Та ви себе чуєте?! Ви обидва заарештовані! Негайно ходімо зі мною."
+   "uk": "Та ви себе чуєте?! Обидва заарештовані! Негайно ходімо зі мною."
   },
   "1621": {
    "en": "Sedrick Calston",
@@ -421,15 +693,15 @@
   },
   "1623": {
    "en": "It was Andre.  This was the work of a marksman with a vendetta.",
-   "uk": "Це був Андре. Це робота стрільця, що мав вендету."
+   "uk": "Це Андре. Так убити міг лише влучний стрілець, який прагнув помсти."
   },
   "1624": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1626": {
    "en": "Hmm.  That doesn't explain the frothing around Saloman's mouth... but I suppose you're the expert.",
-   "uk": "Гм. Це не пояснює піни довкола рота Саломана... та, гадаю, тобі видніше."
+   "uk": "Гм. Це не пояснює, звідки в Саломана піна на губах... Та вам, мабуть, видніше."
   },
   "1627": {
    "en": "Sedrick Calston",
@@ -437,7 +709,7 @@
   },
   "1629": {
    "en": "What?! This is outrageous! I'm innocent!",
-   "uk": "Що?! Це обурливо! Я невинний!"
+   "uk": "Що?! Це обурливо! Я не винен!"
   },
   "1630": {
    "en": "Andre",
@@ -445,7 +717,7 @@
   },
   "1632": {
    "en": "Deny it all you want! The case is closed!",
-   "uk": "Заперечуй, скільки хочеш! Справу закрито!"
+   "uk": "Заперечуй скільки хочеш! Справу закрито!"
   },
   "1633": {
    "en": "Olson",
@@ -461,15 +733,15 @@
   },
   "1638": {
    "en": "It was Olson. This was the work of an alchemist with access to deadly potions.",
-   "uk": "Це був Олсон. Це робота алхіміка, що мав доступ до смертельних зілль."
+   "uk": "Це Олсон. Так убити міг лише алхімік, який має доступ до смертельного зілля."
   },
   "1639": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1641": {
    "en": "Hmm. That doesn't explain the wound in Saloman's back... but I suppose you're the expert.",
-   "uk": "Гм. Це не пояснює рану на спині Саломана... та, гадаю, тобі видніше."
+   "uk": "Гм. Це не пояснює, звідки в Саломана рана на спині... Та вам, мабуть, видніше."
   },
   "1642": {
    "en": "Sedrick Calston",
@@ -477,7 +749,7 @@
   },
   "1644": {
    "en": "What? No! It wasn't me!",
-   "uk": "Що? Ні! Це був не я!"
+   "uk": "Що? Ні! Це не я!"
   },
   "1645": {
    "en": "Olson",
@@ -485,7 +757,7 @@
   },
   "1647": {
    "en": "Of course it was!  We've known it all along!",
-   "uk": "Звісно ж ти! Ми весь час це знали!"
+   "uk": "Звісно ж ти! Ми від початку це знали!"
   },
   "1648": {
    "en": "Andre",
@@ -501,7 +773,7 @@
   },
   "1653": {
    "en": "What a dreadful affair.  Thank you for helping me sort it out, Captain Bandarion.",
-   "uk": "Яка жахлива справа. Дякую, що допоміг мені дати їй лад, Капітане Бандаріоне."
+   "uk": "Який жах. Дякую, що допомогли розібратися, капітане Бандаріоне."
   },
   "1654": {
    "en": "Sedrick Calston",
@@ -509,71 +781,71 @@
   },
   "1656": {
    "en": "Oh, uh, hey!  Are you from... what's that town's name, again?",
-   "uk": "О, е-е, агов! Ви з... як там зветься те містечко?"
+   "uk": "О, е-е... гей! А ви з... як там те містечко зветься?"
   },
   "1657": {
    "en": "Rooz the Crafty",
-   "uk": "Рооз Хитрий"
+   "uk": "Руз Умілець"
   },
   "1658": {
    "en": "Brill. And yes, we are. Give back the lumber, and no one gets hurt.",
-   "uk": "Брілл. І так, ми звідти. Віддай деревину — і ніхто не постраждає."
+   "uk": "Брилль. Так, ми звідти. Віддай деревину, і ніхто не постраждає."
   },
   "1659": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1665": {
    "en": "Afraid I can't do that, boss.  We need it in order to finish our little zeppelin here.",
-   "uk": "Боюся, не вийде, босе. Вона потрібна нам, щоб добудувати оцей наш цепелінчик."
+   "uk": "Боюся, не вийде, шефе. Нам треба добудувати оцей цепелінчик."
   },
   "1666": {
    "en": "Rooz the Crafty",
-   "uk": "Рооз Хитрий"
+   "uk": "Руз Умілець"
   },
   "1668": {
    "en": "But... you look the other way, and maybe you'll find some gold on the ground.  You get what I mean?",
-   "uk": "Але... заплющиш очі — і, може, знайдеш трохи золота на землі. Второпав, про що я?"
+   "uk": "Але... якщо ви відвернетеся, то, може, знайдете на землі трохи золота. Розумієте, про що я?"
   },
   "1669": {
    "en": "Rooz the Crafty",
-   "uk": "Рооз Хитрий"
+   "uk": "Руз Умілець"
   },
   "1670": {
    "en": "Your bribes mean nothing to us.  The people of Brill need that lumber to rebuild their homes.",
-   "uk": "Твої хабарі для нас нічого не варті. Людям Брілла потрібна ця деревина, щоб відбудувати домівки."
+   "uk": "Твої хабарі нам ні до чого. Жителям Брилля потрібна ця деревина, щоб відбудувати домівки."
   },
   "1671": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1675": {
    "en": "Homes?  You're a bunch of walking corpses!  Dig a hole and jump in it!",
-   "uk": "Домівки? Та ви купка ходячих трупів! Викопайте яму та й залізьте в неї!"
+   "uk": "Домівки? Та ви ж ходячі трупи! Викопайте собі яму та й лізьте туди!"
   },
   "1676": {
    "en": "Rooz the Crafty",
-   "uk": "Рооз Хитрий"
+   "uk": "Руз Умілець"
   },
   "1677": {
    "en": "Well, Garek?  Do we take their gold, or take their lives?",
-   "uk": "Ну що, Гареку? Візьмемо їхнє золото чи їхні життя?"
+   "uk": "Ну що, Ґареку? Візьмемо їхнє золото чи їхні життя?"
   },
   "1678": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1686": {
    "en": "You will not claim my life, heathens!  When I return, I will see you engulfed in flames!",
-   "uk": "Ви не заберете мого життя, погани! Коли я повернуся, я побачу вас охопленими полум'ям!"
+   "uk": "Моє життя ви не заберете, язичники! Я ще повернуся, і ви згорите в полум'ї!"
   },
   "1687": {
    "en": "Sally Whitemane",
-   "uk": "Саллі Вайтмейн"
+   "uk": "Саллі Білогрива"
   },
   "1743": {
    "en": "I'm sure the Argent Dawn will be much obliged.  Let's not keep them waiting.",
-   "uk": "Певна, Срібний Світанок буде дуже вдячний. Не змушуймо їх чекати."
+   "uk": "Певен, Сріблястий Світанок буде вам дуже вдячний. Не змушуймо їх чекати."
   },
   "1744": {
    "en": "Leonid",
@@ -589,7 +861,7 @@
   },
   "1753": {
    "en": "My name is Leonid Barthalomew, knight of the Argent Dawn.",
-   "uk": "Мене звати Леонід Бартоломью, лицар Срібного Світанку."
+   "uk": "Мене звати Леонід Бартоломей, я лицар Сріблястого Світанку."
   },
   "1754": {
    "en": "Leonid",
@@ -597,7 +869,7 @@
   },
   "1759": {
    "en": "The Scarlet Crusade and the Argent Dawn are nothing alike.  Despite my... condition, the Argent Dawn welcomed me with open arms.",
-   "uk": "Багряний хрестовий похід і Срібний Світанок — зовсім не схожі. Попри мій... стан, Срібний Світанок прийняв мене з розкритими обіймами."
+   "uk": "Багряний орден і Сріблястий Світанок зовсім не схожі. Попри мій... стан, Світанок прийняв мене з відкритими обіймами."
   },
   "1760": {
    "en": "Leonid",
@@ -605,7 +877,7 @@
   },
   "1765": {
    "en": "While the Scarlet zealots tarnish the legacy of the Silver Hand, we seek to uphold it.",
-   "uk": "Доки Багряні фанатики паплюжать спадок Срібної Руки, ми прагнемо його берегти."
+   "uk": "Поки багряні фанатики плямують спадок Срібної Десниці, ми намагаємося його зберегти."
   },
   "1766": {
    "en": "Leonid",
@@ -613,7 +885,7 @@
   },
   "1773": {
    "en": "I swear by the Light to aid you in your fight against the Crusade.",
-   "uk": "Присягаюся Світлом допомагати вам у боротьбі проти Хрестового походу."
+   "uk": "Клянуся Світлом, я допоможу вам у боротьбі проти Багряного ордену."
   },
   "1774": {
    "en": "Leonid",
@@ -621,15 +893,15 @@
   },
   "1775": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]To hell with your Light. You'll help us or I'll end you myself.[/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]До біса твоє Світло. Ти допоможеш нам — або я сама тебе прикінчу.[/\"Angry\"]"
+   "uk": "До біса твоє Світло. Допоможеш нам — або я сама тебе прикінчу."
   },
   "1776": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1781": {
    "en": "My orders were to monitor the Scarlet Crusade and remain unseen. But I could not stand idle as they torched these villages.",
-   "uk": "Мені наказали стежити за Багряним хрестовим походом і лишатися непоміченим. Та я не міг стояти осторонь, доки вони палили ці села."
+   "uk": "Мені наказали стежити за Багряним орденом і не показуватися на очі. Та я не міг стояти осторонь, коли вони палили ці села."
   },
   "1782": {
    "en": "Leonid",
@@ -637,15 +909,15 @@
   },
   "1783": {
    "en": "Then at least you have not completely abandoned your kind.",
-   "uk": "Тоді ти принаймні не зовсім зрікся свого роду."
+   "uk": "Отже, ти ще не зовсім зрікся своїх."
   },
   "1784": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1789": {
    "en": "Calling upon the Holy Light burns me from within. The undead are not meant to wield such divine power.",
-   "uk": "Прикликання Святого Світла палить мене зсередини. Нежить не створена, щоб володіти такою божественною силою."
+   "uk": "Коли я взиваю до Світла, воно палить мене зсередини. Невмерлим не дано володіти божественною силою."
   },
   "1790": {
    "en": "Leonid",
@@ -653,15 +925,15 @@
   },
   "1791": {
    "en": "At least that's something we can agree on.",
-   "uk": "Принаймні в цьому ми згодні."
+   "uk": "Ну хоч у чомусь ми згодні."
   },
   "1792": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1795": {
    "en": "It pains me to see the Scarlet Crusade twist their faith into zealotry.",
-   "uk": "Мені боляче бачити, як Багряний хрестовий похід перекручує свою віру на фанатизм."
+   "uk": "Мені боляче бачити, як Багряний орден перекручує віру на фанатизм."
   },
   "1796": {
    "en": "Leonid",
@@ -669,7 +941,7 @@
   },
   "1803": {
    "en": "You are familiar with the tenets of the Silver Hand? Were you perhaps a paladin in life?",
-   "uk": "Ти знайомий з настановами Срібної Руки? Чи не був ти, бува, паладином за життя?"
+   "uk": "Ти знаєш заповіти Срібної Десниці? Може, за життя ти був паладином?"
   },
   "1804": {
    "en": "Leonid",
@@ -677,23 +949,23 @@
   },
   "1805": {
    "en": "I... don't know. I have no memories from before my awakening. What I know of the Light, I studied in undeath.",
-   "uk": "Я... не знаю. У мене немає спогадів до пробудження. Те, що я знаю про Світло, я вивчив уже в нежитті."
+   "uk": "Я... не знаю. Не пам'ятаю нічого, що було до пробудження. Усе, що знаю про Світло, я вивчив уже після смерті."
   },
   "1806": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1807": {
    "en": "A waste of time, I say. The Light abhors the Forsaken, and the feeling is mutual.",
-   "uk": "Марна трата часу, скажу я. Світло гидує Відрекнутими, і це взаємно."
+   "uk": "Марна трата часу, як на мене. Світло ненавидить Відречених, і це взаємно."
   },
   "1808": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1811": {
    "en": "When Lady Sylvanas offered me a place in the Undercity, I found that I... could not accept it.",
-   "uk": "Коли Леді Сильвана запропонувала мені місце в Підмісті, я збагнув, що... не можу його прийняти."
+   "uk": "Коли леді Сільвана запропонувала мені місце в Підмісті, я зрозумів, що... не можу його прийняти."
   },
   "1812": {
    "en": "Leonid",
@@ -701,7 +973,7 @@
   },
   "1817": {
    "en": "Undeath is a malady. My hope is that one day, the Light may cure me of it and return me to the living.",
-   "uk": "Нежиття — це недуга. Я сподіваюся, що колись Світло зцілить мене від неї й поверне до живих."
+   "uk": "Бути невмерлим — це недуга. Я сподіваюся, що колись Світло зцілить мене й поверне до живих."
   },
   "1818": {
    "en": "Leonid",
@@ -709,7 +981,7 @@
   },
   "1825": {
    "en": "What you call delusion, I call hope. The Light can perform miracles for those who keep faith.",
-   "uk": "Те, що ти звеш самообманом, я зву надією. Світло творить дива для тих, хто зберігає віру."
+   "uk": "Ти називаєш це ілюзіями, а я — надією. Світло творить дива для тих, хто не втрачає віри."
   },
   "1826": {
    "en": "Leonid",
@@ -717,7 +989,7 @@
   },
   "1831": {
    "en": "Fel magic. For all their faults, the Scarlet Crusade would never dabble in such vile sorcery.",
-   "uk": "Магія Скверни. Хай які їхні вади, Багряний хрестовий похід ніколи б не бавився такою мерзенною магією."
+   "uk": "Магія скверни. Хай там що, а Багряний орден ніколи б не вдався до таких мерзенних чарів."
   },
   "1832": {
    "en": "Leonid",
@@ -725,15 +997,15 @@
   },
   "1836": {
    "en": "This axe is of orcish make. Blackrock clan.",
-   "uk": "Ця сокира орківської роботи. Клан Чорної Скелі."
+   "uk": "Цю сокиру зробили орки. Клан Чорного Каменю."
   },
   "1837": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1842": {
    "en": "Arthas and Uther drove them from these lands before the plague began. These must be holdouts.",
-   "uk": "Артас і Утер вигнали їх із цих земель ще до початку чуми. Це, певно, недобитки."
+   "uk": "Артас і Утер вигнали їх із цих земель ще до чуми. Це, певно, недобитки."
   },
   "1843": {
    "en": "Leonid",
@@ -741,15 +1013,15 @@
   },
   "1852": {
    "en": "That seems to be all of them. We should move on.",
-   "uk": "Схоже, це всі. Нам слід рушати далі."
+   "uk": "Здається, це всі. Рушаймо далі."
   },
   "1853": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1854": {
    "en": "The Scarlet Crusade is in retreat.  I must return to the Argent Dawn and report on what has transpired.",
-   "uk": "Багряний хрестовий похід відступає. Я мушу повернутися до Срібного Світанку й доповісти про те, що сталося."
+   "uk": "Багряний орден відступає. Я мушу повернутися до Сріблястого Світанку й доповісти про все, що сталося."
   },
   "1855": {
    "en": "Leonid",
@@ -757,7 +1029,7 @@
   },
   "1856": {
    "en": "I ask that the two of you accompany me. Your knowledge of Tirisfal, and particularly of the Forsaken, exceeds my own.",
-   "uk": "Я прошу вас обох супроводити мене. Ваше знання Тирисфалю, а надто Відрекнутих, перевершує моє."
+   "uk": "Прошу вас обох піти зі мною. Ви знаєте Тірісфаль, а надто Відречених, краще за мене."
   },
   "1857": {
    "en": "Leonid",
@@ -765,15 +1037,15 @@
   },
   "1858": {
    "en": "Do not think for a moment that we would tell your paladins anything about the Forsaken.",
-   "uk": "Навіть не думай, що ми розповімо твоїм паладинам хоч щось про Відрекнутих."
+   "uk": "Навіть не думай, що ми розповімо твоїм паладинам бодай щось про Відречених."
   },
   "1859": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1860": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]When will you realize that we are on the same side?[/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Коли ти вже збагнеш, що ми на одному боці?[/\"Angry\"]"
+   "uk": "Коли ти вже збагнеш, що ми на одному боці?"
   },
   "1861": {
    "en": "Leonid",
@@ -781,99 +1053,243 @@
   },
   "1862": {
    "en": "Just because we share a common foe does not make us allies.",
-   "uk": "Те, що ми маємо спільного ворога, ще не робить нас союзниками."
+   "uk": "Спільний ворог іще не робить нас союзниками."
   },
   "1863": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1864": {
    "en": "Anya, Leonid has risked his life to fight beside us.  I think he's earned the benefit of the doubt.",
-   "uk": "Аню, Леонід ризикував життям, б'ючись поруч із нами. Гадаю, він заслужив, щоб йому повірили."
+   "uk": "Анія, Леонід ризикував життям, б'ючись поруч із нами. Гадаю, він заслужив на довіру."
   },
   "1865": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1866": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]My doubt is all I'm willing to offer. But if you trust him... then I'll stow my arrows for now.[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Усе, що я можу запропонувати, — це мій сумнів. Та якщо ти йому довіряєш... тоді поки що сховаю свої стріли.[/\"Squint\"]"
+   "uk": "Від мене він дочекається хіба що недовіри. Та якщо ти йому віриш... поки що притримаю стріли."
   },
   "1867": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2020": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
+  },
+  "2036": {
+   "en": "The Dark Lady's Scalpel",
+   "uk": "Скальпель Темної Пані"
+  },
+  "2037": {
+   "en": "|cfffac896The Scarlet Monastery|r|n|nHeavily entrenched Scarlet Crusade forces defend the pass to the monastery. The Forsaken army’s advance will come at a great cost unless you flank the Crusade’s defenses and strike at their commanders from behind enemy lines.",
+   "uk": "|cfffac896Багряний монастир|r|n|nПрохід до монастиря боронять добре окопані війська Багряного ордену. Якщо військо Відречених піде в лобову атаку, втрати будуть завеликими. Обійдіть оборону Ордену з флангу й ударте по його командирах із тилу."
+  },
+  "2038": {
+   "en": "Defeat the Marksmen firing on the Forsaken army",
+   "uk": "Здолайте стрільців, що ведуть вогонь по війську Відречених"
+  },
+  "2039": {
+   "en": "Defeat Captain Tychos",
+   "uk": "Переможіть капітана Тайкоса"
+  },
+  "2040": {
+   "en": "Defeat the Inquisitors maintaining the protective field",
+   "uk": "Здолайте інквізиторів, що підтримують захисне поле"
+  },
+  "2041": {
+   "en": "Destroy the cannons protecting the towers",
+   "uk": "Знищте гармати, що захищають вежі"
+  },
+  "2042": {
+   "en": "Defeat Scarlet Commander Mograine and High Inquisitor Whitemane",
+   "uk": "Переможіть Багряного командира Моґрейна та верховну інквізиторку Білогриву"
+  },
+  "2043": {
+   "en": "They Never Miss",
+   "uk": "Без промаху"
+  },
+  "2044": {
+   "en": "|cfffac896The Scarlet Monastery|r|n|nSmall strike teams of dark rangers have been skirmishing with the Scarlet Crusade’s forces on the outskirts of the battlefield. Aid them so they can join your forces.",
+   "uk": "|cfffac896Багряний монастир|r|n|nНевеликі ударні загони темних слідопитів б'ються з військами Багряного ордену на околицях поля бою. Допоможіть їм, і вони приєднаються до ваших сил."
+  },
+  "2045": {
+   "en": "Find the Forsaken Ranger strike teams",
+   "uk": "Знайдіть ударні загони слідопитів-Відречених"
+  },
+  "2046": {
+   "en": "The Forsaken Rangers have died!",
+   "uk": "Слідопити-Відречені загинули!"
+  },
+  "2048": {
+   "en": "|cfffac896The Scarlet Monastery|r|n|nThe Scarlet Crusade has taken several Forsaken soldiers prisoner and are holding them in a nearby barracks. Rescue them so they can join your ranks.",
+   "uk": "|cfffac896Багряний монастир|r|n|nБагряний орден узяв у полон кількох солдатів-Відречених і тримає їх у казармі неподалік. Урятуйте їх, і вони стануть до ваших лав."
+  },
+  "2049": {
+   "en": "Rescue captured Forsaken soldiers",
+   "uk": "Урятуйте полонених солдатів-Відречених"
+  },
+  "2050": {
+   "en": "Ogre Lunch",
+   "uk": "Обід для оґрів"
+  },
+  "2051": {
+   "en": "|cfffac896Dawn’s Watch|r|n|nThe Crushridge ogres who occupy the hills have laid siege to the Argent Dawn’s garrison. Rescue the captured Argent Dawn soldiers and repel the ogres’ assault.",
+   "uk": "|cfffac896Варта Світанку|r|n|nОґри клану Розтрощеного Хребта, що зайняли пагорби, взяли в облогу гарнізон Сріблястого Світанку. Урятуйте полонених солдатів Сріблястого Світанку й відбийте напад оґрів."
+  },
+  "2052": {
+   "en": "Rescue Argent Dawn soldiers",
+   "uk": "Урятуйте солдатів Сріблястого Світанку"
+  },
+  "2053": {
+   "en": "Soldiers Rescued",
+   "uk": "солдатів урятовано"
+  },
+  "2082": {
+   "en": "|cfffac896Forgotten Hollow|r|n|nYou have discovered an ancient and mysterious altar hidden within a deep, dark cavern. Surely no harm can come from touching it.",
+   "uk": "|cfffac896Забута печера|r|n|nУ глибині темної печери ви знайшли таємничий прадавній вівтар. Що ж поганого може статися, якщо до нього доторкнутися?"
+  },
+  "2083": {
+   "en": "Activate the altar and complete the challenge",
+   "uk": "Активуйте вівтар і пройдіть випробування"
+  },
+  "2128": {
+   "en": "UPDATE",
+   "uk": "ОНОВЛЕНО"
+  },
+  "2129": {
+   "en": "COMPLETE",
+   "uk": "ВИКОНАНО"
+  },
+  "2130": {
+   "en": "FAILED",
+   "uk": "ПРОВАЛЕНО"
+  },
+  "2131": {
+   "en": "MAIN",
+   "uk": "ГОЛОВНЕ"
+  },
+  "2132": {
+   "en": "OPTIONAL",
+   "uk": "ДОДАТКОВЕ"
+  },
+  "2133": {
+   "en": "MISSION",
+   "uk": "МІСІЯ"
+  },
+  "2134": {
+   "en": " QUEST ",
+   "uk": " ЗАВДАННЯ "
+  },
+  "2135": {
+   "en": " (Complete)",
+   "uk": " (Завершено)"
+  },
+  "2136": {
+   "en": " (Failed)",
+   "uk": " (Провалено)"
+  },
+  "2137": {
+   "en": "HINT",
+   "uk": "ПІДКАЗКА"
+  },
+  "2139": {
+   "en": "Tirisfal Glades",
+   "uk": "Тірісфальське перелісся"
+  },
+  "2140": {
+   "en": "With the Forsaken reclaiming and occupying several villages across the woodlands, Tirisfal Glades has regained a measure of peace and stability over the past year. Yet dangers still loom beyond the townships, the Scarlet Crusade now chief among them.",
+   "uk": "За минулий рік Відречені повернули собі й заселили кілька сіл серед лісів, і в Тірісфальському переліссі стало мирніше та спокійніше. Та за околицями й досі чигає небезпека, і найбільша з них — Багряний орден."
+  },
+  "2146": {
+   "en": "Shredded",
+   "uk": "Броню пробито"
+  },
+  "2149": {
+   "en": "Garek",
+   "uk": "Ґарек"
   },
   "2153": {
    "en": "Froth around the victim's mouth. Seems like poison... but there's also an arrow wound in his back.",
-   "uk": "Піна довкола рота жертви. Схоже на отруту... але є ще й рана від стріли на спині."
+   "uk": "На губах жертви піна. Схоже на отруту... але в спині ще й рана від стріли."
   },
   "2154": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2161": {
    "en": "An unpaid invoice for alchemical reagents. It seems Olson owed Saloman quite a bit of gold.",
-   "uk": "Несплачений рахунок за алхімічні реагенти. Схоже, Олсон заборгував Саломану чималенько золота."
+   "uk": "Неоплачений рахунок за алхімічні реагенти. Схоже, Олсон заборгував Саломанові чимало золота."
   },
   "2162": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2169": {
    "en": "This is Saloman's barn, but these pelts seem expensive and expertly prepared. Could he have stolen them from Andre?",
-   "uk": "Це комора Саломана, але ці шкури, здається, дорогі й майстерно вичинені. Чи не вкрав він їх у Андре?"
+   "uk": "Це сарай Саломана, але ці шкури дорогі й майстерно вичинені. Чи не вкрав він їх в Андре?"
   },
   "2170": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2177": {
    "en": "Whatever's in this mug, it isn't merely ale. I can smell something just beneath the surface.",
-   "uk": "Хай що в цьому кухлі, це не просто ель. Я відчуваю щось ледь приховане."
+   "uk": "Хай що в цьому кухлі, це не просто ель. Є ще якийсь запах, ледь помітний."
   },
   "2178": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2185": {
    "en": "It seems like whoever last held this bow was in a hurry to get rid of it.",
-   "uk": "Схоже, той, хто востаннє тримав цей лук, поспішав його позбутися."
+   "uk": "Схоже, той, хто останнім тримав цей лук, хотів якнайшвидше його позбутися."
   },
   "2186": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2193": {
    "en": "A letter from Olson, asking Saloman to discuss his debt over a mug of ale. This would have been just before the Scarlet attack.",
-   "uk": "Лист від Олсона з проханням до Саломана обговорити його борг за кухлем елю. Це було б саме перед нападом Багряних."
+   "uk": "Лист від Олсона: пропонує Саломанові обговорити борг за кухлем елю. Це було якраз перед нападом Ордену."
   },
   "2194": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2201": {
    "en": "A letter from Andre, saying he knows Saloman has been stealing his pelts and demanding he return them by today... or else.",
-   "uk": "Лист від Андре: він знає, що Саломан краде його шкури, і вимагає повернути їх сьогодні ж... бо начувайся."
+   "uk": "Лист від Андре: він знає, що Саломан краде його шкури, і вимагає повернути їх сьогодні ж... бо буде гірше."
   },
   "2202": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2204": {
    "en": "This seems like one of the beasts Putress mentioned. Let's bring its blood back to Apothecarium.",
-   "uk": "Схоже, це одна з тих тварин, про яких згадував Путрес. Віднесімо її кров до Аптекаріуму."
+   "uk": "Здається, це одна з тих тварин, про яких казав Гнилій. Віднесімо її кров до Аптекаріуму."
   },
   "2205": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
+  },
+  "2212": {
+   "en": "|cff32cd32HINT|r - To finish your investigation, simply move close to Sedrick Calston and select him.  You can finish the investigation without finding all clues.\n",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Щоб завершити розслідування, просто підійдіть до Седріка Калстона й виберіть його. Знаходити всі зачіпки необов'язково.\n"
+  },
+  "2232": {
+   "en": "Forsaken Trader",
+   "uk": "Торговець-Відречений"
+  },
+  "2252": {
+   "en": "Act Two - Tirisfal Glades",
+   "uk": "Акт 2. Тірісфальське перелісся"
   },
   "2253": {
    "en": "For the Scarlet Crusade!",
-   "uk": "За Багряний хрестовий похід!"
+   "uk": "За Багряний орден!"
   },
   "2254": {
    "en": "Footman",
@@ -889,59 +1305,299 @@
   },
   "2260": {
    "en": "Captain Bandarion! Deathknell is under attack!",
-   "uk": "Капітане Бандаріоне! Смертний Дзвін під нападом!"
+   "uk": "Капітане Бандаріоне! На Похоронний Дзвін напали!"
   },
   "2261": {
    "en": "Send word to the Undercity, we'll protect the civilians.",
-   "uk": "Повідомте Підмістя, а ми захистимо мирних жителів."
+   "uk": "Передайте звістку до Підміста, а ми захистимо мешканців."
+  },
+  "2262": {
+   "en": "Lordaeron must be purged of this undead filth!",
+   "uk": "Лордерон треба очистити від цієї невмерлої скверни!"
+  },
+  "2263": {
+   "en": "High Inquisitor Whitemane",
+   "uk": "Верховна інквізиторка Білогрива"
+  },
+  "2264": {
+   "en": "That lunatic! We have to stop her.",
+   "uk": "От божевільна! Її треба спинити."
+  },
+  "2265": {
+   "en": "Anya",
+   "uk": "Анія"
   },
   "2266": {
    "en": "The Scarlet Crusade have been using these watchtowers to spy on us. It would be wise to reclaim them.",
-   "uk": "Багряний хрестовий похід використовує ці вартові вежі, щоб шпигувати за нами. Було б мудро відбити їх."
+   "uk": "Багряний орден стежить за нами з цих веж. Варто їх відбити."
+  },
+  "2267": {
+   "en": "Brill",
+   "uk": "Брилль"
+  },
+  "2272": {
+   "en": "Blessed Blades",
+   "uk": "Благословенні клинки"
+  },
+  "2273": {
+   "en": "Blessed Blades",
+   "uk": "Благословенні клинки"
+  },
+  "2278": {
+   "en": "|cffff0000Consecration|r",
+   "uk": "|cffff0000Освячення|r"
+  },
+  "2279": {
+   "en": "This unit is standing on holy ground and receives less healing; undead take damage every second.",
+   "uk": "Ця одиниця стоїть на святій землі й отримує менше зцілення; невмерлі щосекунди отримують шкоду."
+  },
+  "2280": {
+   "en": "Blessed Blade",
+   "uk": "Благословенний клинок"
+  },
+  "2281": {
+   "en": "This unit has a Blessed Blade; its attacks deal damage over time.",
+   "uk": "У цієї одиниці благословенний клинок; її атаки завдають шкоди з часом."
+  },
+  "2283": {
+   "en": "This unit was hit by a blessed blade; it will take damage over time.",
+   "uk": "Цю одиницю вразив благословенний клинок; вона отримуватиме шкоду з часом."
+  },
+  "2285": {
+   "en": "|cffff0000WARNING|r - Too many villagers have died!",
+   "uk": "|cffff0000УВАГА|r - Загинуло забагато селян!"
+  },
+  "2286": {
+   "en": "|cffff0000WARNING|r - Leonid has died!",
+   "uk": "|cffff0000УВАГА|r - Леонід загинув!"
+  },
+  "2287": {
+   "en": "Deathknell",
+   "uk": "Похоронний Дзвін"
+  },
+  "2289": {
+   "en": "Villagers Alive:",
+   "uk": "Живих селян:"
+  },
+  "2301": {
+   "en": "|cffFFFF9FHave a look around. The dead are patient, after all.\n",
+   "uk": "|cffFFFF9FРоздивляйтеся. Зрештою, мертві вміють чекати.\n"
+  },
+  "2302": {
+   "en": "|cffFFFF9FNo need to rush. A careful choice lasts longer than a hasty one.",
+   "uk": "|cffFFFF9FНе кваптеся. Зважений вибір служить довше за похапливий."
+  },
+  "2303": {
+   "en": "|cffFFFF9FEverything has a history. Some items simply have shorter histories than others.\n",
+   "uk": "|cffFFFF9FУ кожної речі своя історія. Просто в деяких вона коротша.\n"
+  },
+  "2304": {
+   "en": "|cffFFFF9FQuality goods. They've held together longer than their former owners.",
+   "uk": "|cffFFFF9FДобрий товар. Протримався довше, ніж його колишні власники."
+  },
+  "2305": {
+   "en": "|cffFFFF9FAh, a familiar face. Welcome, friend.",
+   "uk": "|cffFFFF9FО, знайоме обличчя. Ласкаво просимо, друже."
+  },
+  "2306": {
+   "en": "|cffFFFF9FYou’re a hero to us all. But… you do still need to pay.",
+   "uk": "|cffFFFF9FДля всіх нас ви герой. Але... платити все одно доведеться."
+  },
+  "2307": {
+   "en": "|cffFFFF9FThe Crusade would have wiped us out if not for you. How can I help?",
+   "uk": "|cffFFFF9FЯкби не ви, Багряний орден стер би нас на порох. Чим можу допомогти?"
+  },
+  "2308": {
+   "en": "|cffFFFF9FA fair trade. I can make use of these.",
+   "uk": "|cffFFFF9FЧесна угода. Знайду, куди це прилаштувати."
+  },
+  "2309": {
+   "en": "|cffFFFF9FThis one’s in good condition. I’ll take it.",
+   "uk": "|cffFFFF9FЦя річ у доброму стані. Беру."
+  },
+  "2310": {
+   "en": "|cffFFFF9FWe have a deal. This won’t go to waste.",
+   "uk": "|cffFFFF9FДомовилися. Марно не пропаде."
+  },
+  "2311": {
+   "en": "|cffFFFF9FA simple trinket, though simple things have their uses.",
+   "uk": "|cffFFFF9FПроста дрібничка, але й від простих речей буває користь."
+  },
+  "2312": {
+   "en": "|cffFFFF9FA well-made item. You won't regret purchasing it.",
+   "uk": "|cffFFFF9FДобротна річ. Не пошкодуєте."
+  },
+  "2313": {
+   "en": "|cffFFFF9FQuality like this is difficult to replace. Especially these days.",
+   "uk": "|cffFFFF9FТаку якість нелегко знайти. Надто в наші часи."
+  },
+  "2314": {
+   "en": "|cffFFFF9FI’ve been holding onto this one for a while. Consider yourself fortunate.",
+   "uk": "|cffFFFF9FЯ вже давненько це бережу. Вважайте, що вам пощастило."
+  },
+  "2315": {
+   "en": "|cffFFFF9FAh... now you've found something truly exceptional.",
+   "uk": "|cffFFFF9FО... Оце вже ви знайшли справді виняткову річ."
+  },
+  "2346": {
+   "en": "To Dawn's Watch",
+   "uk": "До Варти Світанку"
+  },
+  "2347": {
+   "en": "To Undercity",
+   "uk": "До Підміста"
+  },
+  "2348": {
+   "en": "To Blackrock Encampment",
+   "uk": "До табору клану Чорного Каменю"
+  },
+  "2349": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "2350": {
+   "en": "Tome of Knowledge +2",
+   "uk": "Фоліант знань +2"
+  },
+  "2354": {
+   "en": "Forsaken Survival",
+   "uk": "Виживання Відречених"
+  },
+  "2358": {
+   "en": "No Forsaken Left Behind",
+   "uk": "Відречені своїх не кидають"
+  },
+  "2359": {
+   "en": "Sir Branden",
+   "uk": "Сір Бранден"
+  },
+  "2360": {
+   "en": "Scarlet Guardsman",
+   "uk": "Багряний гвардієць"
+  },
+  "2361": {
+   "en": "|cff32cd32HINT|r - Attack the goblins or take their bribe.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Нападіть на ґоблінів або візьміть їхнього хабаря."
+  },
+  "2362": {
+   "en": "Garren's Haunt",
+   "uk": "Ферма Ґаррена"
+  },
+  "2364": {
+   "en": "Introducing Leonid",
+   "uk": "Знайомство з Леонідом"
+  },
+  "2365": {
+   "en": "|cfffac896Undercity|r|n|nYou have learned that the Scarlet Crusade’s stronghold is located within a fortified monastery. Leonid can lead the Forsaken army to them, but first you must convince Lady Sylvanas to commit to the siege.",
+   "uk": "|cfffac896Підмісто|r|n|nВи дізналися, що твердиня Багряного ордену розташована в укріпленому монастирі. Леонід може привести туди військо Відречених, але спершу ви маєте переконати леді Сільвану почати облогу."
+  },
+  "2366": {
+   "en": "Travel to the Undercity",
+   "uk": "Вирушайте до Підміста"
+  },
+  "2367": {
+   "en": "Break the siege",
+   "uk": "Прорвіть облогу"
+  },
+  "2368": {
+   "en": "Talk to Tyrosus Maxwell",
+   "uk": "Поговоріть із Тайросом Максвеллом"
+  },
+  "2369": {
+   "en": "Report to Sylvanas",
+   "uk": "Доповідайте Сільвані"
+  },
+  "2370": {
+   "en": "Travel to the Scarlet Monastery",
+   "uk": "Дістаньтеся Багряного монастиря"
+  },
+  "2371": {
+   "en": "All heroes must survive",
+   "uk": "Усі герої мають вижити"
+  },
+  "2372": {
+   "en": "The prisoners were not rescued",
+   "uk": "Полонених не врятовано"
+  },
+  "2373": {
+   "en": "Eliminate the Scarlet Crusaders in Brill",
+   "uk": "Знищте воїнів Багряного ордену в Бриллі"
+  },
+  "2374": {
+   "en": "Defeat High Inquisitor Whitemane",
+   "uk": "Переможіть верховну інквізиторку Білогриву"
+  },
+  "2375": {
+   "en": "Solve the murder mystery",
+   "uk": "Розкрийте таємницю вбивства"
+  },
+  "2376": {
+   "en": "Deal with the goblins",
+   "uk": "Розберіться з ґоблінами"
+  },
+  "2377": {
+   "en": "Return to Magistrate Sevren",
+   "uk": "Поверніться до мирового судді Севрена"
+  },
+  "2378": {
+   "en": "Defeat the Essence of Fear",
+   "uk": "Переможіть Есенцію Страху"
+  },
+  "2380": {
+   "en": "Defend Deathknell from the Scarlet Crusade assault",
+   "uk": "Захистіть Похоронний Дзвін від нападу Багряного ордену"
+  },
+  "2381": {
+   "en": "Return to Executor Arren",
+   "uk": "Поверніться до екзекутора Аррена"
+  },
+  "2382": {
+   "en": "Return to Magistrate Sevren",
+   "uk": "Поверніться до мирового судді Севрена"
   },
   "2383": {
    "en": "Our Land, Our Home",
-   "uk": "Наша земля, наша домівка"
+   "uk": "Наша земля, наш дім"
   },
   "2384": {
    "en": "|cfffac896Tirisfal Glades|r|n|nThough the Undercity is secured, the Forsaken villages across Tirisfal Glades are still vulnerable to the Scarlet Crusade. Lady Sylvanas has tasked you with ensuring their safety.",
-   "uk": "|cfffac896Тирисфальські галявини|r|n|nХоч Підмістя й у безпеці, села Відрекнутих по всіх Тирисфальських галявинах досі вразливі перед Багряним хрестовим походом. Леді Сильвана доручила тобі подбати про їхню безпеку."
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nПідмісто в безпеці, але села Відречених по всьому Тірісфальському переліссю досі вразливі для Багряного ордену. Леді Сільвана доручила вам подбати про їхній захист."
   },
   "2385": {
    "en": "Investigate Brill",
-   "uk": "Огляньте Брілл"
+   "uk": "Огляньте Брилль"
   },
   "2386": {
    "en": "Investigate Balnir Farmstead",
-   "uk": "Огляньте хутір Балнір"
+   "uk": "Огляньте ферму Балнірів"
   },
   "2387": {
    "en": "Investigate Deathknell",
-   "uk": "Огляньте Смертний Дзвін"
+   "uk": "Огляньте Похоронний Дзвін"
   },
   "2388": {
    "en": "Investigate Garren’s Haunt",
-   "uk": "Огляньте Притулок Гаррена"
+   "uk": "Огляньте ферму Ґаррена"
   },
   "2389": {
    "en": "Forward unto Dawn",
-   "uk": "Вперед, назустріч Світанку"
+   "uk": "Назустріч Світанку"
   },
   "2390": {
    "en": "|cfffac896Dawn’s Watch|r|n|nThe Scarlet Crusade has been forced to withdraw from Tirisfal Glades, though they still gather strength within their stronghold. For now, Leonid has asked that you accompany him as he reports what has happened to the rest of the Argent Dawn.",
-   "uk": "|cfffac896Варта Світанку|r|n|nБагряний хрестовий похід змушений був відступити з Тирисфальських галявин, хоч і далі набирається сил у своїй твердині. Поки що Леонід попросив тебе супроводити його, доки він доповідає про те, що сталося, решті Срібного Світанку."
+   "uk": "|cfffac896Варта Світанку|r|n|nБагряному ордену довелося відступити з Тірісфальського перелісся, але він і далі збирає сили у своїй твердині. Поки що Леонід просить вас піти разом із ним, щоб доповісти Сріблястому Світанку про останні події."
   },
   "2391": {
    "en": "Help Leonid report back to the Argent Dawn",
-   "uk": "Допоможіть Леоніду доповісти Срібному Світанку"
+   "uk": "Допоможіть Леонідові доповісти Сріблястому Світанку"
   },
   "2392": {
    "en": "Blackrock and Roll, Three!",
-   "uk": "Чорна Скеля й рок-н-рол, дубль три!"
+   "uk": "Чорний Камінь спотикання, частина третя!"
   },
   "2393": {
    "en": "|cfffac896Blackrock Encampment|r|n|nThe clues you uncovered at Balnir Farmstead indicate that the village was raided by Blackrock orcs. You have followed their trail to their encampment, where you will put an end to their raiding once and for all.",
-   "uk": "|cfffac896Табір Чорної Скелі|r|n|nЗнайдені на хуторі Балнір сліди вказують, що село пограбували орки Чорної Скелі. Ти вистежив їх аж до їхнього табору, де покладеш край їхнім нальотам раз і назавжди."
+   "uk": "|cfffac896Табір клану Чорного Каменю|r|n|nСліди на фермі Балнірів свідчать, що на село напали орки Чорного Каменю. Ви вистежили їх до самого табору, і тепер треба раз і назавжди покласти край їхнім набігам."
   },
   "2394": {
    "en": "Track the Orcs back to their Encampment",
@@ -949,43 +1605,43 @@
   },
   "2395": {
    "en": "Defeat the Blackrock Blademaster",
-   "uk": "Здолайте Майстра клинка Чорної Скелі"
+   "uk": "Переможіть майстра меча Чорного Каменю"
   },
   "2396": {
    "en": "Batting for Brewings",
-   "uk": "Кажани на вариво"
+   "uk": "Алхімія вимагає жертв"
   },
   "2397": {
    "en": "|cfffac896Tirisfal Glades|r|n|nThe Scourge’s blighting of Lordaeron has had long lasting effects on Tirisfal’s wildlife. Putress believes there is alchemical knowledge to be gleaned by studying some of the most transformed creatures and has asked you to provide him with a sample of their blood.",
-   "uk": "|cfffac896Тирисфальські галявини|r|n|nЗараза, якою Погань укрила Лордерон, надовго позначилася на дикій природі Тирисфалю. Путрес гадає, що вивчення найбільш змінених створінь дасть алхімічні знання, і попросив тебе принести йому зразок їхньої крові."
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nЧума, яку Скара наслала на Лордерон, надовго змінила природу Тірісфалю. Гнилій вважає, що дослідження найбільш спотворених тварин збагатить його алхімічні знання, і просить вас принести зразок їхньої крові."
   },
   "2398": {
    "en": "Defeat the Vampire Bat Matriarch",
-   "uk": "Здолайте Матріарха кажанів-вампірів"
+   "uk": "Переможіть матріарха кажанів-вампірів"
   },
   "2399": {
    "en": "Return the Vial of Blood to Putress",
-   "uk": "Поверніть Путресу флакон крові"
+   "uk": "Віднесіть фіал із кров'ю Гнилію"
   },
   "2400": {
    "en": "Assess the Damage",
-   "uk": "Оцініть збитки"
+   "uk": "Оцінка збитків"
   },
   "2401": {
    "en": "|cfffac896Tirisfal Glades|r|n|nIn the aftermath of the Scarlet Crusade’s attack, the Forsaken villages are in need of repairs. Bernd has asked for your help in determining the state of each village so he can appropriately allocate his resources.",
-   "uk": "|cfffac896Тирисфальські галявини|r|n|nПісля нападу Багряного хрестового походу села Відрекнутих потребують ремонту. Бернд попросив твоєї допомоги, щоб оцінити стан кожного села й належно розподілити свої ресурси."
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nПісля нападу Багряного ордену села Відречених треба відбудовувати. Бернд просить вас з'ясувати, у якому стані кожне село, щоб правильно розподілити ресурси."
   },
   "2402": {
    "en": "Talk to Magistrate Sevren in Brill",
-   "uk": "Поговоріть з магістратом Севреном у Бріллі"
+   "uk": "Поговоріть із мировим суддею Севреном у Бриллі"
   },
   "2403": {
    "en": "Talk to Executor Arren in Deathknell",
-   "uk": "Поговоріть з виконавцем Арреном у Смертному Дзвоні"
+   "uk": "Поговоріть з екзекутором Арреном у Похоронному Дзвоні"
   },
   "2404": {
    "en": "Talk to Sedrick Calston in Garren’s Haunt",
-   "uk": "Поговоріть із Седріком Калстоном у Притулку Гаррена"
+   "uk": "Поговоріть із Седріком Калстоном на фермі Ґаррена"
   },
   "2405": {
    "en": "Return to Bernd",
@@ -993,15 +1649,199 @@
   },
   "2406": {
    "en": "Scouting Out",
-   "uk": "Розвідка"
+   "uk": "Геть розвідників"
   },
   "2407": {
    "en": "|cfffac896Tirisfal Glades|r|n|nTo spy on the Forsaken, the Scarlet Crusade has occupied several watch towers that were once used by Lordaeron’s scouts. Reclaim the towers to prevent the Crusade from monitoring your movements.",
-   "uk": "|cfffac896Тирисфальські галявини|r|n|nЩоб шпигувати за Відрекнутими, Багряний хрестовий похід зайняв кілька вартових веж, якими колись користувалися розвідники Лордерону. Відбийте вежі, щоб Хрестовий похід не стежив за вашими переміщеннями."
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nЩоб шпигувати за Відреченими, Багряний орден зайняв кілька веж, якими колись користувалися розвідники Лордерону. Відбийте ці вежі, щоб Орден більше не міг стежити за вашими пересуваннями."
   },
   "2408": {
    "en": "Retake the Scout Towers in the region",
    "uk": "Відбийте розвідницькі вежі в цій місцевості"
+  },
+  "2409": {
+   "en": "Scout Towers Retaken",
+   "uk": "розвідницьких веж відбито"
+  },
+  "2410": {
+   "en": "Exterminate Pests",
+   "uk": "Боротьба зі шкідниками"
+  },
+  "2411": {
+   "en": "|cfffac896Undercity|r|n|nWork on the Undercity has stalled due to several pest infestations. Bernd has asked for your assistance in clearing them out so that construction can continue.",
+   "uk": "|cfffac896Підмісто|r|n|nРозбудова Підміста стала через навалу шкідників. Бернд попросив вас допомогти їх позбутися, щоб роботи могли тривати."
+  },
+  "2412": {
+   "en": "Burn the rat nests and defeat all rats",
+   "uk": "Спаліть щурячі гнізда й перебийте всіх щурів"
+  },
+  "2413": {
+   "en": "Switch off the pipe valve and defeat all Sludge Monstrosities",
+   "uk": "Перекрийте вентиль і знищте всіх багнистих чудовиськ"
+  },
+  "2414": {
+   "en": "Return to Bernd",
+   "uk": "Поверніться до Бернда"
+  },
+  "2415": {
+   "en": "Defend The Undercity",
+   "uk": "Захистіть Підмісто"
+  },
+  "2416": {
+   "en": "|cfffac896Undercity|r|n|nThe Scarlet Crusade have invaded the Undercity. Defeat the zealots and force their retreat as you secure each city quarter.",
+   "uk": "|cfffac896Підмісто|r|n|nБагряний орден удерся до Підміста. Здолайте фанатиків і змусьте їх відступити, звільняючи квартал за кварталом."
+  },
+  "2417": {
+   "en": "Secure the War Quarter",
+   "uk": "Звільніть Квартал війни"
+  },
+  "2418": {
+   "en": "Secure the Apothecarium",
+   "uk": "Звільніть Аптекаріум"
+  },
+  "2419": {
+   "en": "Secure the Magic Quarter",
+   "uk": "Звільніть Квартал магії"
+  },
+  "2420": {
+   "en": "Secure the Rogue Quarter",
+   "uk": "Звільніть Квартал пройдисвітів"
+  },
+  "2421": {
+   "en": "Putress must survive",
+   "uk": "Гнилій має вижити"
+  },
+  "2422": {
+   "en": "Putress has been slain",
+   "uk": "Гнилій загинув"
+  },
+  "2423": {
+   "en": "Garek must survive",
+   "uk": "Ґарек має вижити"
+  },
+  "2424": {
+   "en": "Garek has been slain",
+   "uk": "Ґарек загинув"
+  },
+  "2425": {
+   "en": "Anya must survive",
+   "uk": "Анія має вижити"
+  },
+  "2426": {
+   "en": "Anya has been slain",
+   "uk": "Анія загинула"
+  },
+  "2427": {
+   "en": "The Dark Lady Awaits",
+   "uk": "Темна Пані чекає"
+  },
+  "2428": {
+   "en": "|cfffac896Undercity|r|n|nThough the Undercity suffered extensive damage in the attack, you have successfully defended it against the Scarlet Crusade. The Forsaken are safe for now. Report to Lady Sylvanas for new orders.",
+   "uk": "|cfffac896Підмісто|r|n|nПідмісто сильно постраждало від нападу, але ви захистили його від Багряного ордену. Поки що Відречені в безпеці. Доповідайте леді Сільвані й отримайте нові накази."
+  },
+  "2429": {
+   "en": "Report to Sylvanas",
+   "uk": "Доповідайте Сільвані"
+  },
+  "2430": {
+   "en": "Closing the Breach",
+   "uk": "Закрити пролом"
+  },
+  "2431": {
+   "en": "|cfffac896Undercity|r|n|nThe Scarlet Crusade uncovered a network of old mining tunnels as they blasted their way into the Undercity. Bernd has asked you to seal off the tunnels to prevent another incursion.",
+   "uk": "|cfffac896Підмісто|r|n|nПробиваючись вибухівкою до Підміста, Багряний орден відкрив мережу старих шахтарських тунелів. Бернд просить вас завалити їх, щоб запобігти новому вторгненню."
+  },
+  "2432": {
+   "en": "Collapse the tunnel entrances",
+   "uk": "Обваліть входи до тунелів"
+  },
+  "2433": {
+   "en": "Tunnels Collapsed",
+   "uk": "тунелів обвалено"
+  },
+  "2434": {
+   "en": "Return to Bernd",
+   "uk": "Поверніться до Бернда"
+  },
+  "2435": {
+   "en": "Golem Smash",
+   "uk": "Ґолем трощити"
+  },
+  "2436": {
+   "en": "|cfffac896Undercity|r|n|nOne of Putress’s experiments, a deranged flesh golem, escaped from its cell during the chaos of the Scarlet Crusade’s attack. Subdue it with the help of the other experiments and imprison it once more.",
+   "uk": "|cfffac896Підмісто|r|n|nОдин з експериментів Гнилія, навіжений м'ясний ґолем, утік із камери під час нападу Багряного ордену. Приборкайте його за допомогою інших піддослідних і знову замкніть."
+  },
+  "2437": {
+   "en": "Subdue the Flesh Golem",
+   "uk": "Приборкайте м'ясного ґолема"
+  },
+  "2438": {
+   "en": "The Flesh Golem has been slain",
+   "uk": "М'ясний ґолем загинув"
+  },
+  "2439": {
+   "en": "Return to Putress",
+   "uk": "Поверніться до Гнилія"
+  },
+  "2440": {
+   "en": "Blessed Silence",
+   "uk": "Благословенна тиша"
+  },
+  "2441": {
+   "en": "|cfffac896Undercity|r|n|nA damaged mind control pylon in the Magic Quarter has driven one of the banshees into a frenzy. Protect Lexington and his adepts while they repair the pylon, but try not to slay the banshee in the process.",
+   "uk": "|cfffac896Підмісто|r|n|nПошкоджений пілон контролю над свідомістю у Кварталі магії звів з розуму одну з банші. Захищайте Лексінґтона та його адептів, поки вони лагодять пілон, але постарайтеся не вбити банші."
+  },
+  "2442": {
+   "en": "Repair the Pylon",
+   "uk": "Полагодьте пілон"
+  },
+  "2443": {
+   "en": "The Banshee must survive",
+   "uk": "Банші має вижити"
+  },
+  "2444": {
+   "en": "The Banshee has been slain",
+   "uk": "Банші загинула"
+  },
+  "2445": {
+   "en": "Lexington must survive",
+   "uk": "Лексінґтон має вижити"
+  },
+  "2446": {
+   "en": "Lexington has been slain",
+   "uk": "Лексінґтон загинув"
+  },
+  "2447": {
+   "en": "Return to Varimathras",
+   "uk": "Поверніться до Варіматраса"
+  },
+  "2461": {
+   "en": "Shard Collected +1",
+   "uk": "Уламків знайдено: +1"
+  },
+  "2462": {
+   "en": "All Shards Collected",
+   "uk": "Усі уламки знайдено"
+  },
+  "2463": {
+   "en": "villager male corpse",
+   "uk": "Труп селянина"
+  },
+  "2464": {
+   "en": "villager female corpse",
+   "uk": "Труп селянки"
+  },
+  "2465": {
+   "en": "At least 1 worker must survive",
+   "uk": "Щонайменше 1 робітник має вижити"
+  },
+  "2466": {
+   "en": "All workers died!",
+   "uk": "Усі робітники загинули!"
+  },
+  "2469": {
+   "en": "Uncover what happened at Balnir Farmstead",
+   "uk": "З'ясуйте, що сталося на фермі Балнірів"
   }
  }
 }

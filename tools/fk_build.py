@@ -1,4 +1,7 @@
-"""Forsaken Kingdom: build loadable plain .w3x maps + UI/CampaignInfoDLC01.txt for local testing.
+"""Forsaken Kingdom, the older way: loadable plain .w3x maps + UI/CampaignInfoDLC01.txt in the game folder.
+
+The campaign files (.w3n) are built by tools/fk/build.py; this one is only for single loose maps and for fk_swap_wts.py. The patches
+are the same ones: tools/fk/patch_paths.py and patch_texts.py.
 
     python tools/fk_build.py <decrypted_dir> <lua_dir> <out_dir> [--maps HumanRE01 ...] [--tag "UA TEST"] [--uk]
                              [--cache-prefix UA_TEST_] [--install "F:/Games/Warcraft III/_retail_"]
@@ -16,29 +19,15 @@ Maps are written as <out_dir>/CampaignUA/ForsakenKingdom/<Map>_ukUA.w3x, the men
 """
 import argparse, glob, json, os, re, shutil, sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import mpq_build  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "fk"))
+import common, mpq_build, patch_paths  # noqa: E402
+from patch_paths import CANON, fix_decompiler  # noqa: E402,F401
+from patch_texts import localized_wts  # noqa: E402,F401
 
-GAME = "F:/Games/Warcraft III"
+GAME = common.GAME
 LOCAL_DIR = "CampaignUA\\ForsakenKingdom\\"
 SUFFIX = "_ukUA.w3x"
-ALL_MAPS = ["HumanRE01", "HumanRE02", "HumanRE02Interlude", "HumanRE03", "HumanRE04",
-            "UndeadRE01", "UndeadRE01_02", "UndeadRE01_03", "UndeadRE01_04", "UndeadRE01_05", "UndeadRE01_06",
-            "UndeadRE02", "UndeadRE02_01", "UndeadRE02_02", "UndeadRE02_03", "UndeadRE02_04", "UndeadRE02_06",
-            "UndeadRE03Interlude", "UndeadRE03a", "UndeadRE03b"]
-CANON = {m.lower(): m for m in ALL_MAPS}
-HUMAN = ALL_MAPS[:5]
-
-WTS = re.compile(r"STRING (\d+)(\r?\n)(//[^\r\n]*\r?\n)?\{\r?\n(.*?)(\r?\n\})", re.S)
-BS2 = r"\\\\"   # regex for the two characters \\ as they appear inside a Lua string literal
-
-
-def story_ids(files):
-    base = open(os.path.join(files, "war3map.wts"), encoding="utf-8-sig").read()
-    conv = json.load(open(os.path.join(files, "conversation.json"), encoding="utf-8"))["conversation"]
-    speakers = {e.get("speakerNameId") for v in conv.values() for e in v}
-    skip = {96, 97, 99} | speakers
-    return {int(m.group(1)) for m in WTS.finditer(base) if not m.group(3) and m.group(4).strip()} - skip
+HUMAN = common.PROLOGUE["maps"]
 
 
 def uk_strings(m):
@@ -51,93 +40,9 @@ def uk_strings(m):
     return {int(k): v["uk"] for k, v in json.load(open(hits[0], encoding="utf-8"))["strings"].items()}
 
 
-def localized_wts(files, tag, uk):
-    """{member name: bytes} for all war3map.wts of a map: Ukrainian strings put into every locale file; when the map has
-    no translation and a tag is given, story strings get the tag instead (shows which locale file the game reads)."""
-    ids = story_ids(files) if tag and not uk else set()
-    out = {}
-    paths = [("enUS", "war3map.wts")] + [
-        (os.path.basename(os.path.dirname(p)).split(".")[0], os.path.relpath(p, files).replace("/", "\\"))
-        for p in glob.glob(os.path.join(files, "_Locales", "*", "war3map.wts"))]
-    for loc, rel in paths:
-        raw = open(os.path.join(files, rel.replace("\\", os.sep)), "rb").read()
-        bom = raw.startswith(b"\xef\xbb\xbf")
-        text = raw.decode("utf-8-sig")
-        def f(m):
-            i, nl = int(m.group(1)), m.group(2)
-            if i in uk:
-                body = uk[i].replace("\n", nl)
-            elif i in ids and m.group(4).strip():
-                body = "[%s in %s] %s" % (tag, loc, m.group(4))
-            else:
-                return m.group(0)
-            return "STRING %s%s%s{%s%s%s" % (m.group(1), nl, m.group(3) or "", nl, body, m.group(5))
-        text = WTS.sub(f, text)
-        # some Blizzard locale files lack strings (HumanRE02 ptBR: 9 Rivendare lines): append them
-        missing = set(uk) - {int(x) for x in re.findall(r"^STRING (\d+)", text, re.M)}
-        if missing:
-            nl = "\r\n" if "\r\n" in text else "\n"
-            text = text.rstrip("\r\n") + nl + "".join(
-                nl + "STRING %d%s{%s%s%s}%s" % (i, nl, nl, uk[i].replace("\n", nl), nl, nl) for i in sorted(missing))
-            print("  %s: appended %d missing STRING ids" % (loc, len(missing)))
-        out[rel] = (("\ufeff" if bom else "") + text).encode("utf-8")
-    return out
-
-
-# unluac mistake found by tools/fk_lua_check.py (2026-12-02, all 396 World Editor item-drop functions of 18 maps):
-# the original `if canDrop and GetChangingUnit() ~= nil then canDrop = (GetChangingUnitPrevOwner() ==
-# Player(PLAYER_NEUTRAL_AGGRESSIVE)) end` is decompiled as `canDrop = canDrop and false`, so a creep that changes owner
-# (possession, charm) never drops its items. The replacement compiles to the original's instructions.
-DROP_BROKEN = re.compile(r"(?m)^(\s*)if GetChangingUnit\(\) ~= nil then\n(\s*)canDrop = canDrop and false\n")
-DROP_FIXED = (r"\1if canDrop and GetChangingUnit() ~= nil then\n"
-              r"\2canDrop = GetChangingUnitPrevOwner() == Player(PLAYER_NEUTRAL_AGGRESSIVE)\n")
-
-
-def fix_decompiler(src):
-    """Repairs known unluac mistakes. Returns (source, number of repairs)."""
-    return DROP_BROKEN.subn(DROP_FIXED, src)
-
-
 def patch_lua(src, built, cache_prefix):
     """Returns (patched source, report dict)."""
-    rep = {}
-
-    def count(name, n):
-        rep[name] = rep.get(name, 0) + n
-
-    src, n = fix_decompiler(src)
-    count("decompiler_fix_item_drop", n)
-
-    # SetNextLevelBJ("Campaign\\ForsakenKingdom\\X.w3xd") and any other literal full map path
-    def full(m):
-        canon = CANON.get(m.group(1).lower())
-        if canon not in built:
-            count("path_left_original:" + m.group(1), 1)
-            return m.group(0)
-        count("map_path", 1)
-        return '"' + LOCAL_DIR.replace("\\", "\\\\") + canon + SUFFIX + '"'
-    src = re.sub(r'"Campaign' + BS2 + r'forsakenkingdom' + BS2 + r'(\w+)\.w3xd"', full, src, flags=re.I)
-
-    # hub map directory + extension (UndeadRE01: udg_ZoneMapPath/udg_ZoneMapExt; UndeadRE02: MapDirectory/MapExtension)
-    local_dir_lit = '"' + LOCAL_DIR.replace("\\", "\\\\") + '"'
-    src, n = re.subn(r'(udg_ZoneMapPath = |MapDirectory = )"Campaign' + BS2 + r'ForsakenKingdom' + BS2 + '"',
-                     lambda m: m.group(1) + local_dir_lit, src, flags=re.I)
-    count("hub_dir", n)
-    src, n = re.subn(r'(udg_ZoneMapExt = |MapExtension = )"\.w3xd"', lambda m: m.group(1) + '"' + SUFFIX + '"', src)
-    count("hub_ext", n)
-
-    if cache_prefix:
-        src, n = re.subn(r'((?:udg_Cache_HumanRE|udg_Cache_CampaignName) = )"HumanRE"',
-                         lambda m: m.group(1) + '"' + cache_prefix + 'HumanRE"', src)
-        count("cache_HumanRE", n)
-        src, n = re.subn(r'"Campaigns\.w3v"', '"' + cache_prefix + 'Campaigns.w3v"', src)
-        count("cache_Campaigns.w3v", n)
-        src, n = re.subn(r'"(Blizzard' + BS2 + r')Zones"', lambda m: '"' + m.group(1) + cache_prefix + 'Zones"', src)
-        count("zone_save_folder", n)
-        src, n = re.subn(r'(udg_ZoneFolder = udg_BlizzardFolder \.\. )"Zones"',
-                         lambda m: m.group(1) + '"' + cache_prefix + 'Zones"', src)
-        count("zone_save_folder", n)
-    return src, rep
+    return patch_paths.patch_lua(src, built, cache_prefix, LOCAL_DIR, SUFFIX)
 
 
 def campaign_info(built):

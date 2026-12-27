@@ -1,71 +1,795 @@
 {
  "map": "UndeadRE01_05",
  "locale": "ukUA",
- "note": "Machine UK draft for the site editor (EN->UK), game codes/tags preserved. Proofread via the in-page editor.",
+ "note": "RU-based re-translation checked against EN and the warcraft-in-ua dictionary, 2026-12-26; under review",
  "strings": {
+  "1": {
+   "en": "The Arcane Sanctuary",
+   "uk": "Святилище потаємних знань"
+  },
+  "2": {
+   "en": "Any",
+   "uk": "Будь-хто"
+  },
+  "3": {
+   "en": "Act One - Arcane Sanctuary",
+   "uk": "Акт 1. Святилище потаємних знань"
+  },
+  "4": {
+   "en": "Unknown",
+   "uk": "Невідомо"
+  },
+  "17": {
+   "en": "Blue Portal",
+   "uk": "Синій портал"
+  },
+  "33": {
+   "en": "Magical Crate",
+   "uk": "Магічний ящик"
+  },
+  "36": {
+   "en": "Jailor Mutant",
+   "uk": "Мутант-тюремник"
+  },
+  "42": {
+   "en": "Traps",
+   "uk": "Пастки"
+  },
+  "43": {
+   "en": "Pillagers",
+   "uk": "Мародери"
+  },
+  "45": {
+   "en": "Frozen",
+   "uk": "Заморожено"
+  },
+  "46": {
+   "en": "Forsaken",
+   "uk": "Відречені"
+  },
+  "50": {
+   "en": "Prisoners",
+   "uk": "В'язні"
+  },
+  "51": {
+   "en": "Neutral",
+   "uk": "Нейтральні"
+  },
+  "57": {
+   "en": "|cff32CD32HINT|r - The key opened the door, but broke in the process.",
+   "uk": "|cff32CD32ПІДКАЗКА|r - Ключ відімкнув двері, але зламався."
+  },
+  "68": {
+   "en": "|cff32CD32HINT|r - The key opened the door.",
+   "uk": "|cff32CD32ПІДКАЗКА|r - Ключ відімкнув двері."
+  },
+  "69": {
+   "en": "Red Portal",
+   "uk": "Червоний портал"
+  },
+  "114": {
+   "en": "Protection Aura",
+   "uk": "Аура захисту"
+  },
+  "115": {
+   "en": "This unit is under the effects of Protection Aura; it takes reduced damage.",
+   "uk": "Ця одиниця під дією аури захисту; вона отримує менше шкоди."
+  },
+  "116": {
+   "en": "Rallying Chant",
+   "uk": "Підбадьорливий клич"
+  },
+  "117": {
+   "en": "This unit is under the effects of Rallying Chant; it has an increased movement speed, attack rate and ability haste.",
+   "uk": "Ця одиниця під дією підбадьорливого кличу; вона швидше рухається, атакує та відновлює здібності."
+  },
+  "118": {
+   "en": "Possessed",
+   "uk": "Одержимість"
+  },
+  "120": {
+   "en": "Prone",
+   "uk": "Збито з ніг"
+  },
+  "121": {
+   "en": "This unit is Prone; its movement speed and attack rate have been reduced.",
+   "uk": "Цю одиницю збито з ніг; її швидкість пересування та атак зменшено."
+  },
+  "295": {
+   "en": "Aquarius",
+   "uk": "Акваріус"
+  },
+  "300": {
+   "en": "Water Guardian",
+   "uk": "Водяний вартовий"
+  },
+  "301": {
+   "en": "Yellow Portal",
+   "uk": "Жовтий портал"
+  },
+  "321": {
+   "en": "Haunting Banshee",
+   "uk": "Невпокоєна банші"
+  },
+  "322": {
+   "en": "Haunting Wizard",
+   "uk": "Невпокоєний чарівник"
+  },
+  "323": {
+   "en": "Haunting Archmage",
+   "uk": "Невпокоєний архімаг"
+  },
+  "325": {
+   "en": "User",
+   "uk": "Гравець"
+  },
+  "326": {
+   "en": "Sanctuary Guardians",
+   "uk": "Вартові Святилища"
+  },
+  "453": {
+   "en": "Anya",
+   "uk": "Анія"
+  },
+  "454": {
+   "en": "Garek",
+   "uk": "Ґарек"
+  },
+  "501": {
+   "en": "Infernus",
+   "uk": "Інфернус"
+  },
+  "503": {
+   "en": "Furnace Golem",
+   "uk": "Горновий ґолем"
+  },
+  "506": {
+   "en": "This unit has a Blast Charge; it explodes on death, dealing area damage to any units in range, tripled against Mechanical units.",
+   "uk": "На цій одиниці заряд вибухівки; після загибелі вона вибухне й завдасть шкоди всім довкола. Механічні одиниці отримають потрійну шкоду."
+  },
+  "507": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "515": {
+   "en": "Green Portal",
+   "uk": "Зелений портал"
+  },
+  "644": {
+   "en": "Blazewing",
+   "uk": "Вогнекрил"
+  },
+  "658": {
+   "en": "Bounty Hunter",
+   "uk": "Мисливець за головами"
+  },
+  "659": {
+   "en": "MAIN QUEST",
+   "uk": "ГОЛОВНЕ ЗАВДАННЯ"
+  },
+  "660": {
+   "en": "OPTIONAL QUEST",
+   "uk": "ДОДАТКОВЕ ЗАВДАННЯ"
+  },
+  "661": {
+   "en": " (Completed)",
+   "uk": " (Завершено)"
+  },
+  "662": {
+   "en": " (Failed)",
+   "uk": " (Провалено)"
+  },
+  "663": {
+   "en": " UPDATE",
+   "uk": " ОНОВЛЕНО"
+  },
+  "664": {
+   "en": " COMPLETED",
+   "uk": " ВИКОНАНО"
+  },
+  "665": {
+   "en": " FAILED",
+   "uk": " ПРОВАЛЕНО"
+  },
+  "776": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "777": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "778": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "779": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "780": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "781": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "782": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "783": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "788": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "789": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "790": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "791": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "794": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "803": {
+   "en": "Dummy",
+   "uk": "Манекен"
+  },
+  "806": {
+   "en": "Dummy",
+   "uk": "Манекен"
+  },
+  "812": {
+   "en": "This unit has Blazing Shield; its armor is increased and it reflects damage at opponents. Getting attacked reduces the armor and the reflected damage until the shield is removed.",
+   "uk": "Ця одиниця під палаючим щитом; її броню збільшено, і вона відбиває шкоду на супротивників. Кожна атака зменшує броню та відбиту шкоду, доки щит не зникне."
+  },
   "848": {
    "en": "This portal seems inert. Perhaps it requires a source of power.",
-   "uk": "Цей портал, схоже, неактивний. Можливо, йому потрібне джерело енергії."
+   "uk": "Портал неактивний. Мабуть, йому потрібне джерело енергії."
   },
   "849": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "873": {
    "en": "It looks like this could fit within the portal's frame. I'd wager it's the power source we need.",
-   "uk": "Схоже, це пасуватиме до рами порталу. Б'юся об заклад, це і є потрібне нам джерело енергії."
+   "uk": "Здається, ця річ пасує до рами порталу. Закладаюся, це і є потрібне нам джерело енергії."
   },
   "874": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
+  },
+  "876": {
+   "en": "|cff32cd32HINT|r - The orb was used to open a portal.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Сфера відкрила портал."
+  },
+  "880": {
+   "en": "|cffffcc00SECRET FOUND|r\nThe key was used to unlock a secret door.",
+   "uk": "|cffffcc00ВИ ЗНАЙШЛИ ТАЄМНИЦЮ|r\nКлюч відімкнув потайні двері."
+  },
+  "886": {
+   "en": "|cff32CD32HINT|r - This door is locked.",
+   "uk": "|cff32CD32ПІДКАЗКА|r - Ці двері замкнено."
   },
   "908": {
    "en": "These accursed mages and their little tricks. We'll have to retrace our steps.",
-   "uk": "Ці кляті маги з їхніми витівками. Доведеться повертатися назад тим самим шляхом."
+   "uk": "Кляті маги з їхніми витівками. Доведеться вертатися."
   },
   "909": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "950": {
    "en": "This beam could probably activate the next portal if we can remove the obstacles in its path.",
-   "uk": "Цей промінь, напевно, активує наступний портал, якщо прибрати перешкоди на його шляху."
+   "uk": "Цей промінь, мабуть, увімкне наступний портал, якщо прибрати перешкоди з його шляху."
   },
   "951": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "992": {
    "en": "It was an illusion! The real artifact must be elsewhere in the vault.",
-   "uk": "Це була ілюзія! Справжній артефакт десь в іншому місці сховища."
+   "uk": "Це була ілюзія! Справжній артефакт має бути десь в іншому місці."
   },
   "993": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "994": {
    "en": "Our search continues.",
-   "uk": "Наші пошуки тривають."
+   "uk": "Шукаймо далі."
   },
   "995": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "998": {
    "en": "Looks like this is the real artifact.",
-   "uk": "Схоже, це справжній артефакт."
+   "uk": "Схоже, оце вже справжній артефакт."
   },
   "999": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1006": {
    "en": "Finally. Let's get this blasted thing back to Lexington.",
-   "uk": "Нарешті. Повернімо цю кляту річ Лексінгтону."
+   "uk": "Нарешті. Віднесімо цю кляту річ Лексінґтонові."
   },
   "1007": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
+  },
+  "1010": {
+   "en": "Lava Pool",
+   "uk": "Калюжа лави"
+  },
+  "1011": {
+   "en": "This unit has stepped into a Lava Pool. It has reduced movement speed and is being damaged over time.",
+   "uk": "Ця одиниця ступила в калюжу лави. Вона повільніше рухається та отримує шкоду з часом."
+  },
+  "1014": {
+   "en": "Smolderas",
+   "uk": "Смолдерас"
+  },
+  "1016": {
+   "en": "Dummy",
+   "uk": "Манекен"
+  },
+  "1021": {
+   "en": "This unit is afflicted by Soul Burn. It cannot cast spells, attacks and moves slower, and will take damage over time.",
+   "uk": "Цю одиницю вразив опік душі. Вона не може накладати заклять, повільніше атакує й рухається та отримуватиме шкоду з часом."
+  },
+  "1023": {
+   "en": "|cff32cd32HINT|r - The Magical Key has opened the magical pen.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Магічний ключ відімкнув чарівний загін."
+  },
+  "1024": {
+   "en": "Once a place of study and practice for Lordaeron’s royal mages, the Arcane Sanctuary now lies abandoned among the ruins of the Capital City. Its lonely halls still thrum with the magic of its erstwhile occupants, along with whatever secrets they left behind.",
+   "uk": "Колись у Святилищі потаємних знань навчалися й практикувалися королівські маги Лордерону, а тепер воно стоїть покинуте серед руїн Столиці. Його самотні зали й досі гудуть від магії колишніх господарів і бережуть таємниці, які ті лишили по собі."
+  },
+  "1025": {
+   "en": "The Arcane Sanctuary",
+   "uk": "Святилище потаємних знань"
+  },
+  "1026": {
+   "en": "A Second Chance",
+   "uk": "Другий шанс"
+  },
+  "1027": {
+   "en": "You have awakened to a new existence, both terrifying and disorienting. Remembering only your name, you have no idea who you are or what happened to you before this. Perhaps finding a way to make yourself feel useful can distract you from darker thoughts.",
+   "uk": "Ви отямилися в новому існуванні — моторошному й бентежному. Ви пам'ятаєте лише своє ім'я і гадки не маєте, ким були й що з вами сталося. Щоб відволіктися від похмурих думок, спробуйте стати комусь у пригоді."
+  },
+  "1028": {
+   "en": "Gather your senses",
+   "uk": "Опануйте себе"
+  },
+  "1029": {
+   "en": "Train with Anya and the deathguards",
+   "uk": "Потренуйтеся з Анією та стражами смерті"
+  },
+  "1030": {
+   "en": "Help Anya deliver a package in the Trade Quarter",
+   "uk": "Допоможіть Анії доставити пакунок до Торгового кварталу"
+  },
+  "1031": {
+   "en": "Rescue the Forsaken",
+   "uk": "Врятуйте Відречених"
+  },
+  "1032": {
+   "en": "As the Lich King’s control over the Scourge wanes, increasing numbers of the undead regain their free will. Sylvanas has ordered you to go above ground to the ruins of the Capital City and guide these Forsaken to their new home.",
+   "uk": "Що слабшає влада Короля-Ліча над Скарою, то більше невмерлих повертають собі свободу волі. Сільвана наказала вам піднятися на поверхню, у руїни Столиці, і провести цих Відречених до їхньої нової домівки."
+  },
+  "1033": {
+   "en": "Travel to the Capital City Ruins",
+   "uk": "Вирушайте до Руїн Столиці"
+  },
+  "1034": {
+   "en": "Find and rescue new Forsaken",
+   "uk": "Знайдіть і врятуйте нових Відречених"
+  },
+  "1035": {
+   "en": "Return to Sylvanas",
+   "uk": "Поверніться до Сільвани"
+  },
+  "1036": {
+   "en": "Apothecarium Supplies",
+   "uk": "Припаси для Аптекаріуму"
+  },
+  "1037": {
+   "en": "The Dark Lady has tasked Grand Apothecary Putress with the creation of powerful new constructs and concoctions to defend the Forsaken against the many foes who would see them destroyed. Do what you can to aid him.",
+   "uk": "Темна Пані доручила верховному аптекареві Гнилію створити могутніх конструктів і нові зілля, щоб захистити Відречених від численних ворогів, які прагнуть їхньої загибелі. Допоможіть йому, чим зможете."
+  },
+  "1039": {
+   "en": "Travel to Tirisfal Glades",
+   "uk": "Вирушайте до Тірісфальського перелісся"
+  },
+  "1040": {
+   "en": "Gather Darkhound blood",
+   "uk": "Здобудьте кров темного гончака"
+  },
+  "1041": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1042": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1043": {
+   "en": "Gather Murloc Scales",
+   "uk": "Здобудьте луску мурлоків"
+  },
+  "1044": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1045": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1046": {
+   "en": "Gather Broodmother Venom",
+   "uk": "Здобудьте отруту матки виводку"
+  },
+  "1047": {
+   "en": "Return to Putress",
+   "uk": "Поверніться до Гнилія"
+  },
+  "1048": {
+   "en": "Bone and Stone",
+   "uk": "Кістка й камінь"
+  },
+  "1049": {
+   "en": "Bernd, a stonemason that you previously rescued from the Capital City ruins, now draws upon his expertise in the construction of the Undercity. But he can only do so much without a steady supply of materials, and he needs your help to procure them.",
+   "uk": "Бернд, муляр, якого ви врятували з руїн Столиці, тепер застосовує свій хист у розбудові Підміста. Але без постійного постачання матеріалів він мало що вдіє, тож йому потрібна ваша допомога."
+  },
+  "1050": {
+   "en": "Talk to Bernd",
+   "uk": "Поговоріть із Берндом"
+  },
+  "1051": {
+   "en": "Travel to Tirisfal Glades",
+   "uk": "Вирушайте до Тірісфальського перелісся"
+  },
+  "1052": {
+   "en": "Defeat the Ogre Lord in the quarry",
+   "uk": "Переможіть володаря оґрів у каменоломні"
+  },
+  "1053": {
+   "en": "Return to Bernd",
+   "uk": "Поверніться до Бернда"
+  },
+  "1054": {
+   "en": "Digging Deeper",
+   "uk": "Копнути глибше"
+  },
+  "1055": {
+   "en": "One of Bernd’s excavation crews has gone missing. Investigate their disappearance and see if they are in need of rescue.",
+   "uk": "Одна з бригад Бернда зникла на розкопках. З'ясуйте, що сталося, і врятуйте робітників, якщо буде потрібно."
+  },
+  "1056": {
+   "en": "Check the excavation site",
+   "uk": "Огляньте місце розкопок"
+  },
+  "1057": {
+   "en": "Destroy the Scourge attacking the excavation site",
+   "uk": "Знищте загін Скари, що напав на місце розкопок"
+  },
+  "1058": {
+   "en": "Into the Catacombs",
+   "uk": "У катакомби"
+  },
+  "1059": {
+   "en": "Scourge invaders have breached the Undercity by way of the abandoned catacombs. Repel the invasion and protect the Forsaken from further aggression.",
+   "uk": "Загарбники зі Скари вдерлися до Підміста через покинуті катакомби. Відбийте вторгнення й захистіть Відречених."
+  },
+  "1060": {
+   "en": "Defeat the Scourge in the catacombs",
+   "uk": "Знищте сили Скари в катакомбах"
+  },
+  "1061": {
+   "en": "Report to Varimathras",
+   "uk": "Доповідайте Варіматрасу"
+  },
+  "1062": {
+   "en": "The Missing Dead",
+   "uk": "Зниклі мерці"
+  },
+  "1063": {
+   "en": "More Forsaken workers have gone missing in Undercity’s ventilation corridors. Determine if this heralds another potential incursion.",
+   "uk": "У вентиляційних коридорах Підміста зникли ще кілька Відречених-робітників. З'ясуйте, чи не провіщає це нового вторгнення."
+  },
+  "1064": {
+   "en": "Explore the ventilation corridors north of the Trade Quarter",
+   "uk": "Обстежте вентиляційні коридори на північ від Торгового кварталу"
+  },
+  "1065": {
+   "en": "Find the missing Forsaken",
+   "uk": "Знайдіть зниклих Відречених"
+  },
+  "1066": {
+   "en": "A Light in the Shadow",
+   "uk": "Світло в темряві"
+  },
+  "1067": {
+   "en": "The remnants of the disbanded Knights of the Silver Hand have discovered a point of entry into the Undercity. Find their base of operations and eliminate them before they can stage a full scale assault on the Forsaken.",
+   "uk": "Рештки розпущеного ордену лицарів Срібної Десниці знайшли вхід до Підміста. Відшукайте їхній табір і знищте їх, перш ніж вони підуть на Відречених повномасштабним штурмом."
+  },
+  "1068": {
+   "en": "Find the keys to open the door",
+   "uk": "Знайдіть ключі, щоб відчинити двері"
+  },
+  "1069": {
+   "en": "Defeat the Silver Hand Remnants",
+   "uk": "Знищте рештки Срібної Десниці"
+  },
+  "1070": {
+   "en": "A Spark of Light",
+   "uk": "Іскра Світла"
+  },
+  "1071": {
+   "en": "You have learned that the Silver Hand remnants are marshalling in a cathedral among the Capital City’s ruins. Make your preparations, infiltrate their stronghold, and end the threat they pose to the Undercity.",
+   "uk": "Ви дізналися, що рештки Срібної Десниці збирають сили в соборі серед руїн Столиці. Підготуйтеся, проникніть у їхню твердиню й покладіть край загрозі для Підміста."
+  },
+  "1072": {
+   "en": "Travel to the Cathedral",
+   "uk": "Дістаньтеся до собору"
+  },
+  "1073": {
+   "en": "Defeat the remnants of the Silver Hand",
+   "uk": "Знищте рештки Срібної Десниці"
+  },
+  "1074": {
+   "en": "From Many, One",
+   "uk": "Із багатьох — єдине"
+  },
+  "1075": {
+   "en": "Keever needs parts to assemble a new abomination, and since you were originally slated to be the source of those parts, it’s only fair that you help him find suitable replacements.",
+   "uk": "Ківерові потрібні частини тіла, щоб зібрати нове поганище. А оскільки спершу він розраховував на ваші, буде справедливо, якщо ви допоможете йому знайти заміну."
+  },
+  "1076": {
+   "en": "Defeat the Bandit Lord in Tirisfal Glades",
+   "uk": "Переможіть ватажка розбійників у Тірісфальському переліссі"
+  },
+  "1079": {
+   "en": "Return the collected body parts to Apothecary Keever",
+   "uk": "Віднесіть зібрані частини тіла аптекареві Ківеру"
+  },
+  "1080": {
+   "en": "Pain Beyond Death",
+   "uk": "Біль після смерті"
+  },
+  "1081": {
+   "en": "Banshees haunt the ruins of the Capital City, tormented by the memories of their traumatic deaths at the hands of the Scourge. Help them return to their senses and join the Forsaken.",
+   "uk": "Руїнами Столиці блукають банші, яких мучать спогади про жахливу смерть від рук Скари. Допоможіть їм отямитися й приєднатися до Відречених."
+  },
+  "1082": {
+   "en": "Calm the Banshees",
+   "uk": "Заспокойте банші"
+  },
+  "1083": {
+   "en": "Keep an Eye Out",
+   "uk": "Око, що гуляє саме по собі"
+  },
+  "1084": {
+   "en": "You have met Edric Hollowgaze, a Forsaken who has lost his one magical eye deep within the sewers. Help him find it…or take it for yourself!",
+   "uk": "Ви зустріли Едріка Пустогляда — Відреченого, що загубив своє єдине магічне око десь глибоко у стоках. Допоможіть йому знайти пропажу... або заберіть око собі!"
+  },
+  "1085": {
+   "en": "Find Edric Hollowgaze’s Lost Eye",
+   "uk": "Знайдіть загублене око Едріка Пустогляда"
+  },
+  "1086": {
+   "en": "Return the Eye to Edric Hollowgaze",
+   "uk": "Поверніть око Едрікові Пустогляду"
+  },
+  "1087": {
+   "en": "Or equip the Eye for yourself",
+   "uk": "Або залиште око собі"
+  },
+  "1088": {
+   "en": "Highway Robbery",
+   "uk": "Розбій на дорозі"
+  },
+  "1089": {
+   "en": "A goblin merchant caravan led by Glix Xizzix has been robbed by a pack of nearby gnolls. Defeat the gnolls and recover Glix’s stolen wares.",
+   "uk": "Караван ґобліна-торговця Ґлікса Ксіззікса пограбувала зграя ґнолів, що засіла неподалік. Здолайте грабіжників і поверніть украдений товар."
+  },
+  "1090": {
+   "en": "Recover Glix’s stolen wares",
+   "uk": "Поверніть украдений товар Ґлікса"
+  },
+  "1091": {
+   "en": "The Plague Must Flow",
+   "uk": "Чума має текти"
+  },
+  "1092": {
+   "en": "Lady Sylvanas has tasked you with poisoning the Undercity’s canals so that they are rendered toxic to the living. Venture into the sewers and contaminate the reservoir.",
+   "uk": "Леді Сільвана доручила вам заразити чумою канали Підміста, щоб вони стали смертельно небезпечними для живих. Спустіться у стоки й отруйте воду у водосховищі."
+  },
+  "1093": {
+   "en": "Poison the water reservoir",
+   "uk": "Отруйте воду у водосховищі"
+  },
+  "1094": {
+   "en": "Return to Sylvanas",
+   "uk": "Поверніться до Сільвани"
+  },
+  "1095": {
+   "en": "Relics",
+   "uk": "Реліквії"
+  },
+  "1096": {
+   "en": "Merchants in the Trade Quarter would be very interested in the relics you can find in the Undercity Catacombs. Collect the relics and bring them to Trade Quarter.",
+   "uk": "Крамарів із Торгового кварталу дуже зацікавлять реліквії, які можна знайти в катакомбах Підміста. Зберіть їх і віднесіть до Торгового кварталу."
+  },
+  "1097": {
+   "en": "Collect the Relics",
+   "uk": "Зберіть реліквії"
+  },
+  "1098": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1099": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1100": {
+   "en": "Return Relics to Trade Quarter",
+   "uk": "Віднесіть реліквії до Торгового кварталу"
+  },
+  "1101": {
+   "en": "The Silverpine Sprint",
+   "uk": "Сріблястий заїзд"
+  },
+  "1102": {
+   "en": "Glix’s driver for the Silverpine Sprint has unceremoniously blown himself up. Rise to the occasion and help Glix’s team win the race!",
+   "uk": "Гонщик Ґлікса, який мав їхати у «Сріблястому заїзді», несподівано сам себе підірвав. Виручіть Ґлікса й допоможіть його команді перемогти!"
+  },
+  "1103": {
+   "en": "Travel to Silverpine Forest",
+   "uk": "Вирушайте до Сріблястого бору"
+  },
+  "1104": {
+   "en": "Complete the race",
+   "uk": "Завершіть перегони"
+  },
+  "1105": {
+   "en": "Return to Glix for a reward",
+   "uk": "Поверніться до Ґлікса по винагороду"
+  },
+  "1106": {
+   "en": "The Widow’s Lair",
+   "uk": "Лігво Вдови"
+  },
+  "1107": {
+   "en": "Spiders from nearby caves are preying upon the Forsaken’s laborers. Hunt and kill the Broodmother to end this menace.",
+   "uk": "Павуки з навколишніх печер полюють на робітників-Відречених. Знайдіть і вбийте матку виводку, щоб покласти цьому край."
+  },
+  "1108": {
+   "en": "Defeat the Broodmother west of the Trade Quarter",
+   "uk": "Убийте матку виводку на захід від Торгового кварталу"
+  },
+  "1109": {
+   "en": "Intelligent Behavior",
+   "uk": "Проблиски розуму"
+  },
+  "1110": {
+   "en": "Apothecary Keever theorizes that some ghouls may possess enough intelligence to be integrated into Forsaken society. He has asked you to trap any ghouls that show signs of such cognition.",
+   "uk": "Аптекар Ківер вважає, що деяким вурдалакам може вистачити розуму, щоб жити серед Відречених. Він просить вас зловити вурдалаків, які виявляють ознаки мислення."
+  },
+  "1111": {
+   "en": "Locate an intelligent ghoul in the sewers around the Undercity",
+   "uk": "Знайдіть розумного вурдалака у стоках довкола Підміста"
+  },
+  "1112": {
+   "en": "Retrieve lumber for the Industrious Ghoul",
+   "uk": "Роздобудьте деревину для працьовитого вурдалака"
+  },
+  "1113": {
+   "en": "Locate an intelligent ghoul in the Capital City Ruins",
+   "uk": "Знайдіть розумного вурдалака в Руїнах Столиці"
+  },
+  "1114": {
+   "en": "Lure the Studious Ghoul out of its hideout using a book",
+   "uk": "Виманіть допитливого вурдалака зі схованки за допомогою книги"
+  },
+  "1115": {
+   "en": "Locate an intelligent ghoul in Tirisfal Glades",
+   "uk": "Знайдіть розумного вурдалака в Тірісфальському переліссі"
+  },
+  "1116": {
+   "en": "Save the Foraging Ghoul from Murlocs",
+   "uk": "Врятуйте вурдалака-збирача від мурлоків"
+  },
+  "1117": {
+   "en": "Return to Apothecary Keever",
+   "uk": "Поверніться до аптекаря Ківера"
+  },
+  "1118": {
+   "en": "Relic Raiders",
+   "uk": "Шукачі реліквій"
+  },
+  "1119": {
+   "en": "Lexington Mortaim believes that a powerful artifact may still be located inside the city’s abandoned Arcane Sanctuary. Retrieve the artifact so that the Forsaken may benefit from studying it.",
+   "uk": "Лексінґтон Мортейм вважає, що в покинутому Святилищі потаємних знань міста й досі може зберігатися могутній артефакт. Принесіть його Відреченим для вивчення."
+  },
+  "1120": {
+   "en": "Find an entrance to the Arcane Sanctuary in the Capital City Ruins",
+   "uk": "Знайдіть вхід до Святилища потаємних знань у Руїнах Столиці"
+  },
+  "1121": {
+   "en": "Retrieve the Artifact",
+   "uk": "Роздобудьте артефакт"
+  },
+  "1122": {
+   "en": "Return the Artifact to Lexington Mortaim",
+   "uk": "Віднесіть артефакт Лексінґтонові Мортейму"
+  },
+  "1123": {
+   "en": "Gordo",
+   "uk": "Ґордо"
+  },
+  "1124": {
+   "en": "The banshee Melisara has informed you that Gordo, one of the camp’s abominations, has wandered into the forest and has yet to return. Keep an eye out for him.",
+   "uk": "Банші Мелісара розповіла вам, що Ґордо, одне з табірних поганищ, забрів у ліс і досі не повернувся. Пошукайте його."
+  },
+  "1125": {
+   "en": "Find Gordo",
+   "uk": "Знайдіть Ґордо"
+  },
+  "1126": {
+   "en": "Free Gordo",
+   "uk": "Звільніть Ґордо"
+  },
+  "1127": {
+   "en": "Return to Melisara",
+   "uk": "Поверніться до Мелісари"
+  },
+  "1128": {
+   "en": "Undercity",
+   "uk": "Підмісто"
+  },
+  "1129": {
+   "en": "Capital City Ruins",
+   "uk": "Руїни Столиці"
+  },
+  "1130": {
+   "en": "Tirisfal Glades",
+   "uk": "Тірісфальське перелісся"
+  },
+  "1131": {
+   "en": "Silverpine Forest",
+   "uk": "Сріблястий бір"
+  },
+  "1132": {
+   "en": "Arcane Sanctuary",
+   "uk": "Святилище потаємних знань"
+  },
+  "1133": {
+   "en": "The Cathedral",
+   "uk": "Собор"
+  },
+  "1134": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "1135": {
+   "en": "To Capital City Ruins",
+   "uk": "До Руїн Столиці"
   },
   "1143": {
    "en": "What is this place?",
@@ -73,31 +797,71 @@
   },
   "1144": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1152": {
    "en": "A pocket dimension, created by a mage to store all of their junk.",
-   "uk": "Кишеньковий вимір, створений магом, щоб зберігати весь його мотлох."
+   "uk": "Кишеньковий вимір. Його створив якийсь маг, щоб зберігати свій мотлох."
   },
   "1153": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1161": {
    "en": "As expected, it’s filled with guardian constructs and probably lined with traps as well.",
-   "uk": "Як і очікувалося, він повен конструктів-охоронців і, напевно, нашпигований пастками."
+   "uk": "Як я й думала, тут повно конструктів-охоронців. Та й пасток, мабуть, не бракує."
   },
   "1162": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1169": {
    "en": "We’ll have to use the portals to navigate its halls. Hopefully, there’s something worth the hassle waiting for us at the end.",
-   "uk": "Доведеться користуватися порталами, щоб пройти його залами. Сподіваюся, наприкінці на нас чекає щось варте всіх цих клопотів."
+   "uk": "Між залами доведеться ходити порталами. Сподіваюся, наприкінці на нас чекає щось варте такого клопоту."
   },
   "1170": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
+  },
+  "1171": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "1172": {
+   "en": "Garrick",
+   "uk": "Ґарек"
+  },
+  "1173": {
+   "en": "There! I see a hole in the wall.",
+   "uk": "Ось! Бачу дірку в стіні."
+  },
+  "1177": {
+   "en": "|cff32CD32HINT|r - This door is locked with a key.",
+   "uk": "|cff32CD32ПІДКАЗКА|r - Ці двері замкнено на ключ."
+  },
+  "1178": {
+   "en": "Power Generator",
+   "uk": "Генератор сили"
+  },
+  "1179": {
+   "en": "Power Node",
+   "uk": "Вузол сили"
+  },
+  "1181": {
+   "en": "Talk to Putress in the Apothecarium",
+   "uk": "Поговоріть із Гнилієм в Аптекаріумі"
+  },
+  "1183": {
+   "en": "Retrieve the remains of Grand Marshal in the Capital City Ruins",
+   "uk": "Заберіть останки великого маршала з Руїн Столиці"
+  },
+  "1187": {
+   "en": "Defeat the Alliance Remnants in the Capital City Ruins",
+   "uk": "Знищте рештки Альянсу в Руїнах Столиці"
+  },
+  "1188": {
+   "en": "Chamber of Mysteries Door",
+   "uk": "Двері Палати таємниць"
   }
  }
 }

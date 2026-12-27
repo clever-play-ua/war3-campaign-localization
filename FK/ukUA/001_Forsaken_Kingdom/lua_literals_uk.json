@@ -1,0 +1,39 @@
+{
+ "note": "English literals written into the map scripts (not in war3map.wts); fk_w3n.py must replace them in war3map.lua. quest_formats: A1QuestFormats / QM_QuestFormats tables are chosen by game locale, so every locale entry gets these values.",
+ "quest_formats": {
+  "main": "ГОЛОВНЕ ЗАВДАННЯ",
+  "optional": "ДОДАТКОВЕ ЗАВДАННЯ",
+  "2": "%s ОНОВЛЕНО",
+  "3": "%s ВИКОНАНО",
+  "completed": " (Завершено)",
+  "dash": "  - "
+ },
+ "literals": {
+  "|cffffcc00Loading...|r": "|cffffcc00Завантаження...|r",
+  "HINT - ": "ПІДКАЗКА - ",
+  " (Completed)": " (Завершено)",
+  "Rescue all stranded forces (": "Урятуйте всі оточені загони (врятовано ",
+  " of 4 Rescued)": " з 4)",
+  "Act One - Undercity": "Акт 1. Підмісто",
+  "Act One - Tirisfal Glades": "Акт 1. Тірісфальське перелісся",
+  "Act One - Arcane Sanctuary": "Акт 1. Святилище потаємних знань"
+ },
+ "names": {
+  "Lord Francis": "Лорд Френсіс",
+  "Brother Damien": "Брат Даміан",
+  "Scarlet Crusader": "Багряний хрестоносець",
+  "Elevator Operator": "Оператор підйомника",
+  "Lord Tyrosus": "Лорд Тайрос",
+  "Sally Whitemane": "Саллі Білогрива",
+  "Renault Mograine": "Рено Моґрейн",
+  "Memory of Landen": "Спогад про Ландена",
+  "Cult Scout": "Розвідник культу"
+ },
+ "names_note": "only as an argument of BlzSetUnitName / BlzSetHeroProperName; the same words are used elsewhere as identifiers",
+ "per_map": {
+  "UndeadRE01_06": {
+   "Act One - Arcane Sanctuary": "Акт 1. Собор"
+  }
+ },
+ "per_map_note": "literals that need another text in one map (Blizzard names the checkpoint of the Cathedral after the Arcane Sanctuary)"
+}

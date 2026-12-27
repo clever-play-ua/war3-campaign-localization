@@ -1,195 +1,567 @@
 {
  "map": "UndeadRE01_03",
  "locale": "ukUA",
- "note": "Machine UK draft for the site editor (EN->UK), game codes/tags preserved. Proofread via the in-page editor.",
+ "note": "RU-based re-translation checked against EN and the warcraft-in-ua dictionary, 2026-12-26; under review",
  "strings": {
+  "3": {
+   "en": "Act One - Tirisfal Glades",
+   "uk": "Акт 1. Тірісфальське перелісся"
+  },
+  "4": {
+   "en": "Blizzard Entertainment",
+   "uk": "Blizzard Entertainment"
+  },
+  "6": {
+   "en": "Force 1",
+   "uk": "Сторона 1"
+  },
+  "347": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "349": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "351": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "352": {
+   "en": "Citizen",
+   "uk": "Мешканець"
+  },
+  "354": {
+   "en": "Hire Citizen",
+   "uk": "Найняти мешканця"
+  },
+  "355": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "358": {
+   "en": "Hire Citizen",
+   "uk": "Найняти мешканця"
+  },
+  "359": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "369": {
+   "en": "Burns nearby enemy units for <APeI,DataA1> points of damage per second.",
+   "uk": "Обпікає ближні ворожі війська, завдаючи <APeI,DataA1> шкоди за секунду."
+  },
+  "739": {
+   "en": "Forsaken",
+   "uk": "Відречені"
+  },
+  "740": {
+   "en": "Xizzix Caravan",
+   "uk": "Караван Ксіззікса"
+  },
+  "741": {
+   "en": "Rot Hide Gnolls",
+   "uk": "Ґноли з племені Гнилошкурів"
+  },
+  "742": {
+   "en": "Vile Fin Murlocs",
+   "uk": "Мурлоки з племені Мерзоплавців"
+  },
+  "743": {
+   "en": "Crushridge Ogres",
+   "uk": "Оґри з клану Розтрощеного Хребта"
+  },
+  "744": {
+   "en": "Force 2",
+   "uk": "Сторона 2"
+  },
+  "746": {
+   "en": "Bandits",
+   "uk": "Розбійники"
+  },
+  "750": {
+   "en": "Tirisfal Glades",
+   "uk": "Тірісфальське перелісся"
+  },
+  "758": {
+   "en": "Gordo",
+   "uk": "Ґордо"
+  },
+  "908": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "911": {
+   "en": "Anya",
+   "uk": "Анія"
+  },
+  "912": {
+   "en": "Garek",
+   "uk": "Ґарек"
+  },
+  "923": {
+   "en": "Melisara",
+   "uk": "Мелісара"
+  },
+  "925": {
+   "en": "Master Apothecary Faranell",
+   "uk": "Майстер-аптекар Фаранелл"
+  },
+  "951": {
+   "en": "Glix",
+   "uk": "Ґлікс"
+  },
+  "955": {
+   "en": "Alpha Darkhound",
+   "uk": "Ватажок темних гончаків"
+  },
+  "956": {
+   "en": "Darkhound",
+   "uk": "Темний гончак"
+  },
+  "1078": {
+   "en": "|cff32cd32HINT|r - Visit Gordo to buy and sell items.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - У Товстуна Ґордо можна купувати й продавати речі."
+  },
+  "1108": {
+   "en": "Ogre Barricade",
+   "uk": "Оґрська барикада"
+  },
+  "1110": {
+   "en": "Web",
+   "uk": "Павутиння"
+  },
+  "1117": {
+   "en": "This unit is in Broodmother Poison; it will take damage over time.",
+   "uk": "Цю одиницю отруїла матка виводку; вона отримуватиме шкоду з часом."
+  },
+  "1120": {
+   "en": "Web",
+   "uk": "Павутиння"
+  },
+  "1182": {
+   "en": "Murloc Devourer",
+   "uk": "Мурлок-пожирач"
+  },
+  "1183": {
+   "en": "Gnoll Warlord",
+   "uk": "Воєвода ґнолів"
+  },
+  "1201": {
+   "en": "Hound",
+   "uk": "Гончак"
+  },
+  "1208": {
+   "en": "Plagued Bear",
+   "uk": "Чумний ведмідь"
+  },
+  "1211": {
+   "en": "Gokrus",
+   "uk": "Ґокрус"
+  },
+  "1212": {
+   "en": "Plagued Alpha Bear",
+   "uk": "Ватажок чумних ведмедів"
+  },
+  "1220": {
+   "en": "Pig Cage",
+   "uk": "Клітка для свині"
+  },
+  "1221": {
+   "en": "Wild Pig",
+   "uk": "Дика свиня"
+  },
+  "1358": {
+   "en": "Bandit Lord",
+   "uk": "Ватажок розбійників"
+  },
+  "1390": {
+   "en": "Torgo",
+   "uk": "Торґо"
+  },
+  "1393": {
+   "en": "Mrgrall",
+   "uk": "Мрґралл"
+  },
+  "1396": {
+   "en": "Ogre Lord",
+   "uk": "Володар оґрів"
+  },
+  "1398": {
+   "en": "Brood Mother",
+   "uk": "Матка виводку"
+  },
+  "1411": {
+   "en": "A Second Chance",
+   "uk": "Другий шанс"
+  },
+  "1426": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1427": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1429": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1430": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1435": {
+   "en": "Talk to Bernd",
+   "uk": "Поговоріть із Берндом"
+  },
+  "1438": {
+   "en": "Return to Bernd",
+   "uk": "Поверніться до Бернда"
+  },
+  "1439": {
+   "en": "Digging Deeper",
+   "uk": "Копнути глибше"
+  },
+  "1459": {
+   "en": "From Many, One",
+   "uk": "Із багатьох — єдине"
+  },
+  "1480": {
+   "en": "Relics",
+   "uk": "Реліквії"
+  },
+  "1481": {
+   "en": "Merchants in the Trade Quarter would be very interested in the relics you can find in the Undercity Catacombs. Collect the relics and bring them to Trade Quarter.",
+   "uk": "Крамарів із Торгового кварталу дуже зацікавлять реліквії, які можна знайти в катакомбах Підміста. Зберіть їх і віднесіть до Торгового кварталу."
+  },
+  "1482": {
+   "en": "Collect the Relics",
+   "uk": "Зберіть реліквії"
+  },
+  "1483": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1484": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1485": {
+   "en": "Return Relics to Trade Quarter",
+   "uk": "Віднесіть реліквії до Торгового кварталу"
+  },
+  "1512": {
+   "en": "Free Gordo",
+   "uk": "Звільніть Ґордо"
+  },
+  "1513": {
+   "en": "Return to Melisara",
+   "uk": "Поверніться до Мелісари"
+  },
+  "1514": {
+   "en": "MAIN QUEST",
+   "uk": "ГОЛОВНЕ ЗАВДАННЯ"
+  },
+  "1515": {
+   "en": "OPTIONAL QUEST",
+   "uk": "ДОДАТКОВЕ ЗАВДАННЯ"
+  },
+  "1516": {
+   "en": " (Completed)",
+   "uk": " (Завершено)"
+  },
+  "1517": {
+   "en": " (Failed)",
+   "uk": " (Провалено)"
+  },
+  "1518": {
+   "en": " UPDATE",
+   "uk": " ОНОВЛЕНО"
+  },
+  "1519": {
+   "en": " COMPLETED",
+   "uk": " ВИКОНАНО"
+  },
+  "1520": {
+   "en": " FAILED",
+   "uk": " ПРОВАЛЕНО"
+  },
+  "1521": {
+   "en": "Undercity",
+   "uk": "Підмісто"
+  },
+  "1525": {
+   "en": "Arcane Sanctuary",
+   "uk": "Святилище потаємних знань"
+  },
+  "1527": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1528": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1529": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1530": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1531": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1532": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1533": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1534": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1535": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1536": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1537": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "1538": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "1539": {
+   "en": "Spider Web Gate",
+   "uk": "Павутинна брама"
+  },
+  "1540": {
+   "en": "Spider Web Gate",
+   "uk": "Павутинна брама"
+  },
+  "1541": {
+   "en": "Spider Web Gate",
+   "uk": "Павутинна брама"
+  },
+  "1542": {
+   "en": "Spider Web Gate",
+   "uk": "Павутинна брама"
+  },
   "1567": {
    "en": "Gokrus",
    "uk": "Ґокрус"
   },
+  "1573": {
+   "en": "Torgo",
+   "uk": "Торґо"
+  },
+  "1574": {
+   "en": "Gnoll Warlord",
+   "uk": "Воєвода ґнолів"
+  },
+  "1576": {
+   "en": "Countess Spite",
+   "uk": "Графиня Злість"
+  },
+  "1577": {
+   "en": "Paron",
+   "uk": "Парон"
+  },
   "1589": {
    "en": "There's a Dark Ranger camp ahead. Let's check in with them first.",
-   "uk": "Попереду табір Темних вартових. Спершу навідаймося до них."
+   "uk": "Попереду табір темних слідопитів. Спершу зазирнімо до них."
   },
   "1590": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1598": {
    "en": "A vile sickness festers throughout these woods.",
-   "uk": "Ці ліси пройняті мерзенною хворобою."
+   "uk": "Ці ліси точить якась мерзенна хвороба."
   },
   "1599": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1611": {
    "en": "The Scourge's handiwork. They sought to blight all of Lordaeron.",
-   "uk": "Робота Погані. Вони прагнули спаплюжити весь Лордерон."
+   "uk": "Робота Скари. Вони хотіли вразити пошестю весь Лордерон."
   },
   "1612": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1613": {
    "en": "Now this land belongs to the Forsaken. We suffer neither the Scourge nor the living to intrude.",
-   "uk": "Тепер ця земля належить Відрекнутим. Ми не терпимо вторгнень ні Погані, ні живих."
+   "uk": "Тепер ця земля належить Відреченим. Ми не потерпимо тут ані Скари, ані живих."
   },
   "1614": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1620": {
    "en": "As one of the Forsaken, you may develop an affinity for spiders. But it would still be wise to approach them with caution.",
-   "uk": "Як один із Відрекнутих, ти можеш відчути приязнь до павуків. Та все ж мудро наближатися до них з обачністю."
+   "uk": "Як Відречений, ти, може, ще й полюбиш павуків. Та все одно підходь до них обережно."
   },
   "1621": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1624": {
    "en": "Murlocs. Foul creatures, but their scales are useful in alchemy.",
-   "uk": "Мурлоки. Огидні створіння, та їхня луска стане в пригоді в алхімії."
+   "uk": "Мурлоки. Гидкі створіння, але їхня луска корисна в алхімії."
   },
   "1625": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1629": {
    "en": "Anya, how did I end up in Putress’s apothecarium to begin with?",
-   "uk": "Аню, як я взагалі опинився в аптекаріумі Путреса?"
+   "uk": "Анія, а як я взагалі опинився в Аптекаріумі Гнилія?"
   },
   "1630": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1634": {
    "en": "You were among the Scourge forces that held the Capital City when Lady Sylvanas came to claim it.",
-   "uk": "Ти був серед сил Погані, що утримували Столицю, коли Леді Сильвана прийшла забрати її."
+   "uk": "Ти був серед військ Скари, що утримували Столицю, коли леді Сільвана прийшла її відвойовувати."
   },
   "1635": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1643": {
    "en": "After the battle, we gathered the remaining undead and sent them to Putress for... processing.",
-   "uk": "Після битви ми зібрали вцілілу нежить і відправили її до Путреса на... обробку."
+   "uk": "Після битви ми зібрали вцілілих невмерлих і відправили до Гнилія на... переробку."
   },
   "1644": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1648": {
    "en": "So I fought against Sylvanas when I was in the Scourge? And yet she welcomes me as one of the Forsaken?",
-   "uk": "Тобто я бився проти Сильвани, коли був у Погані? І все ж вона приймає мене як одного з Відрекнутих?"
+   "uk": "Тобто в лавах Скари я бився проти Сільвани? І вона все одно прийняла мене до Відречених?"
   },
   "1649": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1653": {
    "en": "She understands all too well what it means to be forced to do the Lich King’s bidding.",
-   "uk": "Вона аж надто добре розуміє, що означає бути змушеним коритися волі Короля-ліча."
+   "uk": "Вона надто добре знає, як це — коли тебе змушують виконувати волю Короля-Ліча."
   },
   "1654": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1657": {
    "en": "How could she turn away a newly awakened Forsaken, no matter what they had done before?",
-   "uk": "Хіба могла б вона відвернутися від щойно пробудженого Відрекнутого, хай що той робив раніше?"
+   "uk": "Хіба могла вона відвернутися від щойно пробудженого Відреченого, хай що б той накоїв раніше?"
   },
   "1658": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1660": {
    "en": "What about you, Anya? How did you join the Forsaken?",
-   "uk": "А ти, Аню? Як ти приєдналася до Відрекнутих?"
+   "uk": "А ти, Анія? Як ти потрапила до Відречених?"
   },
   "1661": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1663": {
    "en": "In life, I served under Sylvanas. We both died defending our kingdom against the Scourge. And we were both raised into undeath.",
-   "uk": "За життя я служила під началом Сильвани. Ми обидві загинули, боронячи наше королівство від Погані. І обидві були підняті в нежить."
+   "uk": "За життя я служила під началом Сільвани. Ми обидві загинули, боронячи своє королівство від Скари. І обидві повстали невмерлими."
   },
   "1664": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1668": {
    "en": "When I regained my free will, the Dark Lady offered me a place to belong. And for that, she has my eternal loyalty.",
-   "uk": "Коли я повернула собі волю, Темна Пані дала мені місце, де я своя. І за це вона має мою вічну відданість."
+   "uk": "Коли до мене повернулася свобода волі, Темна Пані дала мені місце, де я своя. І за це я довіку їй віддана."
   },
   "1669": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1673": {
    "en": "Do you remember what you were forced to do when you were under the Lich King’s control?",
-   "uk": "Ти пам'ятаєш, що тебе змушували робити, коли ти був під владою Короля-ліча?"
+   "uk": "Ти пам'ятаєш, що тебе змушували робити, коли ти була під владою Короля-Ліча?"
   },
   "1674": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1677": {
    "en": "Yes. But I will not discuss it, Garek. Not with you, nor with anyone else.",
-   "uk": "Так. Але я не говоритиму про це, Гареку. Ні з тобою, ні з будь-ким іншим."
+   "uk": "Так. Але обговорювати це я не буду, Ґареку. Ні з тобою, ні з будь-ким іншим."
   },
   "1678": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1681": {
    "en": "Reliving the past will not change it. Better to move forward without looking back.",
-   "uk": "Знову переживати минуле — не змінити його. Краще йти вперед, не озираючись."
+   "uk": "Скільки минуле не переживай, його не зміниш. Краще йти вперед і не озиратися."
   },
   "1682": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1686": {
    "en": "It seems many of the Forsaken have stories like yours. Cursed with undeath, seeking to make the most of a grim fate.",
-   "uk": "Схоже, багато Відрекнутих мають схожі на твою історії. Прокляті нежиттям, вони прагнуть узяти якнайбільше від похмурої долі."
+   "uk": "Схоже, багато Відречених мають такі історії, як твоя. Усі прокляті й намагаються знайти бодай щось добре у своїй похмурій долі."
   },
   "1687": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1691": {
    "en": "We are indeed united by our torment. The world sees us as monsters, and so we have only each other to rely upon.",
-   "uk": "Нас і справді об'єднують наші муки. Світ бачить у нас потвор, тож ми можемо покладатися лише одне на одного."
+   "uk": "Нас справді єднають наші муки. Для світу ми потвори, тож покладатися можемо лише одне на одного."
   },
   "1692": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1698": {
    "en": "Then I will endeavor to be reliable. For Lady Sylvanas, and for the Forsaken.",
-   "uk": "Тоді я намагатимуся бути надійним. Заради Леді Сильвани й заради Відрекнутих."
+   "uk": "Тоді я постараюся бути надійним. Заради леді Сільвани й заради Відречених."
   },
   "1699": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1703": {
    "en": "That’s everything Putress wants. Let’s head back to the Undercity.",
-   "uk": "Це все, що потрібно Путресу. Повертаймося до Підмістя."
+   "uk": "Це все, що просив Гнилій. Повертаймося до Підміста."
   },
   "1704": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1708": {
    "en": "Sticky webs! Gordo needs help!",
-   "uk": "Липке павутиння! Ґордо потрібна поміч!"
+   "uk": "Липка павутина! Ґордо треба допомога!"
   },
   "1709": {
    "en": "Gordo",
-   "uk": "Ґордо"
+   "uk": "Товстун Ґордо"
   },
   "1713": {
    "en": "Yet another fine mess, Gordo!",
@@ -197,27 +569,27 @@
   },
   "1714": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1716": {
    "en": "Gordo free! Going back to camp now!",
-   "uk": "Ґордо вільний! Тепер іде назад до табору!"
+   "uk": "Ґордо вільний! Ґордо йти до табору!"
   },
   "1717": {
    "en": "Gordo",
-   "uk": "Ґордо"
+   "uk": "Товстун Ґордо"
   },
   "1719": {
    "en": "Try not to wander off again.",
-   "uk": "Намагайся більше не блукати."
+   "uk": "І не здумай знову загубитися."
   },
   "1720": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1724": {
    "en": "Gordo collected a few goods while he was wandering out there. They might be worth a look.",
-   "uk": "Ґордо назбирав дещо з припасів, поки блукав там. Можливо, варто глянути."
+   "uk": "Ґордо назбирав усякої всячини, поки блукав лісом. Може, щось вам і згодиться."
   },
   "1725": {
    "en": "Melisara",
@@ -225,11 +597,11 @@
   },
   "1729": {
    "en": "The gnoll camp is to the south of here. Don’t die! Again.",
-   "uk": "Табір ґнолів на південь звідси. Не помри! Знову."
+   "uk": "Табір ґнолів на південь звідси. Дивіться не помріть! Знову."
   },
   "1730": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "1738": {
    "en": "We’re simply going to let them set up shop in the Undercity?",
@@ -237,115 +609,115 @@
   },
   "1739": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1740": {
    "en": "The Forsaken need supplies, which the goblins can provide. And if they’re reliant on the Undercity for protection...",
-   "uk": "Відрекнутим потрібні припаси, які можуть дати ґобліни. А якщо вони залежатимуть від Підмістя у захисті..."
+   "uk": "Відреченим потрібні припаси, а ґобліни можуть їх дати. І якщо вони залежатимуть від захисту Підміста..."
   },
   "1741": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1743": {
    "en": "Then the Dark Lady can negotiate their prices from a position of strength. Impressive, Bandarion.",
-   "uk": "...то Темна Пані зможе домовлятися про ціни з позиції сили. Вражає, Бандаріоне."
+   "uk": "Тоді Темна Пані торгуватиметься з ними з позиції сили. Вражає, Бандаріоне."
   },
   "1744": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1750": {
    "en": "The quarry is on the northern edge of the woods. Let’s move.",
-   "uk": "Каменоломня на північному краю лісу. Рушаймо."
+   "uk": "Каменоломня на північному краю лісу. Ходімо."
   },
   "1751": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1756": {
    "en": "It’s fortunate that Bernd remembers masonry from when he was alive. His skills will benefit the Undercity.",
-   "uk": "На щастя, Бернд пам'ятає мулярство ще з життя. Його вміння стануть у пригоді Підмісту."
+   "uk": "Добре, що Бернд не забув мулярського ремесла. Його вміння придасться Підмісту."
   },
   "1757": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1765": {
    "en": "One might say that there is value to be found in our former lives after all.",
-   "uk": "Можна сказати, що в наших колишніх життях таки є щось цінне."
+   "uk": "Виходить, наше колишнє життя таки чогось варте."
   },
   "1766": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1769": {
    "en": "Hmph. You speak quite knowingly about such things, for one who awakened so recently.",
-   "uk": "Гм. Ти доволі впевнено розмірковуєш про такі речі як для того, хто пробудився так нещодавно."
+   "uk": "Гм. Ти говориш зі знанням справи як для того, хто пробудився зовсім недавно."
   },
   "1770": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1771": {
    "en": "Yes, well. It’s like you said. I do catch on quickly, don’t I?",
-   "uk": "Так, ну. Як ти й казала. Я ж таки швидко второпую, чи не так?"
+   "uk": "Ну, ти ж сама казала. Я хапаю на льоту."
   },
   "1772": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1776": {
    "en": "Looks like the ogres have set up some fortifications.",
-   "uk": "Схоже, огри звели якісь укріплення."
+   "uk": "Схоже, оґри спорудили тут якісь укріплення."
   },
   "1777": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1779": {
    "en": "Then we have a choice to make. Either we attack head on, or we look for another way in.",
-   "uk": "Тоді нам треба вибрати. Або б'ємо в лоб, або шукаємо інший шлях усередину."
+   "uk": "Тоді треба вирішити: вдаримо в лоб чи пошукаємо інший вхід?"
   },
   "1780": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1785": {
    "en": "With their leader slain, the rest of the ogres will scatter into the hills.",
-   "uk": "Коли їхнього ватажка вбито, решта огрів розбіжиться пагорбами."
+   "uk": "Без ватажка решта оґрів розбіжиться по пагорбах."
   },
   "1786": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1788": {
    "en": "It’s good to know that this quarry will supply Bernd’s workforce.",
-   "uk": "Приємно знати, що ця каменоломня забезпечить Берндових робітників."
+   "uk": "Добре, що тепер робітники Бернда матимуть камінь."
   },
   "1789": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1793": {
    "en": "I suppose that’s one way to catch a fish. Let’s bring this ghoul back to Keever.",
-   "uk": "Що ж, це один зі способів зловити рибу. Відведімо цього гуля назад до Ківера."
+   "uk": "Що ж, можна ловити рибу й так. Відведімо цього вурдалака до Ківера."
   },
   "1794": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1798": {
    "en": "Looks like the ghoul survived the fight. Let’s bring it back to Keever.",
-   "uk": "Схоже, гуль пережив бій. Відведімо його назад до Ківера."
+   "uk": "Схоже, вурдалак уцілів у бою. Відведімо його до Ківера."
   },
   "1799": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1803": {
    "en": "The undead! Cut them apart and take their valuables!",
-   "uk": "Нежить! Порубайте їх і заберіть їхні цінності!"
+   "uk": "Невмерлі! Порубайте їх на шматки й заберіть усе цінне!"
   },
   "1804": {
    "en": "Bandit Lord",
@@ -353,15 +725,15 @@
   },
   "1806": {
    "en": "Well, these look like the parts Keever asked us to collect.",
-   "uk": "Що ж, схоже, це ті частини, які Ківер просив нас зібрати."
+   "uk": "Здається, це ті частини, які просив зібрати Ківер."
   },
   "1807": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1826": {
    "en": "Well enough. Though I do long for the comforts of my laboratory.",
-   "uk": "Непогано. Хоча я таки сумую за затишком своєї лабораторії."
+   "uk": "Загалом так. Хоча я сумую за затишком своєї лабораторії."
   },
   "1827": {
    "en": "Faranell",
@@ -369,7 +741,7 @@
   },
   "1838": {
    "en": "Anya, that idiot Gordo has gone missing again. Drag him back to camp if you find him, will you?",
-   "uk": "Аню, той бовдур Ґордо знову десь зник. Приволочи його назад до табору, якщо знайдеш, добре?"
+   "uk": "Анія, цей бевзь Ґордо знову десь зник. Притягни його до табору, якщо натрапиш, добре?"
   },
   "1839": {
    "en": "Melisara",
@@ -377,131 +749,131 @@
   },
   "1840": {
    "en": "How thoughtful of him. I trust things are going well here?",
-   "uk": "Як люб'язно з його боку. Сподіваюся, тут усе гаразд?"
+   "uk": "Який турботливий. У вас тут усе гаразд?"
   },
   "1841": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1842": {
    "en": "We’ll keep our eyes open. Dark Lady watch over you.",
-   "uk": "Будемо пильні. Нехай Темна Пані пильнує тебе."
+   "uk": "Ми пильнуватимемо. Хай береже тебе Темна Пані."
   },
   "1843": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1854": {
    "en": "Hey! We could use some help here! We’d make it worth your while!",
-   "uk": "Агов! Нам тут не завадила б поміч! Ми тобі віддячимо!"
+   "uk": "Гей! Нам би тут допомога не завадила! Ми віддячимо!"
   },
   "1855": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "1862": {
    "en": "Hmm. Go on.",
-   "uk": "Гм. Продовжуй."
+   "uk": "Гм. Кажи далі."
   },
   "1863": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1870": {
    "en": "We got ambushed by gnolls and had to abandon our inventory. If you get it back for us, we’ll give you a quarter of our stock.",
-   "uk": "На нас напали ґноли із засідки, і ми мусили кинути свій крам. Якщо повернеш його нам, віддамо тобі чверть наших запасів."
+   "uk": "На нас напали ґноли, і довелося покинути весь крам. Повернете його — віддамо вам чверть наших запасів."
   },
   "1871": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "1874": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Half?! That’s highway robbery![/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Половину?! Та це ж чистий грабунок![/\"Surprised\"]"
+   "uk": "Половину?! Та це ж грабіж серед білого дня!"
   },
   "1875": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "1878": {
    "en": "Well... we've already been robbed once today. All right, deal.",
-   "uk": "Ну... нас сьогодні вже раз пограбували. Гаразд, домовились."
+   "uk": "Хоча... нас сьогодні вже раз пограбували. Гаразд, по руках."
   },
   "1879": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "1880": {
    "en": "Make it half or we walk away.",
-   "uk": "Половину — або ми йдемо."
+   "uk": "Половину, або ми йдемо."
   },
   "1881": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1891": {
    "en": "Hey, you did it! And our merchandise is still intact!",
-   "uk": "Агов, у тебе вийшло! І наш товар цілий!"
+   "uk": "О, ви впоралися! І наш товар цілісінький!"
   },
   "1892": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "1902": {
    "en": "Indeed. Now, about our payment.",
-   "uk": "Авжеж. Тепер щодо нашої платні."
+   "uk": "Авжеж. А тепер щодо оплати."
   },
   "1903": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1906": {
    "en": "Of course! We’d be glad to personally transport your half of the supplies to your, uh, Undercity, was it?",
-   "uk": "Звісно! Ми радо особисто доправимо вашу половину припасів до вашого, е-е, Підмістя, так?"
+   "uk": "Звісно! Ми залюбки особисто доправимо вашу половину до цього вашого... е-е... Підміста, так?"
   },
   "1907": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "1910": {
    "en": "What better way to show our appreciation to our new customers--I mean--gracious hosts?",
-   "uk": "Хіба є кращий спосіб засвідчити вдячність нашим новим покупцям--тобто--гостинним господарям?"
+   "uk": "Хіба є кращий спосіб віддячити нашим новим покупцям... тобто... гостинним господарям?"
   },
   "1911": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "1916": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]You sneaky little--[/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ах ти ж хитрий малий--[/\"Angry\"]"
+   "uk": "Ах ти ж пронирливий—"
   },
   "1917": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1922": {
    "en": "[\"Scared\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Whoa! You get your own payment for services rendered, of course! A small token of our gratitude![/\"Scared\"]",
-   "uk": "[\"Scared\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Овва! Ти, звісно ж, отримаєш власну винагороду за надані послуги! Маленький знак нашої вдячності![/\"Scared\"]"
+   "uk": "Ого! Звісно ж, ви отримаєте й власну платню за послуги! Невеличкий знак нашої вдячності!"
   },
   "1923": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "1926": {
    "en": "Which we graciously accept. The Forsaken will benefit from your wares. See you in the city.",
-   "uk": "Яку ми ласкаво приймаємо. Ваш крам стане Відрекнутим у пригоді. Побачимося в місті."
+   "uk": "Яку ми залюбки приймаємо. Ваш крам стане Відреченим у пригоді. Побачимося в місті."
   },
   "1927": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1929": {
    "en": "That ghoul appears to be fishing. I’ve never seen that before.",
-   "uk": "Цей гуль, здається, рибалить. Такого я ще не бачила."
+   "uk": "Цей вурдалак, здається, рибалить. Такого я ще не бачила."
   },
   "1930": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1932": {
    "en": "Quickly, after them!",
@@ -509,11 +881,383 @@
   },
   "1933": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
+  },
+  "1936": {
+   "en": "The once idyllic woods surrounding the Capital City and its satellite villages have become a dangerous stretch of wilderness in the aftermath of Lordaeron’s fall. Bandits, beasts, and the Scourge now make traversal through Tirisfal Glades a perilous undertaking.",
+   "uk": "Колись мирні ліси довкола Столиці та прилеглих сіл після падіння Лордерону перетворилися на небезпечну глушину. Через розбійників, звірів і Скару мандрувати Тірісфальським переліссям тепер — справа ризикована."
+  },
+  "1945": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "1946": {
+   "en": "|cff32CD32HINT|r - Your heroes have acquired a Talent Point!",
+   "uk": "|cff32CD32ПІДКАЗКА|r - Ваші герої отримали очко талантів!"
+  },
+  "1952": {
+   "en": "Gather your senses",
+   "uk": "Опануйте себе"
+  },
+  "1956": {
+   "en": "You have awakened to a new existence, both terrifying and disorienting. Remembering only your name, you have no idea who you are or what happened to you before this. Perhaps finding a way to make yourself feel useful can distract you from darker thoughts.",
+   "uk": "Ви отямилися в новому існуванні — моторошному й бентежному. Ви пам'ятаєте лише своє ім'я і гадки не маєте, ким були й що з вами сталося. Щоб відволіктися від похмурих думок, спробуйте стати комусь у пригоді."
+  },
+  "1958": {
+   "en": "Train with Anya and the deathguards",
+   "uk": "Потренуйтеся з Анією та стражами смерті"
+  },
+  "1960": {
+   "en": "Help Anya deliver a package in the Trade Quarter",
+   "uk": "Допоможіть Анії доставити пакунок до Торгового кварталу"
+  },
+  "1962": {
+   "en": "Capital City Ruins",
+   "uk": "Руїни Столиці"
+  },
+  "1964": {
+   "en": "Rescue the Forsaken",
+   "uk": "Врятуйте Відречених"
+  },
+  "1968": {
+   "en": "As the Lich King’s control over the Scourge wanes, increasing numbers of the undead regain their free will. Sylvanas has ordered you to go above ground to the ruins of the Capital City and guide these Forsaken to their new home.",
+   "uk": "Що слабшає влада Короля-Ліча над Скарою, то більше невмерлих повертають собі свободу волі. Сільвана наказала вам піднятися на поверхню, у руїни Столиці, і провести цих Відречених до їхньої нової домівки."
+  },
+  "1970": {
+   "en": "Travel to the Capital City Ruins",
+   "uk": "Вирушайте до Руїн Столиці"
+  },
+  "1972": {
+   "en": "Find and rescue new Forsaken",
+   "uk": "Знайдіть і врятуйте нових Відречених"
+  },
+  "1974": {
+   "en": "Return to Sylvanas",
+   "uk": "Поверніться до Сільвани"
+  },
+  "1976": {
+   "en": "Tirisfal Glades",
+   "uk": "Тірісфальське перелісся"
+  },
+  "1978": {
+   "en": "Apothecarium Supplies",
+   "uk": "Припаси для Аптекаріуму"
+  },
+  "1982": {
+   "en": "The Dark Lady has tasked Grand Apothecary Putress with the creation of powerful new constructs and concoctions to defend the Forsaken against the many foes who would see them destroyed. Do what you can to aid him.",
+   "uk": "Темна Пані доручила верховному аптекареві Гнилію створити могутніх конструктів і нові зілля, щоб захистити Відречених від численних ворогів, які прагнуть їхньої загибелі. Допоможіть йому, чим зможете."
+  },
+  "1984": {
+   "en": "Talk to Putress",
+   "uk": "Поговоріть із Гнилієм"
+  },
+  "1986": {
+   "en": "Travel to Tirisfal Glades",
+   "uk": "Вирушайте до Тірісфальського перелісся"
+  },
+  "1988": {
+   "en": "Gather Darkhound blood",
+   "uk": "Здобудьте кров темного гончака"
+  },
+  "1990": {
+   "en": "Gather Murloc Scales",
+   "uk": "Здобудьте луску мурлоків"
+  },
+  "1992": {
+   "en": "Gather Broodmother Venom",
+   "uk": "Здобудьте отруту матки виводку"
+  },
+  "1994": {
+   "en": "Return to Putress",
+   "uk": "Поверніться до Гнилія"
+  },
+  "1996": {
+   "en": "Bone and Stone",
+   "uk": "Кістка й камінь"
+  },
+  "2000": {
+   "en": "Bernd, a stonemason that you previously rescued from the Capital City ruins, now draws upon his expertise in the construction of the Undercity. But he can only do so much without a steady supply of materials, and he needs your help to procure them.",
+   "uk": "Бернд, муляр, якого ви врятували з руїн Столиці, тепер застосовує свій хист у розбудові Підміста. Але без постійного постачання матеріалів він мало що вдіє, тож йому потрібна ваша допомога."
+  },
+  "2002": {
+   "en": "Travel to Tirisfal Glades",
+   "uk": "Вирушайте до Тірісфальського перелісся"
+  },
+  "2004": {
+   "en": "Defeat the Ogre Lord in the quarry",
+   "uk": "Переможіть володаря оґрів у каменоломні"
+  },
+  "2008": {
+   "en": "One of Bernd’s excavation crews has gone missing. Investigate their disappearance and see if they are in need of rescue.",
+   "uk": "Одна з бригад Бернда зникла на розкопках. З'ясуйте, що сталося, і врятуйте робітників, якщо буде потрібно."
+  },
+  "2010": {
+   "en": "Check the excavation site",
+   "uk": "Огляньте місце розкопок"
+  },
+  "2012": {
+   "en": "Destroy the Scourge attacking the excavation site",
+   "uk": "Знищте загін Скари, що напав на місце розкопок"
+  },
+  "2016": {
+   "en": "Scourge invaders have breached the Undercity by way of the abandoned catacombs. Repel the invasion and protect the Forsaken from further aggression.",
+   "uk": "Загарбники зі Скари вдерлися до Підміста через покинуті катакомби. Відбийте вторгнення й захистіть Відречених."
+  },
+  "2018": {
+   "en": "Defeat the Scourge in the catacombs",
+   "uk": "Знищте сили Скари в катакомбах"
+  },
+  "2020": {
+   "en": "Report to Varimathras",
+   "uk": "Доповідайте Варіматрасу"
+  },
+  "2022": {
+   "en": "The Missing Dead",
+   "uk": "Зниклі мерці"
+  },
+  "2024": {
+   "en": "Into the Catacombs",
+   "uk": "У катакомби"
+  },
+  "2028": {
+   "en": "More Forsaken workers have gone missing in Undercity’s ventilation corridors. Determine if this heralds another potential incursion.",
+   "uk": "У вентиляційних коридорах Підміста зникли ще кілька Відречених-робітників. З'ясуйте, чи не провіщає це нового вторгнення."
+  },
+  "2030": {
+   "en": "Explore the ventilation corridors north of the Trade Quarter",
+   "uk": "Обстежте вентиляційні коридори на північ від Торгового кварталу"
+  },
+  "2032": {
+   "en": "Find the missing Forsaken",
+   "uk": "Знайдіть зниклих Відречених"
+  },
+  "2034": {
+   "en": "A Light in the Shadow",
+   "uk": "Світло в темряві"
+  },
+  "2038": {
+   "en": "The remnants of the disbanded Knights of the Silver Hand have discovered a point of entry into the Undercity. Find their base of operations and eliminate them before they can stage a full scale assault on the Forsaken.",
+   "uk": "Рештки розпущеного ордену лицарів Срібної Десниці знайшли вхід до Підміста. Відшукайте їхній табір і знищте їх, перш ніж вони підуть на Відречених повномасштабним штурмом."
+  },
+  "2040": {
+   "en": "Find the keys to open the door",
+   "uk": "Знайдіть ключі, щоб відчинити двері"
+  },
+  "2042": {
+   "en": "Defeat the Silver Hand Remnants",
+   "uk": "Знищте рештки Срібної Десниці"
+  },
+  "2044": {
+   "en": "A Spark of Light",
+   "uk": "Іскра Світла"
+  },
+  "2048": {
+   "en": "You have learned that the Silver Hand remnants are marshalling in a cathedral among the Capital City’s ruins. Make your preparations, infiltrate their stronghold, and end the threat they pose to the Undercity.",
+   "uk": "Ви дізналися, що рештки Срібної Десниці збирають сили в соборі серед руїн Столиці. Підготуйтеся, проникніть у їхню твердиню й покладіть край загрозі для Підміста."
+  },
+  "2050": {
+   "en": "Travel to the Cathedral",
+   "uk": "Дістаньтеся до собору"
+  },
+  "2052": {
+   "en": "Defeat the remnants of the Silver Hand",
+   "uk": "Знищте рештки Срібної Десниці"
+  },
+  "2054": {
+   "en": "The Cathedral",
+   "uk": "Собор"
+  },
+  "2058": {
+   "en": "Keever needs parts to assemble a new abomination, and since you were originally slated to be the source of those parts, it’s only fair that you help him find suitable replacements.",
+   "uk": "Ківерові потрібні частини тіла, щоб зібрати нове поганище. А оскільки спершу він розраховував на ваші, буде справедливо, якщо ви допоможете йому знайти заміну."
+  },
+  "2060": {
+   "en": "Defeat the Bandit Lord in Tirisfal Glades",
+   "uk": "Переможіть ватажка розбійників у Тірісфальському переліссі"
+  },
+  "2066": {
+   "en": "Return the collected body parts to Apothecary Keever",
+   "uk": "Віднесіть зібрані частини тіла аптекареві Ківеру"
+  },
+  "2068": {
+   "en": "Retrieve the remains of Grand Marshal Garithos in the Capital City Ruins",
+   "uk": "Заберіть останки великого маршала Ґарітоса з Руїн Столиці"
+  },
+  "2070": {
+   "en": "Pain Beyond Death",
+   "uk": "Біль після смерті"
+  },
+  "2074": {
+   "en": "Banshees haunt the ruins of the Capital City, tormented by the memories of their traumatic deaths at the hands of the Scourge. Help them return to their senses and join the Forsaken.",
+   "uk": "Руїнами Столиці блукають банші, яких мучать спогади про жахливу смерть від рук Скари. Допоможіть їм отямитися й приєднатися до Відречених."
+  },
+  "2076": {
+   "en": "Calm the Banshees",
+   "uk": "Заспокойте банші"
+  },
+  "2078": {
+   "en": "Keep an Eye Out",
+   "uk": "Око, що гуляє саме по собі"
+  },
+  "2082": {
+   "en": "You have met Edric Hollowgaze, a Forsaken who has lost his one magical eye deep within the sewers. Help him find it…or take it for yourself!",
+   "uk": "Ви зустріли Едріка Пустогляда — Відреченого, що загубив своє єдине магічне око десь глибоко у стоках. Допоможіть йому знайти пропажу... або заберіть око собі!"
+  },
+  "2084": {
+   "en": "Find Edric Hollowgaze’s Lost Eye",
+   "uk": "Знайдіть загублене око Едріка Пустогляда"
+  },
+  "2086": {
+   "en": "Return the Eye to Edric Hollowgaze",
+   "uk": "Поверніть око Едрікові Пустогляду"
+  },
+  "2088": {
+   "en": "Or equip the Eye for yourself",
+   "uk": "Або залиште око собі"
+  },
+  "2092": {
+   "en": "A goblin merchant caravan led by Glix Xizzix has been robbed by a pack of nearby gnolls. Defeat the gnolls and recover Glix’s stolen wares.",
+   "uk": "Караван ґобліна-торговця Ґлікса Ксіззікса пограбувала зграя ґнолів, що засіла неподалік. Здолайте грабіжників і поверніть украдений товар."
+  },
+  "2094": {
+   "en": "Highway Robbery",
+   "uk": "Розбій на дорозі"
+  },
+  "2096": {
+   "en": "Recover Glix’s stolen wares",
+   "uk": "Поверніть украдений товар Ґлікса"
+  },
+  "2098": {
+   "en": "The Plague Must Flow",
+   "uk": "Чума має текти"
+  },
+  "2102": {
+   "en": "Lady Sylvanas has tasked you with poisoning the Undercity’s canals so that they are rendered toxic to the living. Venture into the sewers and contaminate the reservoir.",
+   "uk": "Леді Сільвана доручила вам заразити чумою канали Підміста, щоб вони стали смертельно небезпечними для живих. Спустіться у стоки й отруйте воду у водосховищі."
+  },
+  "2104": {
+   "en": "Poison the water reservoir",
+   "uk": "Отруйте воду у водосховищі"
+  },
+  "2106": {
+   "en": "Return to Sylvanas",
+   "uk": "Поверніться до Сільвани"
+  },
+  "2108": {
+   "en": "Silverpine Forest",
+   "uk": "Сріблястий бір"
+  },
+  "2112": {
+   "en": "Glix’s driver for the Silverpine Sprint has unceremoniously blown himself up. Rise to the occasion and help Glix’s team win the race!",
+   "uk": "Гонщик Ґлікса, який мав їхати у «Сріблястому заїзді», несподівано сам себе підірвав. Виручіть Ґлікса й допоможіть його команді перемогти!"
+  },
+  "2114": {
+   "en": "Travel to Silverpine Forest",
+   "uk": "Вирушайте до Сріблястого бору"
+  },
+  "2116": {
+   "en": "Complete the race",
+   "uk": "Завершіть перегони"
+  },
+  "2118": {
+   "en": "Return to Glix for a reward",
+   "uk": "Поверніться до Ґлікса по винагороду"
+  },
+  "2120": {
+   "en": "The Silverpine Sprint",
+   "uk": "Сріблястий заїзд"
+  },
+  "2124": {
+   "en": "Spiders from nearby caves are preying upon the Forsaken’s laborers. Hunt and kill the Broodmother to end this menace.",
+   "uk": "Павуки з навколишніх печер полюють на робітників-Відречених. Знайдіть і вбийте матку виводку, щоб покласти цьому край."
+  },
+  "2126": {
+   "en": "Defeat the Broodmother west of the Trade Quarter",
+   "uk": "Убийте матку виводку на захід від Торгового кварталу"
+  },
+  "2128": {
+   "en": "The Widow’s Lair",
+   "uk": "Лігво Вдови"
+  },
+  "2132": {
+   "en": "Apothecary Keever theorizes that some ghouls may possess enough intelligence to be integrated into Forsaken society. He has asked you to trap any ghouls that show signs of such cognition.",
+   "uk": "Аптекар Ківер вважає, що деяким вурдалакам може вистачити розуму, щоб жити серед Відречених. Він просить вас зловити вурдалаків, які виявляють ознаки мислення."
+  },
+  "2134": {
+   "en": "Intelligent Behavior",
+   "uk": "Проблиски розуму"
+  },
+  "2136": {
+   "en": "Locate an intelligent ghoul in the sewers around the Undercity",
+   "uk": "Знайдіть розумного вурдалака у стоках довкола Підміста"
+  },
+  "2138": {
+   "en": "Retrieve lumber for the Industrious Ghoul",
+   "uk": "Роздобудьте деревину для працьовитого вурдалака"
+  },
+  "2140": {
+   "en": "Locate an intelligent ghoul in the Capital City Ruins",
+   "uk": "Знайдіть розумного вурдалака в Руїнах Столиці"
+  },
+  "2142": {
+   "en": "Lure the Studious Ghoul out of its hideout using a book",
+   "uk": "Виманіть допитливого вурдалака зі схованки за допомогою книги"
+  },
+  "2144": {
+   "en": "Locate an intelligent ghoul in Tirisfal Glades",
+   "uk": "Знайдіть розумного вурдалака в Тірісфальському переліссі"
+  },
+  "2146": {
+   "en": "Save the Foraging Ghoul from Murlocs",
+   "uk": "Врятуйте вурдалака-збирача від мурлоків"
+  },
+  "2148": {
+   "en": "Return to Apothecary Keever",
+   "uk": "Поверніться до аптекаря Ківера"
+  },
+  "2150": {
+   "en": "Relic Raiders",
+   "uk": "Шукачі реліквій"
+  },
+  "2154": {
+   "en": "Lexington Mortaim believes that a powerful artifact may still be located inside the city’s abandoned Arcane Sanctuary. Retrieve the artifact so that the Forsaken may benefit from studying it.",
+   "uk": "Лексінґтон Мортейм вважає, що в покинутому Святилищі потаємних знань міста й досі може зберігатися могутній артефакт. Принесіть його Відреченим для вивчення."
+  },
+  "2156": {
+   "en": "Find an entrance to the Arcane Sanctuary in the Capital City Ruins",
+   "uk": "Знайдіть вхід до Святилища потаємних знань у Руїнах Столиці"
+  },
+  "2158": {
+   "en": "Retrieve the Artifact",
+   "uk": "Роздобудьте артефакт"
+  },
+  "2160": {
+   "en": "Return the Artifact to Lexington Mortaim",
+   "uk": "Віднесіть артефакт Лексінґтонові Мортейму"
+  },
+  "2162": {
+   "en": "Gordo",
+   "uk": "Ґордо"
+  },
+  "2166": {
+   "en": "The banshee Melisara has informed you that Gordo, one of the camp’s abominations, has wandered into the forest and has yet to return. Keep an eye out for him.",
+   "uk": "Банші Мелісара розповіла вам, що Ґордо, одне з табірних поганищ, забрів у ліс і досі не повернувся. Пошукайте його."
+  },
+  "2168": {
+   "en": "Find Gordo",
+   "uk": "Знайдіть Ґордо"
+  },
+  "2169": {
+   "en": "To Undercity",
+   "uk": "До Підміста"
+  },
+  "2170": {
+   "en": "To Capital City Ruins",
+   "uk": "До Руїн Столиці"
   },
   "2177": {
    "en": "Anya, we’ve been expecting you. Putress sent us the list of reagents he requires.",
-   "uk": "Аню, ми чекали на тебе. Путрес надіслав нам список потрібних йому реагентів."
+   "uk": "Анія, ми на тебе чекали. Гнилій надіслав нам список потрібних реагентів."
   },
   "2178": {
    "en": "Faranell",
@@ -521,7 +1265,47 @@
   },
   "2184": {
    "en": "Me smash you!",
-   "uk": "Моя трощити тебе!"
+   "uk": "Моя тебе розчавить!"
+  },
+  "2192": {
+   "en": "|cffFFFF9F*grunts*",
+   "uk": "|cffFFFF9F*бурчить*"
+  },
+  "2194": {
+   "en": "|cffFFFF9F*grunts*",
+   "uk": "|cffFFFF9F*бурчить*"
+  },
+  "2196": {
+   "en": "|cffFFFF9F*grunts*",
+   "uk": "|cffFFFF9F*бурчить*"
+  },
+  "2198": {
+   "en": "|cffFFFF9F*grunts*",
+   "uk": "|cffFFFF9F*бурчить*"
+  },
+  "2200": {
+   "en": "|cffFFFF9F*grunts*",
+   "uk": "|cffFFFF9F*бурчить*"
+  },
+  "2202": {
+   "en": "Foraging Ghoul",
+   "uk": "Вурдалак-збирач"
+  },
+  "2210": {
+   "en": "Dizzy",
+   "uk": "Запаморочення"
+  },
+  "2211": {
+   "en": "Dizzy",
+   "uk": "Запаморочення"
+  },
+  "2217": {
+   "en": "Heroes take reduced damage from Piercing, Magic, and Siege attacks.",
+   "uk": "Герої отримують менше шкоди від пробивних, магічних та облогових атак."
+  },
+  "2219": {
+   "en": "Defeat the Alliance Remnants in the Capital City Ruins",
+   "uk": "Знищте рештки Альянсу в Руїнах Столиці"
   }
  }
 }

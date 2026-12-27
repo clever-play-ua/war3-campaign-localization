@@ -1,11 +1,511 @@
 {
  "map": "UndeadRE02",
  "locale": "ukUA",
- "note": "Machine UK draft for the site editor (EN->UK), game codes/tags preserved. Proofread via the in-page editor.",
+ "note": "RU-based re-translation checked against EN and the warcraft-in-ua dictionary, 2026-12-26; under review",
  "strings": {
+  "2": {
+   "en": "Act Two: A Scarlet Flame",
+   "uk": "Акт 2. Багряне полум'я"
+  },
+  "3": {
+   "en": "Blizzard Entertainment",
+   "uk": "Blizzard Entertainment"
+  },
+  "5": {
+   "en": "Forsaken",
+   "uk": "Відречені"
+  },
+  "18": {
+   "en": "Tomb",
+   "uk": "Гробниця"
+  },
+  "98": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "100": {
+   "en": "Elevator",
+   "uk": "Підйомник"
+  },
+  "102": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "104": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "154": {
+   "en": "Revive Apothecary",
+   "uk": "Воскресити аптекаря"
+  },
+  "155": {
+   "en": "Revive Apothecary",
+   "uk": "Воскресити аптекаря"
+  },
+  "156": {
+   "en": "Summon Apothecary",
+   "uk": "Викликати аптекаря"
+  },
+  "157": {
+   "en": "Cunning Hero, known for offensive and defensive versatility. Can learn Healing Spray, Chemical Rage, Acid Bomb and Transmute.|n|n|cffffcc00Attacks land and air units.|r",
+   "uk": "Підступний герой, вправний і в нападі, і в обороні. Може вивчити спрей зцілення, хімічну лють, кислотну бомбу та трансмутацію.|n|n|cffffcc00Атакує наземні та повітряні війська.|r"
+  },
+  "166": {
+   "en": "Scourge",
+   "uk": "Скара"
+  },
+  "167": {
+   "en": "Order of Silver Hand",
+   "uk": "Орден Срібної Десниці"
+  },
+  "168": {
+   "en": "Alliance",
+   "uk": "Альянс"
+  },
+  "185": {
+   "en": "Big Metal Cage",
+   "uk": "Велика металева клітка"
+  },
+  "187": {
+   "en": "Big Metal Cage",
+   "uk": "Велика металева клітка"
+  },
+  "201": {
+   "en": "Spiders",
+   "uk": "Павуки"
+  },
+  "204": {
+   "en": "Creeps",
+   "uk": "Монстри"
+  },
+  "224": {
+   "en": "To Trade Quarter",
+   "uk": "До Торгового кварталу"
+  },
+  "225": {
+   "en": "To Sewers",
+   "uk": "До стоків"
+  },
+  "226": {
+   "en": "To Lower City",
+   "uk": "До Нижнього міста"
+  },
+  "227": {
+   "en": "To Caves",
+   "uk": "До печер"
+  },
+  "228": {
+   "en": "To Catacombs",
+   "uk": "До катакомб"
+  },
+  "229": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "230": {
+   "en": "Elevator",
+   "uk": "Підйомник"
+  },
+  "456": {
+   "en": "Act Two",
+   "uk": "Акт другий"
+  },
+  "457": {
+   "en": "A Scarlet Flame",
+   "uk": "Багряне полум'я"
+  },
+  "503": {
+   "en": "Elevator can transport party to another area.",
+   "uk": "Підйомник може перевезти загін до іншої місцевості."
+  },
+  "522": {
+   "en": "Plague Rat",
+   "uk": "Чумний щур"
+  },
+  "523": {
+   "en": "Summon Plague Rat",
+   "uk": "Викликати чумного щура"
+  },
+  "558": {
+   "en": "Training Dummy",
+   "uk": "Тренувальний манекен"
+  },
+  "559": {
+   "en": "Rat Nest",
+   "uk": "Щуряче гніздо"
+  },
+  "560": {
+   "en": "Torch",
+   "uk": "Смолоскип"
+  },
+  "561": {
+   "en": "Purchase Torch",
+   "uk": "Купити смолоскип"
+  },
+  "568": {
+   "en": "Mutated Plague Rat",
+   "uk": "Чумний щур-мутант"
+  },
+  "569": {
+   "en": "Summon Plague Rat",
+   "uk": "Викликати чумного щура"
+  },
+  "575": {
+   "en": "Mograine",
+   "uk": "Моґрейн"
+  },
+  "576": {
+   "en": "Darion Mograine",
+   "uk": "Даріон Моґрейн"
+  },
+  "577": {
+   "en": "Revive Mograine",
+   "uk": "Воскресити Моґрейна"
+  },
+  "581": {
+   "en": "Knight",
+   "uk": "Лицар"
+  },
+  "583": {
+   "en": "Revive Mograine",
+   "uk": "Воскресити Моґрейна"
+  },
+  "585": {
+   "en": "Captain",
+   "uk": "Капітан"
+  },
+  "587": {
+   "en": "Revive Mograine",
+   "uk": "Воскресити Моґрейна"
+  },
+  "609": {
+   "en": "Forsaken",
+   "uk": "Відречені"
+  },
+  "610": {
+   "en": "Forsaken",
+   "uk": "Відречені"
+  },
+  "611": {
+   "en": "Meat Wagon Corpse",
+   "uk": "Труп для труповоза"
+  },
+  "615": {
+   "en": "Dummy",
+   "uk": "Манекен"
+  },
+  "635": {
+   "en": "Prone",
+   "uk": "Збито з ніг"
+  },
+  "636": {
+   "en": "Prone",
+   "uk": "Збито з ніг"
+  },
+  "797": {
+   "en": "Holy Aura",
+   "uk": "Свята аура"
+  },
+  "798": {
+   "en": "This unit is under the effects of Holy Aura; it takes reduced damage and gains bonus healing.",
+   "uk": "Ця одиниця під дією святої аури; вона отримує менше шкоди та більше зцілення."
+  },
+  "803": {
+   "en": "Possessed",
+   "uk": "Одержимість"
+  },
+  "810": {
+   "en": "Putress",
+   "uk": "Гнилій"
+  },
+  "811": {
+   "en": "Grand Apothecary",
+   "uk": "Верховний аптекар"
+  },
+  "853": {
+   "en": "Mysterious Concoction",
+   "uk": "Таємниче зілля"
+  },
+  "854": {
+   "en": "Purchase Mysterious Concoction",
+   "uk": "Купити таємниче зілля"
+  },
+  "874": {
+   "en": "Mind Control Pylon",
+   "uk": "Пілон контролю над свідомістю"
+  },
+  "877": {
+   "en": "Enrage",
+   "uk": "Шаленство"
+  },
+  "878": {
+   "en": "Enrage",
+   "uk": "Шаленство"
+  },
+  "879": {
+   "en": "Enraged",
+   "uk": "Розлючені"
+  },
+  "880": {
+   "en": "This unit is Enraged; its attack rate and movement speed are increased, and it attacks randomly.",
+   "uk": "Ця одиниця розлючена; вона швидше атакує та рухається, а цілі обирає навмання."
+  },
+  "881": {
+   "en": "Enraged",
+   "uk": "Розлючені"
+  },
+  "885": {
+   "en": "Gives immunity to mind control.",
+   "uk": "Дає імунітет до контролю над свідомістю."
+  },
+  "886": {
+   "en": "Mind Control Immunity",
+   "uk": "Імунітет до контролю над свідомістю"
+  },
+  "887": {
+   "en": "This unit is under the effects of Mind Control Immunity Aura; it has immunity to mind control.",
+   "uk": "Ця одиниця під дією аури імунітету; її розум неможливо взяти під контроль."
+  },
+  "891": {
+   "en": "Gives immunity to mind control.",
+   "uk": "Дає імунітет до контролю над свідомістю."
+  },
+  "893": {
+   "en": "Mind Control Immunity",
+   "uk": "Імунітет до контролю над свідомістю"
+  },
+  "894": {
+   "en": "This unit is under the effects of Mind Control Immunity Aura; it has immunity to mind control.",
+   "uk": "Ця одиниця під дією аури імунітету; її розум неможливо взяти під контроль."
+  },
+  "904": {
+   "en": "Scarlet Crusade",
+   "uk": "Багряний орден"
+  },
+  "914": {
+   "en": "Darion Mograine",
+   "uk": "Даріон Моґрейн"
+  },
+  "921": {
+   "en": "Judgment",
+   "uk": "Правосуддя"
+  },
+  "922": {
+   "en": "Judgment",
+   "uk": "Правосуддя"
+  },
+  "923": {
+   "en": "Judgment",
+   "uk": "Правосуддя"
+  },
+  "924": {
+   "en": "Judgment",
+   "uk": "Правосуддя"
+  },
+  "927": {
+   "en": "Stun Ability",
+   "uk": "Оглушення"
+  },
+  "928": {
+   "en": "Stun Ability",
+   "uk": "Оглушення"
+  },
+  "931": {
+   "en": "Judgment",
+   "uk": "Правосуддя"
+  },
+  "932": {
+   "en": "This unit will be judged if this debuff is not removed in time.",
+   "uk": "Якщо вчасно не зняти цей ефект, над одиницею звершиться правосуддя."
+  },
+  "933": {
+   "en": "Judgment",
+   "uk": "Правосуддя"
+  },
+  "935": {
+   "en": "This unit is Judged; its movement speed, attack rate and damage have been reduced.",
+   "uk": "Над цією одиницею звершено правосуддя; її швидкість пересування, швидкість атак та шкоду зменшено."
+  },
+  "938": {
+   "en": "This unit is standing on consecrated ground; its movement speed has been reduced temporarily.",
+   "uk": "Ця одиниця стоїть на освяченій землі; її швидкість пересування тимчасово зменшено."
+  },
+  "939": {
+   "en": "Consecration",
+   "uk": "Освячення"
+  },
+  "955": {
+   "en": "Putress",
+   "uk": "Гнилій"
+  },
+  "956": {
+   "en": "Grand Apothecary",
+   "uk": "Верховний аптекар"
+  },
+  "957": {
+   "en": "Revive Apothecary",
+   "uk": "Воскресити аптекаря"
+  },
+  "958": {
+   "en": "Revive Apothecary",
+   "uk": "Воскресити аптекаря"
+  },
+  "959": {
+   "en": "Summon Apothecary",
+   "uk": "Викликати аптекаря"
+  },
+  "960": {
+   "en": "Cunning Hero, known for offensive and defensive versatility. Can learn Healing Spray, Chemical Rage, Acid Bomb and Transmute.|n|n|cffffcc00Attacks land and air units.|r",
+   "uk": "Підступний герой, вправний і в нападі, і в обороні. Може вивчити спрей зцілення, хімічну лють, кислотну бомбу та трансмутацію.|n|n|cffffcc00Атакує наземні та повітряні війська.|r"
+  },
+  "962": {
+   "en": "Chain Post",
+   "uk": "Стовп із ланцюгом"
+  },
+  "964": {
+   "en": "Grand Inquisitor",
+   "uk": "Великий інквізитор"
+  },
+  "965": {
+   "en": "Holy Protection",
+   "uk": "Священний захист"
+  },
+  "966": {
+   "en": "This unit takes half damage from all damage sources.",
+   "uk": "Ця одиниця отримує вдвічі менше шкоди з усіх джерел."
+  },
+  "985": {
+   "en": "Strange Obelisk",
+   "uk": "Дивний обеліск"
+  },
+  "999": {
+   "en": "Take the elevator to:",
+   "uk": "Дістатися підйомником до:"
+  },
+  "1001": {
+   "en": "Stay Here",
+   "uk": "Лишитися тут"
+  },
+  "1035": {
+   "en": "Explosive Barrel",
+   "uk": "Бочка з вибухівкою"
+  },
+  "1069": {
+   "en": "Experiments",
+   "uk": "Піддослідні"
+  },
+  "1076": {
+   "en": "Unstable Mutant",
+   "uk": "Нестабільний мутант"
+  },
+  "1077": {
+   "en": "Giant Zombie",
+   "uk": "Велетенський зомбі"
+  },
+  "1079": {
+   "en": "Enlargened Abomination",
+   "uk": "Збільшене поганище"
+  },
+  "1082": {
+   "en": "Causes this unit to attack, dealing damage to all units in a conal area, knocking them back. Large units are knocked back shorter distance unless severely damaged.",
+   "uk": "Одиниця завдає удару, що ранить і відкидає всіх у конусі перед нею. Великі одиниці відкидає на меншу відстань, якщо вони не тяжко поранені."
+  },
+  "1105": {
+   "en": "Enraged Banshee",
+   "uk": "Розлючена банші"
+  },
+  "1106": {
+   "en": "Vespera Shrikecry",
+   "uk": "Веспера Лихозойк"
+  },
+  "1107": {
+   "en": "Revive Enraged Banshee",
+   "uk": "Воскресити розлючену банші"
+  },
+  "1108": {
+   "en": "Spectre",
+   "uk": "Примара"
+  },
+  "1109": {
+   "en": "Garek's Soul",
+   "uk": "Душа Ґарека"
+  },
+  "1112": {
+   "en": "Anya's Soul",
+   "uk": "Душа Анії"
+  },
+  "1115": {
+   "en": "Leonid's Soul",
+   "uk": "Душа Леоніда"
+  },
+  "1118": {
+   "en": "Souls",
+   "uk": "Душі"
+  },
+  "1141": {
+   "en": "This is a soul, if it is absorbed, the owner of the soul loses a piece of themselves",
+   "uk": "Це душа. Якщо її поглинути, власник душі втратить частку себе."
+  },
+  "1142": {
+   "en": "This is a soul, if it is absorbed, the owner of the soul loses a piece of themselves",
+   "uk": "Це душа. Якщо її поглинути, власник душі втратить частку себе."
+  },
+  "1144": {
+   "en": "Trader",
+   "uk": "Торговець"
+  },
+  "1145": {
+   "en": "Dirk",
+   "uk": "Дірк"
+  },
+  "1146": {
+   "en": "Fiona",
+   "uk": "Фіона"
+  },
+  "1147": {
+   "en": "Trader",
+   "uk": "Торговка"
+  },
+  "1150": {
+   "en": "Trader",
+   "uk": "Торговець"
+  },
+  "1151": {
+   "en": "Fred",
+   "uk": "Фред"
+  },
+  "1153": {
+   "en": "Trader",
+   "uk": "Торговка"
+  },
+  "1255": {
+   "en": "Monstrous Experiment",
+   "uk": "Потворний піддослідний"
+  },
+  "1258": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "1287": {
+   "en": "Regenerative Compound",
+   "uk": "Регенеративна суміш"
+  },
+  "1288": {
+   "en": "A bioactive reagent stimulates rapid regeneration, restoring health and mana over time.",
+   "uk": "Біоактивний реагент пришвидшує регенерацію, з часом відновлюючи здоров'я та ману."
+  },
+  "1289": {
+   "en": "Regenerative Compound",
+   "uk": "Регенеративна суміш"
+  },
+  "1290": {
+   "en": "Regenerative Compound",
+   "uk": "Регенеративна суміш"
+  },
   "1455": {
    "en": "Rats are nesting in the central elevator shaft, and slimes keep pouring out of a leak in the main sewer pipe. Can you help me out?",
-   "uk": "Щури гніздяться в шахті центрального підйомника, а зі щілини в головній каналізаційній трубі без упину лізе слиз. Можеш мені допомогти?"
+   "uk": "У центральній шахті підйомника гніздяться щури, а з пробитої головної труби стоків лізуть слизняки. Допоможете?"
   },
   "1456": {
    "en": "Bernd",
@@ -13,23 +513,23 @@
   },
   "1460": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]You’re asking the captain of the guard to engage in pest control?[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ти просиш капітана варти зайнятися винищенням шкідників?[/\"Squint\"]"
+   "uk": "Ти просиш капітана варти ганяти шкідників?"
   },
   "1461": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1466": {
    "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]To be honest, I could use the exercise. Leave it to me, Bernd.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Чесно кажучи, розім'ятися мені не завадить. Полиш це на мене, Бернде.[/\"Happy\"]"
+   "uk": "Чесно кажучи, мені не завадить розім'ятися. Лиши це мені, Бернде."
   },
   "1467": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1470": {
    "en": "I can’t make sense of it! There must be a reason the main pipeline has sustained so many fissures...",
-   "uk": "Не можу цього збагнути! Має ж бути причина, чому в головному трубопроводі стільки тріщин..."
+   "uk": "Нічого не розумію! Має ж бути причина, чому головна труба так потріскалася..."
   },
   "1471": {
    "en": "Bernd",
@@ -37,7 +537,7 @@
   },
   "1475": {
    "en": "I’m going to check the walls. Something must be causing damage to the pipes.",
-   "uk": "Піду огляну стіни. Щось таки ушкоджує труби."
+   "uk": "Піду огляну стіни. Щось, певно, пошкоджує труби."
   },
   "1476": {
    "en": "Bernd",
@@ -45,31 +545,31 @@
   },
   "1480": {
    "en": "We’re coming with you. If there are more--",
-   "uk": "Ми йдемо з тобою. Якщо там є ще--"
+   "uk": "Ми з тобою. Якщо там є ще—"
   },
   "1481": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1485": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Wait. Do you hear that?[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Стривайте. Ви це чуєте?[/\"Squint\"]"
+   "uk": "Стривайте. Чуєте?"
   },
   "1486": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1490": {
    "en": "<Grunt of pain and surprise.>",
-   "uk": "<Крик болю й несподіванки.>"
+   "uk": "<Скрикує від болю й несподіванки.>"
   },
   "1491": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1495": {
    "en": "We’ve breached the Undercity! These wretches will fall to the Scarlet Crusade!",
-   "uk": "Ми прорвалися в Підмістя! Ці нікчеми загинуть від рук Багряного хрестового походу!"
+   "uk": "Ми прорвалися до Підміста! Ці нікчеми загинуть від руки Багряного ордену!"
   },
   "1496": {
    "en": "Scarlet Crusader",
@@ -77,63 +577,63 @@
   },
   "1501": {
    "en": "Garek, wait!",
-   "uk": "Гареку, стій!"
+   "uk": "Ґареку, стій!"
   },
   "1502": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1505": {
    "en": "Agh! It burns!",
-   "uk": "Ай! Пече!"
+   "uk": "А-а! Пече!"
   },
   "1506": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1509": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]The coward escaped.[/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Боягуз утік.[/\"Angry\"]"
+   "uk": "Цей боягуз утік."
   },
   "1510": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1514": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Then with any luck, the attack on the Undercity has ended.[/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Тоді, якщо пощастить, напад на Підмістя скінчився.[/\"Angry\"]"
+   "uk": "Тоді, сподіваюся, напад на Підмісто відбито."
   },
   "1515": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1519": {
    "en": "I think it’s time we reported to Sylvanas.",
-   "uk": "Гадаю, час доповісти Сильвані."
+   "uk": "Гадаю, час доповісти Сільвані."
   },
   "1520": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1528": {
    "en": "The Undercity is secure, but the damage from the attack is... extensive.",
-   "uk": "Підмістя в безпеці, та збитки від нападу... чималі."
+   "uk": "Підмісто відстояли, але руйнування... чималі."
   },
   "1529": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1543": {
    "en": "It will be done, Dark Lady.",
-   "uk": "Так і буде, Темна Пані."
+   "uk": "Буде виконано, Темна Пані."
   },
   "1544": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1547": {
    "en": "Captain Bandarion, I am once again in need of your aid.",
-   "uk": "Капітане Бандаріоне, мені знову потрібна твоя поміч."
+   "uk": "Капітане Бандаріоне, мені знову потрібна ваша допомога."
   },
   "1548": {
    "en": "Bernd",
@@ -141,7 +641,7 @@
   },
   "1552": {
    "en": "The Scarlet Crusade used explosives to blast their way into the city. In doing so, they uncovered a network of old mining tunnels.",
-   "uk": "Багряний хрестовий похід скористався вибухівкою, щоб пробитися в місто. І цим вони оголили мережу старих рудникових тунелів."
+   "uk": "Щоб пробитися до міста, Багряний орден використав вибухівку. І вибух відкрив мережу старих шахтарських тунелів."
   },
   "1553": {
    "en": "Bernd",
@@ -149,7 +649,7 @@
   },
   "1559": {
    "en": "Rather than fortifying them, I think it would be wiser to seal them off with some explosives of our own.",
-   "uk": "Замість укріплювати їх, гадаю, мудріше було б запечатати їх нашою власною вибухівкою."
+   "uk": "Гадаю, замість укріплювати тунелі, розумніше завалити їх нашою власною вибухівкою."
   },
   "1560": {
    "en": "Bernd",
@@ -157,23 +657,23 @@
   },
   "1563": {
    "en": "Sounds like a plan. You give us the bombs, and we’ll make sure no one uses those tunnels again.",
-   "uk": "Звучить непогано. Ти даєш нам бомби, а ми подбаємо, щоб ніхто більше не скористався тими тунелями."
+   "uk": "Гарний план. З тебе бомби, а ми подбаємо, щоб цими тунелями більше ніхто не скористався."
   },
   "1564": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1577": {
    "en": "So you need our help to clean up your little mess? One might think you’d try asking more nicely.",
-   "uk": "То тобі потрібна наша поміч, щоб прибрати твій невеличкий безлад? Можна було б і ввічливіше просити."
+   "uk": "То ти накоїв лиха, а нам прибирати? Міг би й чемніше попросити."
   },
   "1578": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1591": {
    "en": "Bandarion, Anya. We have a situation in the Mage Quarter. One of the banshees has gone berserk.",
-   "uk": "Бандаріоне, Аню. У нас клопіт у Магічному кварталі. Одна з банші оскаженіла."
+   "uk": "Бандаріоне, Анія. У Кварталі магії клопіт. Одна з банші оскаженіла."
   },
   "1592": {
    "en": "Varimathras",
@@ -181,7 +681,7 @@
   },
   "1596": {
    "en": "The mages say that a damaged mind control pylon has driven her mad. Frankly, I care not for the cause.",
-   "uk": "Маги кажуть, що її звело з розуму ушкоджене пілоном керування свідомістю. Відверто кажучи, причина мене не обходить."
+   "uk": "Маги кажуть, що її звів з розуму пошкоджений пілон контролю над свідомістю. Як на мене, причина не має значення."
   },
   "1597": {
    "en": "Varimathras",
@@ -189,7 +689,7 @@
   },
   "1601": {
    "en": "Deal with this as you see fit. Should you have to exterminate the rampant banshee, then so be it.",
-   "uk": "Дійте, як вважаєте за потрібне. Якщо доведеться винищити скажену банші — хай буде так."
+   "uk": "Вирішуйте це, як знаєте. Якщо доведеться знищити цю скажену банші — хай так і буде."
   },
   "1602": {
    "en": "Varimathras",
@@ -197,15 +697,15 @@
   },
   "1605": {
    "en": "Hopefully, it won’t come to that. Leave this to us, Varimathras.",
-   "uk": "Сподіваюся, до цього не дійде. Полиш це на нас, Варіматрасе."
+   "uk": "Сподіваюся, до цього не дійде. Лиши це нам, Варіматрасе."
   },
   "1606": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1614": {
    "en": "Forgive my intrusion, Lady Windrunner. The circumstances demand it.",
-   "uk": "Пробачте за вторгнення, Леді Віндранер. Обставини цього вимагають."
+   "uk": "Пробачте за вторгнення, леді Вітрогін. Цього вимагають обставини."
   },
   "1615": {
    "en": "Leonid",
@@ -213,39 +713,39 @@
   },
   "1619": {
    "en": "We’ve pushed back the Scarlet Crusade, but they gather strength within their monastery.",
-   "uk": "Ми відкинули Багряний хрестовий похід, та вони набираються сил у своєму монастирі."
+   "uk": "Ми відкинули Багряний орден, але вони збирають сили у своєму монастирі."
   },
   "1620": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1624": {
    "en": "Leonid has been monitoring their movements and can show our troops where to strike.",
-   "uk": "Леонід стежив за їхніми переміщеннями й може вказати нашому війську, куди бити."
+   "uk": "Леонід стежив за їхніми пересуваннями й покаже нашим військам, куди вдарити."
   },
   "1625": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1634": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]I am loathe to trust anyone who serves the Light. Much less one who deserted his own people.[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Мені гидко довіряти будь-кому, хто служить Світлу. А надто тому, хто зрікся власного народу.[/\"Squint\"]"
+   "uk": "Мені гидко довіряти тим, хто служить Світлу. А надто тому, хто кинув своїх."
   },
   "1635": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1639": {
    "en": "But... Leonid has proven to be reliable. And he put himself in peril to defend our villages.",
-   "uk": "Та... Леонід довів, що на нього можна покластися. І він наражав себе на небезпеку, захищаючи наші села."
+   "uk": "Але... Леонід довів, що на нього можна покластися. І він ризикував собою, захищаючи наші села."
   },
   "1640": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1648": {
    "en": "Captain Bandarion, if you’re headed to the surface again, I have a small request for you.",
-   "uk": "Капітане Бандаріоне, якщо ти знову прямуєш на поверхню, маю до тебе невеличке прохання."
+   "uk": "Капітане Бандаріоне, якщо ви знову йдете на поверхню, маю до вас невеличке прохання."
   },
   "1649": {
    "en": "Bernd",
@@ -253,7 +753,7 @@
   },
   "1653": {
    "en": "The Dark Lady has tasked me with repairing the villages that were attacked by the Scarlet Crusade.",
-   "uk": "Темна Пані доручила мені відбудувати села, що зазнали нападу Багряного хрестового походу."
+   "uk": "Темна Пані доручила мені відбудувати села, на які напав Багряний орден."
   },
   "1654": {
    "en": "Bernd",
@@ -261,7 +761,7 @@
   },
   "1658": {
    "en": "But before I can start, I need a detailed report of the damage so I can plan accordingly. Can you gather that information for me?",
-   "uk": "Та перш ніж братися до роботи, мені потрібен докладний звіт про збитки, щоб усе правильно спланувати. Можеш зібрати для мене ці відомості?"
+   "uk": "Але перш ніж почати, мені треба докладно знати, що саме зруйновано. Чи не могли б ви зібрати для мене ці відомості?"
   },
   "1659": {
    "en": "Bernd",
@@ -269,31 +769,31 @@
   },
   "1663": {
    "en": "Of course. I’ll check in with the villagers and get back to you.",
-   "uk": "Звісно. Розпитаю селян і повернуся до тебе."
+   "uk": "Звісно. Я розпитаю селян і повернуся до тебе."
   },
   "1664": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1672": {
    "en": "What is it now, Putress?",
-   "uk": "Що там знову, Путресе?"
+   "uk": "Що цього разу, Гнилію?"
   },
   "1673": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1687": {
    "en": "Very well. But this had better be worth it, Putress.",
-   "uk": "Гаразд. Але хай воно того вартує, Путресе."
+   "uk": "Гаразд. Але хай воно буде того варте, Гнилію."
   },
   "1688": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1691": {
    "en": "I can’t thank you enough. Here, you’ll need these torches to burn the rat nests.",
-   "uk": "Не знаю, як тобі й дякувати. Ось, тобі знадобляться ці смолоскипи, щоб випалити щурячі гнізда."
+   "uk": "Не знаю, як вам і дякувати. Ось, візьміть смолоскипи, щоб спалити щурячі гнізда."
   },
   "1692": {
    "en": "Bernd",
@@ -301,199 +801,199 @@
   },
   "1700": {
    "en": "That’s all of the rats. Let’s move onto the slimes.",
-   "uk": "Це всі щури. Берімося за слиз."
+   "uk": "Зі щурами все. Берімося за слизняків."
   },
   "1701": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1704": {
    "en": "That should be everything. Let’s head back to the War Quarter.",
-   "uk": "Схоже, це все. Вертаймося до Воєнного кварталу."
+   "uk": "Здається, це все. Повертаймося до Кварталу війни."
   },
   "1705": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1708": {
    "en": "I can hardly believe how much we’ve built up the Undercity over the past year.",
-   "uk": "Аж не віриться, як сильно ми розбудували Підмістя за останній рік."
+   "uk": "Аж не віриться, як ми розбудували Підмісто за останній рік."
   },
   "1709": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1713": {
    "en": "It helps that our workers need neither food nor sleep.",
-   "uk": "Допомагає те, що нашим робітникам не потрібні ні їжа, ні сон."
+   "uk": "Добре, що нашим робітникам не потрібні ні їжа, ні сон."
   },
   "1714": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1717": {
    "en": "I see a lever on the pipe. Pulling it should stop the flow and prevent more slimes from emerging.",
-   "uk": "Бачу на трубі важіль. Якщо його потягнути, потік має спинитися й не випускати більше слизу."
+   "uk": "Бачу на трубі важіль. Він має перекрити воду, і слизняки більше не лізтимуть."
   },
   "1718": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1721": {
    "en": "That should do it. Let’s head back to the War Quarter.",
-   "uk": "Оце має спрацювати. Вертаймося до Воєнного кварталу."
+   "uk": "От і все. Повертаймося до Кварталу війни."
   },
   "1722": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1725": {
    "en": "That should take care of the slimes. Now to clear out the rats.",
-   "uk": "Це має впоратися зі слизом. Тепер — вичистити щурів."
+   "uk": "Зі слизняками покінчено. Тепер щури."
   },
   "1726": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1729": {
    "en": "Bernd will be glad to hear that his work can resume.",
-   "uk": "Бернд зрадіє, почувши, що його роботу можна відновити."
+   "uk": "Бернд зрадіє, що може працювати далі."
   },
   "1730": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1734": {
    "en": "True. Though it’s strange... his crews have never encountered issues like these before.",
-   "uk": "Так. Хоча це дивно... його бригади ще ніколи не стикалися з такими негараздами."
+   "uk": "Твоя правда. Та все одно дивно... Його робітники ще ніколи не стикалися з таким."
   },
   "1735": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1738": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]We’re under attack! Deathguards, to arms![/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]На нас напали! Вартові Смерті, до зброї![/\"Angry\"]"
+   "uk": "На нас напали! Стражі смерті, до зброї!"
   },
   "1739": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1742": {
    "en": "Hold the line! Anya and I will secure the rest of the Undercity!",
-   "uk": "Тримайте стрій! Ми з Анею захистимо решту Підмістя!"
+   "uk": "Тримати стрій! Ми з Анією захистимо решту Підміста!"
   },
   "1743": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1748": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]I will not meet my end in this unholy hovel![/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Я не загину в цій нечестивій норі![/\"Angry\"]"
+   "uk": "Я не загину в цій нечестивій норі!"
   },
   "1749": {
    "en": "Scarlet Commander Mograine",
-   "uk": "Багряний командир Мограйн"
+   "uk": "Багряний командир Моґрейн"
   },
   "1750": {
    "en": "Anya. Captain Bandarion. Report.",
-   "uk": "Аня. Капітане Бандаріоне. Доповідайте."
+   "uk": "Анія. Капітане Бандаріоне. Доповідайте."
   },
   "1751": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1754": {
    "en": "We are beset by those who seek our destruction. The Forsaken villages across Tirisfal may be in grave danger.",
-   "uk": "На нас напосілися ті, хто прагне нашого знищення. Села Відрекнутих по всьому Тирисфалю можуть бути в тяжкій небезпеці."
+   "uk": "Нас обступили ті, хто прагне нашої загибелі. Селам Відречених по всьому Тірісфалю може загрожувати смертельна небезпека."
   },
   "1755": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1760": {
    "en": "The Scarlet Crusade must be eliminated. Tend to the crises here if you so desire, but do not tarry in your pursuit of the zealots.",
-   "uk": "Багряний хрестовий похід має бути знищений. Дайте лад тутешнім клопотам, якщо бажаєте, але не баріться в гонитві за фанатиками."
+   "uk": "Багряний орден треба знищити. Можете спершу дати лад тутешнім справам, але не зволікайте з полюванням на фанатиків."
   },
   "1761": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1762": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Leonid Barthalomew. I had not expected to see you in these halls again.[/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Леонід Бартоломью. Не чекала побачити тебе в цих залах знову.[/\"Surprised\"]"
+   "uk": "Леонід Бартоломей. Не чекала знову побачити тебе в цих стінах."
   },
   "1763": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1766": {
    "en": "I see. And what say you, Anya? Can we trust Leonid in this matter?",
-   "uk": "Розумію. А що скажеш ти, Аню? Чи можемо ми довіряти Леоніду в цій справі?"
+   "uk": "Зрозуміло. А що скажеш ти, Анія? Чи можна довіряти Леонідові в цій справі?"
   },
   "1767": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1772": {
    "en": "Very well. Let the Scarlet Crusade rue the day they made enemies of the Forsaken.",
-   "uk": "Гаразд. Нехай Багряний хрестовий похід пошкодує про день, коли нажив собі ворогів в особі Відрекнутих."
+   "uk": "Гаразд. Нехай Багряний орден прокляне той день, коли зробив Відречених своїми ворогами."
   },
   "1773": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1776": {
    "en": "Anya, Garek. Those Scarlet buffoons broke into my lab and set one of my experiments loose!",
-   "uk": "Аню, Гареку. Ці багряні бовдури вломилися в мою лабораторію й випустили один із моїх піддослідних!"
+   "uk": "Анія, Ґареку. Ці багряні бовдури вдерлися до моєї лабораторії й випустили на волю один з експериментів!"
   },
   "1777": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1780": {
    "en": "I can’t have that specimen running rampant through the Undercity. Find and contain it at once!",
-   "uk": "Я не можу допустити, щоб той зразок гасав по всьому Підмісту. Негайно знайдіть і стримайте його!"
+   "uk": "Не можна, щоб він гасав по всьому Підмісту. Негайно знайдіть його й посадіть під замок!"
   },
   "1781": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1788": {
    "en": "Ah, just the laborers I was hoping to see.",
-   "uk": "А, саме ті роботяги, яких я й сподівався побачити."
+   "uk": "О, саме ті роботяги, яких я й сподівався побачити."
   },
   "1789": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1792": {
    "en": "Surely you’ve noticed that some of Tirisfal’s fauna have undergone strange transformations as of late.",
-   "uk": "Ти ж, напевно, помітив, що останнім часом дещо з тирисфальської фауни зазнало дивних перетворень."
+   "uk": "Ви, певно, помітили, що з деякими тваринами Тірісфалю останнім часом сталися дивні перетворення."
   },
   "1793": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1798": {
    "en": "I would very much like to study their blood. Procure some for me, and you will be well compensated.",
-   "uk": "Я б дуже хотів вивчити їхню кров. Роздобудь мені трохи — і будеш добре винагороджений."
+   "uk": "Я б дуже хотів дослідити їхню кров. Роздобудьте її трохи, і я щедро віддячу."
   },
   "1799": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1809": {
    "en": "The War Quarter is blocked by rubble. We’ll need to load up the meat wagons to clear the way.",
-   "uk": "Воєнний квартал завалено уламками. Нам доведеться завантажити м'ясні вози, щоб розчистити шлях."
+   "uk": "Прохід до Кварталу війни завалено. Треба зарядити труповози, щоб розчистити шлях."
   },
   "1810": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1817": {
    "en": "Garithos kill humans! Kill them dead!",
-   "uk": "Ґарітос убивати людей! Убивати їх до смерті!"
+   "uk": "Ґарітос убивати людей! Убивати насмерть!"
   },
   "1818": {
    "en": "Garithos",
@@ -501,131 +1001,131 @@
   },
   "1822": {
    "en": "With us, Garithos!",
-   "uk": "З нами, Ґарітосе!"
+   "uk": "За нами, Ґарітосе!"
   },
   "1823": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1881": {
    "en": "Captain Bandarion! We’ll hold this room while you push forward.",
-   "uk": "Капітане Бандаріоне! Ми втримаємо цю залу, поки ти просуватимешся вперед."
+   "uk": "Капітане Бандаріоне! Ми втримаємо цю залу, а ви пробивайтеся далі."
   },
   "1882": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "1887": {
    "en": "Close ranks! The Light will protect you as you slay these fiends!",
-   "uk": "Зімкнути лави! Світло захистить вас, доки ви вбиваєте цих нечестивців!"
+   "uk": "Зімкнути лави! Убивайте цих почвар, і Світло захистить вас!"
   },
   "1888": {
    "en": "Scarlet Crusade Captain",
-   "uk": "Капітан Багряного хрестового походу"
+   "uk": "Капітан Багряного ордену"
   },
   "1895": {
    "en": "The War Quarter is secure! Deathguards, hold this ground!",
-   "uk": "Воєнний квартал у безпеці! Вартові Смерті, тримайте цю позицію!"
+   "uk": "Квартал війни наш! Стражі смерті, тримайте його!"
   },
   "1896": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1901": {
    "en": "The Scarlet Crusade... I’ve not heard of them before.",
-   "uk": "Багряний хрестовий похід... я про них раніше не чув."
+   "uk": "Багряний орден... Раніше я про них не чув."
   },
   "1902": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1906": {
    "en": "They’re likely another group of Light-blinded zealots. The Silver Hand by another name.",
-   "uk": "Це, напевно, ще одне кубло засліплених Світлом фанатиків. Срібна Рука під іншою назвою."
+   "uk": "Певно, чергові фанатики, засліплені Світлом. Та сама Срібна Десниця, тільки під іншою назвою."
   },
   "1907": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1908": {
    "en": "Despite what they claim, I doubt it’s the Light that truly drives them.",
-   "uk": "Хай що вони кажуть, сумніваюся, що насправді ними керує саме Світло."
+   "uk": "Хай що вони кажуть, сумніваюся, що насправді їх веде Світло."
   },
   "1909": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1916": {
    "en": "Anya! Garek! Get these imbeciles off of me!",
-   "uk": "Аню! Гареку! Заберіть від мене цих недоумків!"
+   "uk": "Анія! Ґареку! Приберіть від мене цих недоумків!"
   },
   "1917": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1924": {
    "en": "Took you long enough! Now watch my back as I prepare the plague!",
-   "uk": "Ну й довго ж ви! Тепер прикривайте мене, доки я готую чуму!"
+   "uk": "Нарешті! Прикривайте мене, поки я готую чуму!"
   },
   "1925": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1928": {
    "en": "Here, this may help! Or it may not.",
-   "uk": "Ось, це може допомогти! А може, й ні."
+   "uk": "Ось, може, це допоможе! А може, й ні."
   },
   "1929": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1943": {
    "en": "Don’t say I never did anything for you!",
-   "uk": "І не кажи, що я нічого для тебе не робив!"
+   "uk": "І не кажіть потім, що я нічого для вас не робив!"
   },
   "1944": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1949": {
    "en": "I’ve made a spare potion for you. Don’t waste it!",
-   "uk": "Я зробив для тебе запасне зілля. Не змарнуй його!"
+   "uk": "Я зварив вам іще одне зілля. Не змарнуйте!"
   },
   "1950": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1953": {
    "en": "You’re fortunate I’m here to provide some aid!",
-   "uk": "Тобі пощастило, що я тут і можу дати трохи помочі!"
+   "uk": "Вам пощастило, що я тут і можу допомогти!"
   },
   "1954": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1961": {
    "en": "Drink this, and be quick about it!",
-   "uk": "Випий це, та хутко!"
+   "uk": "Випийте це, і хутко!"
   },
   "1962": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1969": {
    "en": "To think I’ve been reduced to mixing tonics for you.",
-   "uk": "Подумати тільки, до чого я докотився — мішаю тобі настоянки."
+   "uk": "До чого я докотився: мішаю вам настоянки."
   },
   "1970": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1975": {
    "en": "Brewing potions liked these is beneath a Grand Apothecary.",
-   "uk": "Варити такі зілля — то нижче гідності Великого аптекаря."
+   "uk": "Варити таке зілля нижче гідності верховного аптекаря."
   },
   "1976": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1981": {
    "en": "Ah! The plague is ready!",
@@ -633,27 +1133,27 @@
   },
   "1982": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "1996": {
    "en": "I believe the Apothecarium is secure. Feel free to scurry along.",
-   "uk": "Гадаю, Аптекаріум у безпеці. Можеш дріботіти далі."
+   "uk": "Здається, Аптекаріум у безпеці. Можете бігти собі далі."
   },
   "1997": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "2003": {
    "en": "You’re welcome, Putress.",
-   "uk": "Нема за що, Путресе."
+   "uk": "Нема за що, Гнилію."
   },
   "2004": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2009": {
    "en": "Die, you pitiful zealots!",
-   "uk": "Гиньте, жалюгідні фанатики!"
+   "uk": "Помріть, жалюгідні фанатики!"
   },
   "2010": {
    "en": "Varimathras",
@@ -661,7 +1161,7 @@
   },
   "2015": {
    "en": "I will deal with the rest of these vermin. Get to the Mage Quarter!",
-   "uk": "Я впораюся з рештою цієї нечисті. А ви — до Магічного кварталу!"
+   "uk": "З рештою цієї потолочі я розберуся сам. А ви — до Кварталу магії!"
   },
   "2016": {
    "en": "Varimathras",
@@ -669,23 +1169,23 @@
   },
   "2028": {
    "en": "Garek, that pylon looks similar to the ones controlling the captives.",
-   "uk": "Гареку, цей пілон схожий на ті, що керують полоненими."
+   "uk": "Ґареку, цей пілон схожий на ті, що керують полоненими."
   },
   "2029": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2035": {
    "en": "Then perhaps we can use it to control the minds of our foes.",
-   "uk": "Тоді, можливо, ми зможемо скористатися ним, щоб керувати свідомістю наших ворогів."
+   "uk": "То, може, з його допомогою ми зможемо керувати свідомістю ворогів?"
   },
   "2036": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2043": {
    "en": "Your dark magic has no hold on me! Suffer the Light’s judgment!",
-   "uk": "Твоя темна магія не має наді мною влади! Зазнай суду Світла!"
+   "uk": "Ваша темна магія не має наді мною влади! Вас судитиме Світло!"
   },
   "2044": {
    "en": "Inquisitor",
@@ -693,27 +1193,27 @@
   },
   "2047": {
    "en": "Hmph. Who needs magic when a blade gets the job done?",
-   "uk": "Пхе. Навіщо магія, коли клинок робить свою справу?"
+   "uk": "Пф. Навіщо магія, коли є клинок?"
   },
   "2048": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2057": {
    "en": "We’ve secured the area. Let’s head for the Rogue Quarter.",
-   "uk": "Ми зачистили цю місцину. Прямуймо до Кварталу розбійників."
+   "uk": "Тут чисто. Ходімо до Кварталу пройдисвітів."
   },
   "2058": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2063": {
    "en": "The Scarlet Crusade will purge your wretched kind!",
-   "uk": "Багряний хрестовий похід очистить світ від вашого жалюгідного роду!"
+   "uk": "Багряний орден очистить світ від вашого мерзенного роду!"
   },
   "2064": {
    "en": "Scarlet Commander Mograine",
-   "uk": "Багряний командир Мограйн"
+   "uk": "Багряний командир Моґрейн"
   },
   "2069": {
    "en": "Monsters! You must be purified!",
@@ -721,51 +1221,51 @@
   },
   "2070": {
    "en": "Scarlet Commander Mograine",
-   "uk": "Багряний командир Мограйн"
+   "uk": "Багряний командир Моґрейн"
   },
   "2073": {
    "en": "Garek! Take cover!",
-   "uk": "Гареку! В укриття!"
+   "uk": "Ґареку! В укриття!"
   },
   "2074": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2077": {
    "en": "Let’s head for the center of the Undercity. We can survey the damage on the way.",
-   "uk": "Прямуймо до центру Підмістя. Дорогою оглянемо збитки."
+   "uk": "Ходімо до центру Підміста. Дорогою оглянемо руйнування."
   },
   "2078": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2081": {
    "en": "An attack of this scale would have taken months of planning.",
-   "uk": "Напад такого розмаху потребував би місяців підготовки."
+   "uk": "Такий напад мали готувати місяцями."
   },
   "2082": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2088": {
    "en": "And a sizeable number of soldiers. They must have a stronghold nearby.",
-   "uk": "І чималої кількості вояків. У них десь поблизу має бути твердиня."
+   "uk": "І зібрати чимале військо. Десь поблизу в них має бути твердиня."
   },
   "2089": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2094": {
    "en": "The Trade Quarter is under heavy repair. Avoid it for now and head directly to the surface.",
-   "uk": "Торговий квартал на капітальному ремонті. Поки що оминай його й прямуй просто на поверхню."
+   "uk": "Торговий квартал ще відбудовують. Поки що оминіть його і йдіть просто на поверхню."
   },
   "2095": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "2100": {
    "en": "Be careful with those. Don’t want to get caught in the blast radius!",
-   "uk": "Обережно з цим. Не варто потрапити в радіус вибуху!"
+   "uk": "Обережно з ними. Глядіть, щоб вас не зачепило вибухом!"
   },
   "2101": {
    "en": "Bernd",
@@ -773,27 +1273,27 @@
   },
   "2106": {
    "en": "These tunnels are old and abandoned. They must have been left empty for a long time.",
-   "uk": "Ці тунелі старі й занедбані. Їх, напевно, лишили порожніми дуже давно."
+   "uk": "Ці тунелі старі й покинуті. Певно, давно вже стоять порожні."
   },
   "2107": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2112": {
    "en": "Scarlet Crusaders! Kill them and plant the explosives!",
-   "uk": "Багряні хрестоносці! Убийте їх і закладіть вибухівку!"
+   "uk": "Багряні хрестоносці! Убиймо їх і закладімо вибухівку!"
   },
   "2113": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2118": {
    "en": "That’s one breach down. Let’s close the others.",
-   "uk": "Один пролом зачинено. Закриймо решту."
+   "uk": "Один пролом завалено. Беремося за решту."
   },
   "2119": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2122": {
    "en": "What is this place?",
@@ -801,27 +1301,27 @@
   },
   "2123": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2127": {
    "en": "I don’t know. But it’s ancient. Perhaps older than Lordaeron itself.",
-   "uk": "Не знаю. Та воно прадавнє. Можливо, старіше за сам Лордерон."
+   "uk": "Не знаю. Але воно прадавнє. Може, навіть старше за сам Лордерон."
   },
   "2128": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2133": {
    "en": "It’s some kind of altar. And... I can feel it calling to me...",
-   "uk": "Це якийсь вівтар. І... я відчуваю, як він кличе мене..."
+   "uk": "Якийсь вівтар. І... я відчуваю, що він мене кличе..."
   },
   "2134": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2139": {
    "en": "Sounds like that was quite the adventure. I wonder what else lies buried all around us.",
-   "uk": "Схоже, то була неабияка пригода. Цікаво, що ще поховане довкола нас."
+   "uk": "Та це ціла пригода. Цікаво, що ще приховане навколо нас."
   },
   "2140": {
    "en": "Bernd",
@@ -829,23 +1329,31 @@
   },
   "2143": {
    "en": "It seems the Scarlet Crusade found more than they bargained for.",
-   "uk": "Схоже, Багряний хрестовий похід знайшов більше, ніж сподівався."
+   "uk": "Схоже, Багряний орден знайшов більше, ніж розраховував."
   },
   "2144": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
+  },
+  "2150": {
+   "en": "Let’s make sure the same doesn’t happen for us.",
+   "uk": "Подбаймо, щоб із нами такого не сталося."
+  },
+  "2151": {
+   "en": "Garek",
+   "uk": "Ґарек"
   },
   "2172": {
    "en": "I’ll study that specimen later. No doubt slaying those Scarlet fools will result in valuable data.",
-   "uk": "Я вивчу той зразок пізніше. Безсумнівно, винищення цих багряних дурнів дасть цінні дані."
+   "uk": "Цей зразок я вивчу згодом. Безперечно, винищення тих багряних дурнів дасть цінні відомості."
   },
   "2173": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "2204": {
    "en": "I hear the screaming has ceased. Whatever you did to stop it, you’ve earned your reward.",
-   "uk": "Чую, що зойки припинилися. Хай що ти зробив, аби їх спинити, ти заслужив свою винагороду."
+   "uk": "Чую, крики вщухли. Хай що ви там зробили, винагороду ви заслужили."
   },
   "2205": {
    "en": "Varimathras",
@@ -853,15 +1361,15 @@
   },
   "2209": {
    "en": "How very generous of you.",
-   "uk": "Як дуже щедро з твого боку."
+   "uk": "Як щедро з твого боку."
   },
   "2210": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2217": {
    "en": "It'll take weeks to repair the damage the Scarlet Crusade has done. I'd better get to work.",
-   "uk": "Знадобляться тижні, щоб залагодити збитки, яких завдав Багряний хрестовий похід. Краще взятися до роботи."
+   "uk": "Щоб полагодити все, що зруйнував Багряний орден, підуть тижні. Що ж, до роботи."
   },
   "2218": {
    "en": "Bernd",
@@ -869,35 +1377,35 @@
   },
   "2225": {
    "en": "Hmm, is that all the blood you could find? I suppose a small sample is better than none.",
-   "uk": "Гм, це вся кров, яку ти зміг знайти? Що ж, малий зразок кращий, ніж жодного."
+   "uk": "Гм, і це вся кров, яку ви знайшли? Що ж, краще малий зразок, ніж жодного."
   },
   "2226": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "2227": {
    "en": "Months of construction, undone in moments. These fanatics will pay.",
-   "uk": "Місяці будівництва знищено за лічені миті. Ці фанатики за це поплатяться."
+   "uk": "Місяці будівництва — нанівець за лічені хвилини. Ці фанатики за це заплатять."
   },
   "2228": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2241": {
    "en": "The Undercity can always be rebuilt. What matters now is protecting our people.",
-   "uk": "Підмістя завжди можна відбудувати. Зараз важливо захистити наш народ."
+   "uk": "Підмісто завжди можна відбудувати. Зараз головне — захистити наш народ."
   },
   "2242": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2251": {
    "en": "I’ll have to start a new specimen from scratch. Months of experimentation down the drain!",
-   "uk": "Доведеться починати новий зразок із нуля. Місяці експериментів — котові під хвіст!"
+   "uk": "Доведеться починати новий зразок з нуля. Місяці дослідів — коту під хвіст!"
   },
   "2252": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "2253": {
    "en": "Death to the living!",
@@ -905,87 +1413,87 @@
   },
   "2254": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "2263": {
    "en": "You’re much too accommodating, you know that?",
-   "uk": "А ти надто вже поступливий, ти це знаєш?"
+   "uk": "Ти надто безвідмовний, знаєш про це?"
   },
   "2264": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2271": {
    "en": "It’s my job to help people, not push them aside.",
-   "uk": "Моя робота — допомагати людям, а не відштовхувати їх."
+   "uk": "Моя робота — допомагати людям, а не відмахуватися від них."
   },
   "2272": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2500": {
    "en": "If you would be so kind, your assistance in this matter would be greatly appreciated.",
-   "uk": "Якщо твоя ласка, я був би дуже вдячний за твою поміч у цій справі."
+   "uk": "Якщо ваша ласка, я був би вам безмежно вдячний за допомогу в цій справі."
   },
   "2501": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "2502": {
    "en": "We’ll handle it, Putress.",
-   "uk": "Ми впораємося, Путресе."
+   "uk": "Ми все зробимо, Гнилію."
   },
   "2503": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2519": {
    "en": "Take this serum with you. It will grant you temporary control of the lesser experiments.",
-   "uk": "Візьми із собою цю сироватку. Вона дасть тобі тимчасову владу над дрібнішими піддослідними."
+   "uk": "Візьміть цю сироватку. Вона дасть вам тимчасову владу над дрібнішими експериментами."
   },
   "2520": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "2535": {
    "en": "Looks like we had to eliminate Putress's little pet. Oh well.",
-   "uk": "Схоже, довелося прикінчити улюбленця Путреса. Ну що ж."
+   "uk": "Схоже, довелося прибити Гнилієвого улюбленця. Ну що ж."
   },
   "2536": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2539": {
    "en": "It's weakened! The other specimens should be able to push it back!",
-   "uk": "Воно ослабло! Інші зразки мають змогти його відтіснити!"
+   "uk": "Він ослаб! Тепер інші зразки зможуть його заштовхати!"
   },
   "2540": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2545": {
    "en": "No wonder the Scarlet Crusade fell to that monstrosity.",
-   "uk": "Не дивно, що Багряний хрестовий похід поліг перед цим чудовиськом."
+   "uk": "Не дивно, що Багряний орден поліг від цієї потвори."
   },
   "2546": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2555": {
    "en": "Excellent! I’ll have to reinforce these pylons in the future.",
-   "uk": "Чудово! Надалі доведеться підсилити ці пілони."
+   "uk": "Чудово! Треба буде надалі укріпити ці пілони."
   },
   "2556": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "2562": {
    "en": "You needn't kill the banshee, merely hold it at bay!",
-   "uk": "Банші вбивати не треба, лише стримати її!"
+   "uk": "Убивати банші не треба, просто стримуйте її!"
   },
   "2563": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "2573": {
    "en": "We're making progress on the repairs. Keep it up!",
@@ -993,7 +1501,7 @@
   },
   "2574": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "2584": {
    "en": "The pylon is nearly restored!",
@@ -1001,59 +1509,59 @@
   },
   "2585": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "2592": {
    "en": "Captain Bandarion, thank the Dark Lady you’re here! We need time to realign the runes on the pylon!",
-   "uk": "Капітане Бандаріоне, дякувати Темній Пані, ти тут! Нам потрібен час, щоб вирівняти руни на пілоні!"
+   "uk": "Капітане Бандаріоне, хвала Темній Пані, ви тут! Нам потрібен час, щоб вирівняти руни на пілоні!"
   },
   "2593": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "2596": {
    "en": "Keep that banshee from attacking us, and we can end this without bloodshed!",
-   "uk": "Не дай банші напасти на нас — і ми зможемо скінчити це без кровопролиття!"
+   "uk": "Не дайте банші напасти на нас, і ми обійдемося без кровопролиття!"
   },
   "2597": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "2604": {
    "en": "No! If only we had worked faster, this fate could have been avoided.",
-   "uk": "Ні! Якби ж ми працювали швидше, цієї долі можна було б уникнути."
+   "uk": "Ні! Якби ж ми працювали швидше, цього можна було б уникнути."
   },
   "2605": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "2656": {
    "en": "Well done, deathguards. Strike true, and keep your shields up.",
-   "uk": "Молодці, вартові Смерті. Бийте влучно й тримайте щити піднятими."
+   "uk": "Молодці, стражі смерті. Бийте влучно й не опускайте щитів."
   },
   "2657": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2658": {
    "en": "Not bad, Garek. They’re not dark rangers, but they’ll do well enough to protect the Undercity.",
-   "uk": "Непогано, Гареку. Вони не темні вартові, та для захисту Підмістя згодяться."
+   "uk": "Непогано, Ґареку. Не темні слідопити, звісно, але Підмісто захистити зможуть."
   },
   "2659": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2660": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Glad they meet with your approval, Anya.[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Радий, що вони здобули твоє схвалення, Аню.[/\"Squint\"]"
+   "uk": "Радий, що ти задоволена, Анія."
   },
   "2661": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2662": {
    "en": "Captain Bandarion, a word?",
-   "uk": "Капітане Бандаріоне, на пару слів?"
+   "uk": "Капітане Бандаріоне, можна вас на слово?"
   },
   "2663": {
    "en": "Bernd",
@@ -1061,27 +1569,243 @@
   },
   "2674": {
    "en": "Several areas of the city are in need of maintenance, but I can’t get near them.",
-   "uk": "Кілька ділянок міста потребують ремонту, та я не можу до них підібратися."
+   "uk": "Дещо в місті треба полагодити, але я не можу туди дістатися."
   },
   "2675": {
    "en": "Bernd",
    "uk": "Бернд"
   },
+  "2676": {
+   "en": "Introducing Leonid",
+   "uk": "Знайомство з Леонідом"
+  },
+  "2677": {
+   "en": "|cfffac896Undercity|r|n|nYou have learned that the Scarlet Crusade’s stronghold is located within a fortified monastery. Leonid can lead the Forsaken army to them, but first you must convince Lady Sylvanas to commit to the siege.",
+   "uk": "|cfffac896Підмісто|r|n|nВи дізналися, що твердиня Багряного ордену розташована в укріпленому монастирі. Леонід може привести туди військо Відречених, але спершу ви маєте переконати леді Сільвану почати облогу."
+  },
+  "2678": {
+   "en": "Travel to the Undercity",
+   "uk": "Вирушайте до Підміста"
+  },
+  "2679": {
+   "en": "Break the siege",
+   "uk": "Прорвіть облогу"
+  },
+  "2680": {
+   "en": "Talk to Tyrosus Maxwell",
+   "uk": "Поговоріть із Тайросом Максвеллом"
+  },
+  "2681": {
+   "en": "Report to Sylvanas",
+   "uk": "Доповідайте Сільвані"
+  },
+  "2683": {
+   "en": "Solve the murder mystery",
+   "uk": "Розкрийте таємницю вбивства"
+  },
+  "2685": {
+   "en": "Return to Magistrate Sevren",
+   "uk": "Поверніться до мирового судді Севрена"
+  },
+  "2686": {
+   "en": "Defeat the Essence of Fear",
+   "uk": "Переможіть Есенцію Страху"
+  },
+  "2688": {
+   "en": "Defend Deathknell from the Scarlet Crusade assault",
+   "uk": "Захистіть Похоронний Дзвін від нападу Багряного ордену"
+  },
+  "2689": {
+   "en": "Return to Executor Arren",
+   "uk": "Поверніться до екзекутора Аррена"
+  },
+  "2690": {
+   "en": "Return to Magistrate Sevren",
+   "uk": "Поверніться до мирового судді Севрена"
+  },
+  "2691": {
+   "en": "The Dark Lady's Scalpel",
+   "uk": "Скальпель Темної Пані"
+  },
+  "2692": {
+   "en": "|cfffac896The Scarlet Monastery|r|n|nHeavily entrenched Scarlet Crusade forces defend the pass to the monastery. The Forsaken army’s advance will come at a great cost unless you flank the Crusade’s defenses and strike at their commanders from behind enemy lines.",
+   "uk": "|cfffac896Багряний монастир|r|n|nПрохід до монастиря боронять добре окопані війська Багряного ордену. Якщо військо Відречених піде в лобову атаку, втрати будуть завеликими. Обійдіть оборону Ордену з флангу й ударте по його командирах із тилу."
+  },
+  "2693": {
+   "en": "Defeat the Marksmen firing on the Forsaken army",
+   "uk": "Здолайте стрільців, що ведуть вогонь по війську Відречених"
+  },
+  "2694": {
+   "en": "Defeat Captain Tychos",
+   "uk": "Переможіть капітана Тайкоса"
+  },
+  "2695": {
+   "en": "Defeat the Inquisitors maintaining the protective field",
+   "uk": "Здолайте інквізиторів, що підтримують захисне поле"
+  },
+  "2696": {
+   "en": "Destroy the cannons protecting the towers",
+   "uk": "Знищте гармати, що захищають вежі"
+  },
+  "2697": {
+   "en": "Defeat Scarlet Commander Mograine and High Inquisitor Whitemane",
+   "uk": "Переможіть Багряного командира Моґрейна та верховну інквізиторку Білогриву"
+  },
+  "2698": {
+   "en": "They Never Miss",
+   "uk": "Без промаху"
+  },
+  "2699": {
+   "en": "|cfffac896The Scarlet Monastery|r|n|nSmall strike teams of dark rangers have been skirmishing with the Scarlet Crusade’s forces on the outskirts of the battlefield. Aid them so they can join your forces.",
+   "uk": "|cfffac896Багряний монастир|r|n|nНевеликі ударні загони темних слідопитів б'ються з військами Багряного ордену на околицях поля бою. Допоможіть їм, і вони приєднаються до ваших сил."
+  },
+  "2700": {
+   "en": "Find the Forsaken Ranger strike teams",
+   "uk": "Знайдіть ударні загони слідопитів-Відречених"
+  },
+  "2701": {
+   "en": "The Forsaken Rangers have been slain",
+   "uk": "Слідопити-Відречені загинули"
+  },
+  "2703": {
+   "en": "|cfffac896The Scarlet Monastery|r|n|nThe Scarlet Crusade has taken several Forsaken soldiers prisoner and are holding them in a nearby barracks. Rescue them so they can join your ranks.",
+   "uk": "|cfffac896Багряний монастир|r|n|nБагряний орден узяв у полон кількох солдатів-Відречених і тримає їх у казармі неподалік. Урятуйте їх, і вони стануть до ваших лав."
+  },
+  "2704": {
+   "en": "Rescue captured Forsaken soldiers",
+   "uk": "Урятуйте полонених солдатів-Відречених"
+  },
+  "2705": {
+   "en": "Ogre Lunch",
+   "uk": "Обід для оґрів"
+  },
+  "2706": {
+   "en": "|cfffac896Dawn’s Watch|r|n|nThe Crushridge ogres who occupy the hills have laid siege to the Argent Dawn’s garrison. Rescue the captured Argent Dawn soldiers and repel the ogres’ assault.",
+   "uk": "|cfffac896Варта Світанку|r|n|nОґри клану Розтрощеного Хребта, що зайняли пагорби, взяли в облогу гарнізон Сріблястого Світанку. Урятуйте полонених солдатів Сріблястого Світанку й відбийте напад оґрів."
+  },
+  "2707": {
+   "en": "Rescue Argent Dawn soldiers",
+   "uk": "Урятуйте солдатів Сріблястого Світанку"
+  },
+  "2708": {
+   "en": "Soldiers Rescued",
+   "uk": "солдатів урятовано"
+  },
+  "2709": {
+   "en": "Our Land, Our Home",
+   "uk": "Наша земля, наш дім"
+  },
+  "2710": {
+   "en": "|cfffac896Tirisfal Glades|r|n|nThough the Undercity is secured, the Forsaken villages across Tirisfal Glades are still vulnerable to the Scarlet Crusade. Lady Sylvanas has tasked you with ensuring their safety.",
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nПідмісто в безпеці, але села Відречених по всьому Тірісфальському переліссю досі вразливі для Багряного ордену. Леді Сільвана доручила вам подбати про їхній захист."
+  },
+  "2711": {
+   "en": "Investigate Brill",
+   "uk": "Огляньте Брилль"
+  },
+  "2712": {
+   "en": "Investigate Balnir Farmstead",
+   "uk": "Огляньте ферму Балнірів"
+  },
+  "2713": {
+   "en": "Investigate Deathknell",
+   "uk": "Огляньте Похоронний Дзвін"
+  },
+  "2714": {
+   "en": "Investigate Garren’s Haunt",
+   "uk": "Огляньте ферму Ґаррена"
+  },
+  "2715": {
+   "en": "Forward unto Dawn",
+   "uk": "Назустріч Світанку"
+  },
+  "2716": {
+   "en": "|cfffac896Dawn’s Watch|r|n|nThe Scarlet Crusade has been forced to withdraw from Tirisfal Glades, though they still gather strength within their stronghold. For now, Leonid has asked that you accompany him as he reports what has happened to the rest of the Argent Dawn.",
+   "uk": "|cfffac896Варта Світанку|r|n|nБагряному ордену довелося відступити з Тірісфальського перелісся, але він і далі збирає сили у своїй твердині. Поки що Леонід просить вас піти разом із ним, щоб доповісти Сріблястому Світанку про останні події."
+  },
+  "2717": {
+   "en": "Help Leonid report back to the Argent Dawn",
+   "uk": "Допоможіть Леонідові доповісти Сріблястому Світанку"
+  },
+  "2718": {
+   "en": "Blackrock and Roll, Three!",
+   "uk": "Чорний Камінь спотикання, частина третя!"
+  },
+  "2719": {
+   "en": "|cfffac896Blackrock Encampment|r|n|nThe clues you uncovered at Balnir Farmstead indicate that the village was raided by Blackrock orcs. You have followed their trail to their encampment, where you will put an end to their raiding once and for all.",
+   "uk": "|cfffac896Табір клану Чорного Каменю|r|n|nСліди на фермі Балнірів свідчать, що на село напали орки Чорного Каменю. Ви вистежили їх до самого табору, і тепер треба раз і назавжди покласти край їхнім набігам."
+  },
+  "2720": {
+   "en": "Track the Orcs back to their Encampment",
+   "uk": "Вистежте орків до їхнього табору"
+  },
+  "2721": {
+   "en": "Defeat the Blackrock Blademaster",
+   "uk": "Переможіть майстра меча Чорного Каменю"
+  },
+  "2722": {
+   "en": "Batting for Brewings",
+   "uk": "Алхімія вимагає жертв"
+  },
+  "2723": {
+   "en": "|cfffac896Tirisfal Glades|r|n|nThe Scourge’s blighting of Lordaeron has had long lasting effects on Tirisfal’s wildlife. Putress believes there is alchemical knowledge to be gleaned by studying some of the most transformed creatures and has asked you to provide him with a sample of their blood.",
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nЧума, яку Скара наслала на Лордерон, надовго змінила природу Тірісфалю. Гнилій вважає, що дослідження найбільш спотворених тварин збагатить його алхімічні знання, і просить вас принести зразок їхньої крові."
+  },
+  "2724": {
+   "en": "Defeat the Vampire Bat Matriarch",
+   "uk": "Переможіть матріарха кажанів-вампірів"
+  },
+  "2725": {
+   "en": "Return the Vial of Blood to Putress",
+   "uk": "Віднесіть фіал із кров'ю Гнилію"
+  },
+  "2727": {
+   "en": "|cfffac896Tirisfal Glades|r|n|nIn the aftermath of the Scarlet Crusade’s attack, the Forsaken villages are in need of repairs. Bernd has asked for your help in determining the state of each village so he can appropriately allocate his resources.",
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nПісля нападу Багряного ордену села Відречених треба відбудовувати. Бернд просить вас з'ясувати, у якому стані кожне село, щоб правильно розподілити ресурси."
+  },
+  "2729": {
+   "en": "Talk to Executor Arren in Deathknell",
+   "uk": "Поговоріть з екзекутором Арреном у Похоронному Дзвоні"
+  },
+  "2730": {
+   "en": "Talk to Sedrick Calston in Garren’s Haunt",
+   "uk": "Поговоріть із Седріком Калстоном на фермі Ґаррена"
+  },
+  "2731": {
+   "en": "Return to Bernd",
+   "uk": "Поверніться до Бернда"
+  },
+  "2732": {
+   "en": "Scouting Out",
+   "uk": "Геть розвідників"
+  },
+  "2733": {
+   "en": "|cfffac896Tirisfal Glades|r|n|nTo spy on the Forsaken, the Scarlet Crusade has occupied several watch towers that were once used by Lordaeron’s scouts. Reclaim the towers to prevent the Crusade from monitoring your movements.",
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nЩоб шпигувати за Відреченими, Багряний орден зайняв кілька веж, якими колись користувалися розвідники Лордерону. Відбийте ці вежі, щоб Орден більше не міг стежити за вашими пересуваннями."
+  },
+  "2737": {
+   "en": "|cfffac896Forgotten Hollow|r|n|nYou have discovered an ancient and mysterious altar hidden within a deep, dark cavern. Surely no harm can come from touching it.",
+   "uk": "|cfffac896Забута печера|r|n|nУ глибині темної печери ви знайшли таємничий прадавній вівтар. Що ж поганого може статися, якщо до нього доторкнутися?"
+  },
+  "2738": {
+   "en": "Activate the altar and complete the challenge",
+   "uk": "Активуйте вівтар і пройдіть випробування"
+  },
   "2744": {
    "en": "Exterminate Pests",
-   "uk": "Винищіть шкідників"
+   "uk": "Боротьба зі шкідниками"
   },
   "2745": {
    "en": "|cfffac896Undercity|r|n|nWork on the Undercity has stalled due to several pest infestations. Bernd has asked for your assistance in clearing them out so that construction can continue.",
-   "uk": "|cfffac896Підмістя|r|n|nРоботи в Підмісті спинилися через кілька навал шкідників. Бернд попросив твоєї допомоги, щоб вичистити їх і продовжити будівництво."
+   "uk": "|cfffac896Підмісто|r|n|nРозбудова Підміста стала через навалу шкідників. Бернд попросив вас допомогти їх позбутися, щоб роботи могли тривати."
   },
   "2746": {
    "en": "Burn the rat nests and defeat all rats",
-   "uk": "Випаліть щурячі гнізда й здолайте всіх щурів"
+   "uk": "Спаліть щурячі гнізда й перебийте всіх щурів"
   },
   "2747": {
    "en": "Switch off the pipe valve and defeat all Sludge Monstrosities",
-   "uk": "Перекрийте вентиль труби й здолайте всіх Шламових потвор"
+   "uk": "Перекрийте вентиль і знищте всіх багнистих чудовиськ"
   },
   "2748": {
    "en": "Return to Bernd",
@@ -1089,39 +1813,51 @@
   },
   "2749": {
    "en": "Defend The Undercity",
-   "uk": "Захистіть Підмістя"
+   "uk": "Захистіть Підмісто"
   },
   "2750": {
    "en": "|cfffac896Undercity|r|n|nThe Scarlet Crusade have invaded the Undercity. Defeat the zealots and force their retreat as you secure each city quarter.",
-   "uk": "|cfffac896Підмістя|r|n|nБагряний хрестовий похід удерся в Підмістя. Здолайте фанатиків і змусьте їх відступити, беручи під контроль кожен квартал міста."
+   "uk": "|cfffac896Підмісто|r|n|nБагряний орден удерся до Підміста. Здолайте фанатиків і змусьте їх відступити, звільняючи квартал за кварталом."
   },
   "2751": {
    "en": "Secure the War Quarter",
-   "uk": "Візьміть під контроль Воєнний квартал"
+   "uk": "Звільніть Квартал війни"
   },
   "2752": {
    "en": "Secure the Apothecarium",
-   "uk": "Візьміть під контроль Аптекаріум"
+   "uk": "Звільніть Аптекаріум"
   },
   "2753": {
    "en": "Secure the Magic Quarter",
-   "uk": "Візьміть під контроль Магічний квартал"
+   "uk": "Звільніть Квартал магії"
   },
   "2754": {
    "en": "Secure the Rogue Quarter",
-   "uk": "Візьміть під контроль Квартал розбійників"
+   "uk": "Звільніть Квартал пройдисвітів"
   },
   "2755": {
    "en": "Putress must survive",
-   "uk": "Путрес має вижити"
+   "uk": "Гнилій має вижити"
+  },
+  "2756": {
+   "en": "Putress has been slain",
+   "uk": "Гнилій загинув"
   },
   "2757": {
    "en": "Garek must survive",
-   "uk": "Гарек має вижити"
+   "uk": "Ґарек має вижити"
+  },
+  "2758": {
+   "en": "Garek has been slain",
+   "uk": "Ґарек загинув"
   },
   "2759": {
    "en": "Anya must survive",
-   "uk": "Аня має вижити"
+   "uk": "Анія має вижити"
+  },
+  "2760": {
+   "en": "Anya has been slain",
+   "uk": "Анія загинула"
   },
   "2761": {
    "en": "The Dark Lady Awaits",
@@ -1129,19 +1865,19 @@
   },
   "2762": {
    "en": "|cfffac896Undercity|r|n|nThough the Undercity suffered extensive damage in the attack, you have successfully defended it against the Scarlet Crusade. The Forsaken are safe for now. Report to Lady Sylvanas for new orders.",
-   "uk": "|cfffac896Підмістя|r|n|nХоч Підмістя й зазнало чималих збитків у нападі, ти успішно захистив його від Багряного хрестового походу. Відрекнуті поки що в безпеці. Доповідай Леді Сильвані по нові накази."
+   "uk": "|cfffac896Підмісто|r|n|nПідмісто сильно постраждало від нападу, але ви захистили його від Багряного ордену. Поки що Відречені в безпеці. Доповідайте леді Сільвані й отримайте нові накази."
   },
   "2763": {
    "en": "Report to Sylvanas",
-   "uk": "Доповідайте Сильвані"
+   "uk": "Доповідайте Сільвані"
   },
   "2764": {
    "en": "Closing the Breach",
-   "uk": "Зачиніть пролом"
+   "uk": "Закрити пролом"
   },
   "2765": {
    "en": "|cfffac896Undercity|r|n|nThe Scarlet Crusade uncovered a network of old mining tunnels as they blasted their way into the Undercity. Bernd has asked you to seal off the tunnels to prevent another incursion.",
-   "uk": "|cfffac896Підмістя|r|n|nПробиваючись у Підмістя, Багряний хрестовий похід оголив мережу старих рудникових тунелів. Бернд попросив тебе запечатати тунелі, щоб запобігти новому вторгненню."
+   "uk": "|cfffac896Підмісто|r|n|nПробиваючись вибухівкою до Підміста, Багряний орден відкрив мережу старих шахтарських тунелів. Бернд просить вас завалити їх, щоб запобігти новому вторгненню."
   },
   "2766": {
    "en": "Collapse the tunnel entrances",
@@ -1153,19 +1889,23 @@
   },
   "2769": {
    "en": "Golem Smash",
-   "uk": "Голем трощить"
+   "uk": "Ґолем трощити"
   },
   "2770": {
    "en": "|cfffac896Undercity|r|n|nOne of Putress’s experiments, a deranged flesh golem, escaped from its cell during the chaos of the Scarlet Crusade’s attack. Subdue it with the help of the other experiments and imprison it once more.",
-   "uk": "|cfffac896Підмістя|r|n|nОдин із піддослідних Путреса, озвірілий м'ясний голем, утік зі своєї камери в хаосі нападу Багряного хрестового походу. Утихомирте його за допомогою інших піддослідних і знову ув'язніть."
+   "uk": "|cfffac896Підмісто|r|n|nОдин з експериментів Гнилія, навіжений м'ясний ґолем, утік із камери під час нападу Багряного ордену. Приборкайте його за допомогою інших піддослідних і знову замкніть."
   },
   "2771": {
    "en": "Subdue the Flesh Golem",
-   "uk": "Утихомирте М'ясного голема"
+   "uk": "Приборкайте м'ясного ґолема"
+  },
+  "2772": {
+   "en": "The Flesh Golem has been slain",
+   "uk": "М'ясний ґолем загинув"
   },
   "2773": {
    "en": "Return to Putress",
-   "uk": "Поверніться до Путреса"
+   "uk": "Поверніться до Гнилія"
   },
   "2774": {
    "en": "Blessed Silence",
@@ -1173,39 +1913,643 @@
   },
   "2775": {
    "en": "|cfffac896Undercity|r|n|nA damaged mind control pylon in the Magic Quarter has driven one of the banshees into a frenzy. Protect Lexington and his adepts while they repair the pylon, but try not to slay the banshee in the process.",
-   "uk": "|cfffac896Підмістя|r|n|nУшкоджений пілон керування свідомістю в Магічному кварталі довів одну з банші до шалу. Захистіть Лексінгтона та його адептів, доки вони лагодять пілон, але намагайтеся не вбити банші при цьому."
+   "uk": "|cfffac896Підмісто|r|n|nПошкоджений пілон контролю над свідомістю у Кварталі магії звів з розуму одну з банші. Захищайте Лексінґтона та його адептів, поки вони лагодять пілон, але постарайтеся не вбити банші."
   },
   "2776": {
    "en": "Repair the Pylon",
-   "uk": "Відремонтуйте пілон"
+   "uk": "Полагодьте пілон"
   },
   "2777": {
    "en": "The Banshee must survive",
    "uk": "Банші має вижити"
   },
+  "2778": {
+   "en": "The Banshee has been slain",
+   "uk": "Банші загинула"
+  },
+  "2779": {
+   "en": "Lexington must survive",
+   "uk": "Лексінґтон має вижити"
+  },
+  "2780": {
+   "en": "Lexington has been slain",
+   "uk": "Лексінґтон загинув"
+  },
   "2781": {
    "en": "Return to Varimathras",
    "uk": "Поверніться до Варіматраса"
   },
+  "2782": {
+   "en": "DISCOVERED",
+   "uk": "ОТРИМАНО"
+  },
+  "2783": {
+   "en": "UPDATE",
+   "uk": "ОНОВЛЕНО"
+  },
+  "2785": {
+   "en": "FAILED",
+   "uk": "ПРОВАЛЕНО"
+  },
+  "2786": {
+   "en": "MAIN",
+   "uk": "ГОЛОВНЕ"
+  },
+  "2787": {
+   "en": "OPTIONAL",
+   "uk": "ДОДАТКОВЕ"
+  },
+  "2788": {
+   "en": "MISSION",
+   "uk": "МІСІЯ"
+  },
+  "2789": {
+   "en": " QUEST ",
+   "uk": " ЗАВДАННЯ "
+  },
+  "2791": {
+   "en": " (Failed)",
+   "uk": " (Провалено)"
+  },
+  "2792": {
+   "en": "HINT",
+   "uk": "ПІДКАЗКА"
+  },
+  "2793": {
+   "en": "For nearly a year, the Forsaken have toiled relentlessly to build the Undercity and its surrounding forests into a true home for their burgeoning numbers. Though his memories remain lost to him, Garek has found his place among his new people and has risen to the rank of captain of the deathguards. He now leads them in their training and in their defense of the Forsaken.",
+   "uk": "Майже рік Відречені без упину трудилися, щоб зробити Підмісто та навколишні ліси справжньою домівкою для себе й тих, хто дедалі частіше до них приєднується. Хоча спогади до Ґарека так і не повернулися, він знайшов своє місце серед нового народу й дослужився до капітана стражів смерті. Тепер він навчає їх і веде в бій, боронячи Відречених."
+  },
+  "2794": {
+   "en": "Tirisfal Glades",
+   "uk": "Тірісфальське перелісся"
+  },
+  "2795": {
+   "en": "Stay Here",
+   "uk": "Лишитися тут"
+  },
+  "2796": {
+   "en": "Tirisfal Glades",
+   "uk": "Тірісфальське перелісся"
+  },
+  "2797": {
+   "en": "Stay Here",
+   "uk": "Лишитися тут"
+  },
+  "2798": {
+   "en": "The Scarlet Monastery",
+   "uk": "Багряний монастир"
+  },
   "2803": {
    "en": "Make your preparations. Once we lay siege to the Scarlet Monastery, there will be no turning back.",
-   "uk": "Готуйтеся. Щойно ми візьмемо в облогу Багряний монастир, назад дороги не буде."
+   "uk": "Готуйтеся. Коли ми візьмемо в облогу Багряний монастир, вороття вже не буде."
   },
   "2804": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
+  },
+  "2814": {
+   "en": "Travel to the Scarlet Monastery",
+   "uk": "Дістаньтеся Багряного монастиря"
+  },
+  "2815": {
+   "en": "All heroes must survive",
+   "uk": "Усі герої мають вижити"
+  },
+  "2816": {
+   "en": "The prisoners were not rescued",
+   "uk": "Полонених не врятовано"
+  },
+  "2818": {
+   "en": "Search for Meat Wagon projectiles, then bring them to a Meat Wagon to fire it.",
+   "uk": "Знайдіть снаряди для труповоза й піднесіть їх до нього, щоб вистрілити."
+  },
+  "2820": {
+   "en": "Bring the projectile to a Meat Wagon to fire it.",
+   "uk": "Піднесіть снаряд до труповоза, щоб вистрілити."
+  },
+  "2822": {
+   "en": "Use the Torch item to burn the rat's nests.",
+   "uk": "Скористайтеся смолоскипом, щоб спалити щурячі гнізда."
+  },
+  "2824": {
+   "en": "Putress drops potions that have a random effect.",
+   "uk": "Гнилій кидає зілля з непередбачуваною дією."
+  },
+  "2826": {
+   "en": "Mind-controlled units increase the Pylon's instability.",
+   "uk": "Одиниці, чию свідомість контролює пілон, роблять його ще нестабільнішим."
+  },
+  "2830": {
+   "en": "Garithos has joined your forces.",
+   "uk": "Ґарітос приєднався до вашого війська."
+  },
+  "2832": {
+   "en": "The pit seems to have reacted positively to the lump of meat...",
+   "uk": "Здається, ямі сподобався шмат м'яса..."
+  },
+  "2834": {
+   "en": "The pit seems pleased with your offering...",
+   "uk": "Схоже, яма задоволена вашою пожертвою..."
+  },
+  "2836": {
+   "en": "A low-pitched, content growl is coming from the pit...",
+   "uk": "З ями лунає низьке вдоволене гарчання..."
+  },
+  "2838": {
+   "en": "The pit seems fully satiated.",
+   "uk": "Схоже, яма наїлася досхочу."
+  },
+  "2841": {
+   "en": "Use to set rat's nests ablaze.",
+   "uk": "Скористайтеся, щоб підпалити щурячі гнізда."
+  },
+  "2842": {
+   "en": "Use to set rat's nests ablaze.",
+   "uk": "Скористайтеся, щоб підпалити щурячі гнізда."
+  },
+  "2843": {
+   "en": "A bloated corpse ready to be launched from a Meat Wagon.",
+   "uk": "Роздутий труп, готовий до пострілу з труповоза."
+  },
+  "2844": {
+   "en": "A bloated corpse ready to be launched from a Meat Wagon.",
+   "uk": "Роздутий труп, готовий до пострілу з труповоза."
+  },
+  "2845": {
+   "en": "Throws a potion crafted by Putress at the target point, causing a random effect.",
+   "uk": "Кидає в указане місце зілля, зварене Гнилієм, із непередбачуваною дією."
+  },
+  "2846": {
+   "en": "A potion crafted by Putress...who knows what it does?",
+   "uk": "Зілля, яке зварив Гнилій... Хтозна, що воно робить?"
   },
   "2853": {
    "en": "We might have, too. Maybe the larger specimens could force that thing back into its cell.",
-   "uk": "Та ми, певно, могли б. Може, більші зразки змогли б заштовхати ту потвору назад до її камери."
+   "uk": "Та й ми могли б. Може, більші зразки заштовхають цю тварюку назад до камери."
   },
   "2854": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
+  },
+  "2922": {
+   "en": "Act Two - Undercity",
+   "uk": "Акт 2. Підмісто"
+  },
+  "2930": {
+   "en": "The elevator is being secured.",
+   "uk": "Підйомник саме зачищають."
+  },
+  "2933": {
+   "en": "Your heroes have acquired a Talent Point!",
+   "uk": "Ваші герої отримали очко талантів!"
+  },
+  "2936": {
+   "en": "Scout Towers Retaken",
+   "uk": "розвідницьких веж відбито"
+  },
+  "2940": {
+   "en": "Retake the Scout Towers in the region",
+   "uk": "Відбийте розвідницькі вежі в цій місцевості"
+  },
+  "2942": {
+   "en": "Defeat High Inquisitor Whitemane",
+   "uk": "Переможіть верховну інквізиторку Білогриву"
+  },
+  "2943": {
+   "en": "Lever Wall",
+   "uk": "Стіна з важелем"
+  },
+  "2946": {
+   "en": "The Flesh Golem has too much health to be pushed into its cell",
+   "uk": "М'ясний ґолем має ще забагато здоров'я, щоб заштовхати його в камеру."
+  },
+  "2965": {
+   "en": "Maximum Talent Points acquired, your heroes have their stats increased by 2!",
+   "uk": "Ви отримали всі очки талантів, тож характеристики ваших героїв зросли на 2!"
+  },
+  "2966": {
+   "en": "Tome of Knowledge +2",
+   "uk": "Фоліант знань +2"
+  },
+  "2968": {
+   "en": "Scarlet Knight",
+   "uk": "Багряний лицар"
+  },
+  "2969": {
+   "en": "Knight",
+   "uk": "Лицар"
+  },
+  "2974": {
+   "en": "Forsaken Survival",
+   "uk": "Виживання Відречених"
+  },
+  "2976": {
+   "en": "No Forsaken Left Behind",
+   "uk": "Відречені своїх не кидають"
+  },
+  "2978": {
+   "en": "|cffFFFF9FTake your time browsing. The green bottles are mostly harmless.\n",
+   "uk": "|cffFFFF9FВибирайте, не поспішайте. Зелені пляшечки майже безпечні.\n"
+  },
+  "2979": {
+   "en": "|cffFFFF9FMind the bubbling vat… unless you’re willing to be a test subject.",
+   "uk": "|cffFFFF9FОбережно, там чан кипить... Хіба що ви хочете стати піддослідним."
+  },
+  "2980": {
+   "en": "|cffFFFF9FFresh brews, bottled plagues, and mildly cursed elixirs. What’ll it be?\n",
+   "uk": "|cffFFFF9FСвіже вариво, чума в пляшках і ледь-ледь прокляті еліксири. Що візьмете?\n"
+  },
+  "2981": {
+   "en": "|cffFFFF9FStep lightly, friend. One spill and we’ll both be growing extra limbs.",
+   "uk": "|cffFFFF9FСтупайте обережно, друже. Одна крапля — і в нас обох виростуть зайві кінцівки."
+  },
+  "2982": {
+   "en": "|cffFFFF9FThe forge never sleeps. Neither do I.",
+   "uk": "|cffFFFF9FКузня ніколи не спить. Як і я."
+  },
+  "2983": {
+   "en": "|cffFFFF9FStrong steel for restless bones. Don’t let it outlast you.",
+   "uk": "|cffFFFF9FМіцна сталь для невгамовних кісток. Глядіть, щоб вона вас не пережила."
+  },
+  "2984": {
+   "en": "|cffFFFF9FDings and dents tell a good story. Repairs keep it from ending.",
+   "uk": "|cffFFFF9FКожна вм'ятина розповідає свою історію. А ремонт не дає їй скінчитися."
+  },
+  "2985": {
+   "en": "|cffFFFF9FSteel is sturdier than gold... but it can’t buy much, can it?",
+   "uk": "|cffFFFF9FСталь міцніша за золото... Та чи багато за неї купиш?"
+  },
+  "2986": {
+   "en": "|cffFFFF9FKnowledge is power! Use it wisely.",
+   "uk": "|cffFFFF9FЗнання — сила! Користуйтеся ними мудро."
+  },
+  "2987": {
+   "en": "|cffFFFF9FA bit of magic is always good in a pinch.",
+   "uk": "|cffFFFF9FУ скруті дрібка магії ніколи не завадить."
+  },
+  "2988": {
+   "en": "|cffFFFF9FSometimes, one needs a little more than steel in their arsenal.",
+   "uk": "|cffFFFF9FІноді самої лише сталі в арсеналі замало."
+  },
+  "2989": {
+   "en": "|cffFFFF9FThe arcane holds great promise for those who study it.",
+   "uk": "|cffFFFF9FПотаємні знання обіцяють чимало тим, хто їх вивчає."
+  },
+  "2990": {
+   "en": "|cffFFFF9FI’ll match any price within reason! My reason, of course.",
+   "uk": "|cffFFFF9FПоступлюся в ціні в розумних межах! Межі, звісно, визначаю я."
+  },
+  "2991": {
+   "en": "|cffFFFF9FGold talks, pal. And my ears are open.",
+   "uk": "|cffFFFF9FЗолото вміє говорити, друже. А я вмію слухати."
+  },
+  "2992": {
+   "en": "|cffFFFF9FIf you got the gold, I got what you need.",
+   "uk": "|cffFFFF9FЄ золото — знайдеться й потрібний товар."
+  },
+  "2993": {
+   "en": "|cffFFFF9FTime is money! Don’t waste any of mine.",
+   "uk": "|cffFFFF9FЧас — це гроші! Тож мій не марнуйте."
+  },
+  "2994": {
+   "en": "|cffFFFF9FAny chance you are in need of more potions?",
+   "uk": "|cffFFFF9FВам, бува, не треба ще зілля?"
+  },
+  "2995": {
+   "en": "|cffFFFF9FPick up a potion or two! Never hurts to be prepared.",
+   "uk": "|cffFFFF9FВізьміть одне-два зілля! Запас ніколи не завадить."
+  },
+  "2996": {
+   "en": "|cffFFFF9FWelcome. Mind the sparks.",
+   "uk": "|cffFFFF9FЛаскаво просимо. Обережно, іскри."
+  },
+  "2997": {
+   "en": "|cffFFFF9FCareful! Fire and the undead don’t get along well.",
+   "uk": "|cffFFFF9FОбережно! Вогонь і невмерлі — кепська компанія."
+  },
+  "2998": {
+   "en": "|cffFFFF9FCan I interest you in some curiosities?",
+   "uk": "|cffFFFF9FНе цікавитеся різними дивовижами?"
+  },
+  "2999": {
+   "en": "|cffFFFF9FAh, an open mind in search of enlightenment!",
+   "uk": "|cffFFFF9FО, відкритий розум у пошуках просвітлення!"
+  },
+  "3000": {
+   "en": "|cffFFFF9FStep right up, friend! Best deals this side of Azeroth!",
+   "uk": "|cffFFFF9FПідходьте, друже! Найкращі ціни по цей бік Азероту!"
+  },
+  "3001": {
+   "en": "|cffFFFF9FLooking to buy? I’m looking to profit! Let's make some deals.",
+   "uk": "|cffFFFF9FХочете купити? А я хочу заробити! Тож до справи."
+  },
+  "3002": {
+   "en": "|cffFFFF9FWelcome back. I have plenty of potent mixtures to sell.",
+   "uk": "|cffFFFF9FЗ поверненням. У мене на продаж чимало міцних сумішей."
+  },
+  "3003": {
+   "en": "|cffFFFF9FYou look like you know how to hold a blade. Care to browse my wares?",
+   "uk": "|cffFFFF9FБачу, з клинком ви давати раду вмієте. Не глянете на мій крам?"
+  },
+  "3004": {
+   "en": "|cffFFFF9FOh, hello! Are you perchance in need of magic? I can oblige!",
+   "uk": "|cffFFFF9FО, вітаю! Вам, бува, не потрібна магія? Радо допоможу!"
+  },
+  "3005": {
+   "en": "|cffFFFF9FHey, it’s you! Wanna look at some of the merchandise you saved?",
+   "uk": "|cffFFFF9FГей, та це ж ви! Не хочете глянути на товар, який самі ж і врятували?"
+  },
+  "3006": {
+   "en": "|cff5ddf26Fresh supplies from the Apothecarium have arrived. Come take a look!",
+   "uk": "|cff5ddf26З Аптекаріуму надійшли свіжі припаси. Підходьте, подивіться!"
+  },
+  "3007": {
+   "en": "|cff5ddf26I’ve forged a number of new items. Could be useful on the battlefield.",
+   "uk": "|cff5ddf26У мене з'явилися нові вироби, щойно з кузні. У бою стануть у пригоді."
+  },
+  "3008": {
+   "en": "|cff5ddf26New discoveries abound! Come, see what has been revealed to me.",
+   "uk": "|cff5ddf26Стільки нових відкриттів! Погляньте, що мені відкрилося."
+  },
+  "3009": {
+   "en": "|cff5ddf26Brand new products in stock! Don’t miss out!",
+   "uk": "|cff5ddf26Новісінький товар! Не проґавте!"
+  },
+  "3010": {
+   "en": "|cffFFFF9FHmm. I suppose I could find a use for this…",
+   "uk": "|cffFFFF9FГм. Гадаю, це мені ще знадобиться..."
+  },
+  "3011": {
+   "en": "|cffFFFF9FWhen it comes to alchemy, anything could be an ingredient.",
+   "uk": "|cffFFFF9FВ алхімії інгредієнтом може стати що завгодно."
+  },
+  "3012": {
+   "en": "|cffFFFF9FInto the cauldron this one goes.",
+   "uk": "|cffFFFF9FА це одразу в казан."
+  },
+  "3013": {
+   "en": "|cffFFFF9FNothing goes to waste around here.",
+   "uk": "|cffFFFF9FТут ніщо не пропадає марно."
+  },
+  "3014": {
+   "en": "|cffFFFF9FIf I can’t reforge it, I’ll reuse it.",
+   "uk": "|cffFFFF9FНе зможу перекувати — знайду інше застосування."
+  },
+  "3015": {
+   "en": "|cffFFFF9FThis is of good make. I’m sure I can do something with it.",
+   "uk": "|cffFFFF9FДобра робота. Щось та й зроблю з цього."
+  },
+  "3016": {
+   "en": "|cffFFFF9FEven the mundane can become magical with effort.",
+   "uk": "|cffFFFF9FЯкщо докласти зусиль, магічним може стати й буденне."
+  },
+  "3017": {
+   "en": "|cffFFFF9FAn intriguing find! I shall have to examine it closely.",
+   "uk": "|cffFFFF9FЦікава знахідка! Треба буде роздивитися її ближче."
+  },
+  "3018": {
+   "en": "|cffFFFF9FIf there's power lingering within this item, I'll find it.",
+   "uk": "|cffFFFF9FЯкщо в цій речі ще жевріє якась сила, я її знайду."
+  },
+  "3019": {
+   "en": "|cffFFFF9FNow that’s a deal! Don’t ask what I’ll do with it.",
+   "uk": "|cffFFFF9FОце я розумію, угода! І не питайте, що я з цим робитиму."
+  },
+  "3020": {
+   "en": "|cffFFFF9FJunk for you, new inventory for me—perfect!",
+   "uk": "|cffFFFF9FДля вас — мотлох, для мене — новий товар. Чудово!"
+  },
+  "3021": {
+   "en": "|cffFFFF9FHey, just don’t expect a cut when I resell this, okay?",
+   "uk": "|cffFFFF9FАле не чекайте на частку, коли я це перепродам, гаразд?"
+  },
+  "3022": {
+   "en": "|cffFFFF9FA stable and effective concoction that won’t dissolve your innards. Probably.",
+   "uk": "|cffFFFF9FСтабільне й дієве зілля, яке не розчинить вам нутрощі. Мабуть."
+  },
+  "3023": {
+   "en": "|cffFFFF9FI’ve refined the formula for that one. There should be fewer side effects.",
+   "uk": "|cffFFFF9FФормулу цього я вже вдосконалив. Побічних ефектів має бути менше."
+  },
+  "3024": {
+   "en": "|cffFFFF9FDistilled from… unusual sources. Handle with care. And gloves.",
+   "uk": "|cffFFFF9FДистильовано з... незвичних джерел. Поводьтеся обережно. І тільки в рукавицях."
+  },
+  "3025": {
+   "en": "|cffFFFF9FThis one is near perfection. You can hardly even taste the decay!",
+   "uk": "|cffFFFF9FЦе майже досконалість. Присмак гнилі ледь відчувається!"
+  },
+  "3026": {
+   "en": "|cffFFFF9FThe finest mixture I’ve ever seen. Every drop is worth its weight in gold.",
+   "uk": "|cffFFFF9FНайкраща суміш, яку я бачив. Кожна крапля на вагу золота."
+  },
+  "3027": {
+   "en": "|cffFFFF9FA bit rusty, but it gets the job done. Sometimes.",
+   "uk": "|cffFFFF9FТрохи іржаве, але діло своє робить. Часом."
+  },
+  "3028": {
+   "en": "|cffFFFF9FOld faithful. Quite reliable.",
+   "uk": "|cffFFFF9FПеревірена річ. Досить надійна."
+  },
+  "3029": {
+   "en": "|cffFFFF9FA keen eye meets a sharp blade. An excellent choice.",
+   "uk": "|cffFFFF9FГостре око до гострого клинка. Чудовий вибір."
+  },
+  "3030": {
+   "en": "|cffFFFF9FA weapon worthy of a conqueror… or a tyrant.",
+   "uk": "|cffFFFF9FЗброя, гідна завойовника... або тирана."
+  },
+  "3031": {
+   "en": "|cffFFFF9FThis blade has a story all its own. Don’t let it end with you.",
+   "uk": "|cffFFFF9FУ цього клинка своя історія. Не дайте їй скінчитися на вас."
+  },
+  "3032": {
+   "en": "|cffFFFF9FA trivial trinket. Still, it thrums with faint traces of magic.",
+   "uk": "|cffFFFF9FПроста дрібничка. А втім, у ній ще бринять слабкі відлуння магії."
+  },
+  "3033": {
+   "en": "|cffFFFF9FI can detect a decent amount of magic in this. Perhaps it will be of use.",
+   "uk": "|cffFFFF9FВідчуваю тут чимало магії. Можливо, вам знадобиться."
+  },
+  "3034": {
+   "en": "|cffFFFF9FThis relic has intricate spellwork woven into it. Use it with caution.",
+   "uk": "|cffFFFF9FУ цю реліквію вплетено химерні чари. Користуйтеся нею обережно."
+  },
+  "3035": {
+   "en": "|cffFFFF9FA powerful item indeed! Great things can be done with the magic it holds.",
+   "uk": "|cffFFFF9FСправді могутня річ! З магією, яку вона береже, можна звершити чимало."
+  },
+  "3036": {
+   "en": "|cffFFFF9FTake good care of this one. With it, you hold the future of the Forsaken.",
+   "uk": "|cffFFFF9FБережіть її. У ваших руках — майбутнє Відречених."
+  },
+  "3037": {
+   "en": "|cffFFFF9FYou get what you pay for!",
+   "uk": "|cffFFFF9FЯка ціна, така й річ!"
+  },
+  "3038": {
+   "en": "|cffFFFF9FNow this is a smart purchase. Trust me!",
+   "uk": "|cffFFFF9FОце розумна покупка. Повірте мені!"
+  },
+  "3039": {
+   "en": "|cffFFFF9FTop-tier goods for a top-tier price. No refunds!",
+   "uk": "|cffFFFF9FНайкращий товар за найвищу ціну. Поверненню не підлягає!"
+  },
+  "3040": {
+   "en": "|cffFFFF9FOho! Premium stock! Don’t ask where I got it.",
+   "uk": "|cffFFFF9FОго! Добірний товар! Не питайте, звідки він у мене."
+  },
+  "3041": {
+   "en": "|cffFFFF9FA one-of-a-kind item for a one-of-a-kind customer! Only available from yours truly!",
+   "uk": "|cffFFFF9FЄдиний у своєму роді товар для єдиного у своєму роді покупця! Лише в мене!"
+  },
+  "3042": {
+   "en": "Glix Xizzix",
+   "uk": "Ґлікс Ксіззікс"
+  },
+  "3043": {
+   "en": "Monstrous Experiment",
+   "uk": "Потворний піддослідний"
+  },
+  "3045": {
+   "en": "Causes this unit to attack, dealing damage to all units in a conal area, knocking them back. Large units are knocked back shorter distance unless severely damaged.",
+   "uk": "Одиниця завдає удару, що ранить і відкидає всіх у конусі перед нею. Великі одиниці відкидає на меншу відстань, якщо вони не тяжко поранені."
+  },
+  "3046": {
+   "en": "Causes this unit to attack, dealing damage to all units in a conal area, knocking them back. Large units are knocked back shorter distance unless severely damaged.",
+   "uk": "Одиниця завдає удару, що ранить і відкидає всіх у конусі перед нею. Великі одиниці відкидає на меншу відстань, якщо вони не тяжко поранені."
+  },
+  "3049": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "3051": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "3071": {
+   "en": "Use the pillars to avoid Mograine's shockwave.",
+   "uk": "Ховайтеся за колонами від ударної хвилі Моґрейна."
+  },
+  "3082": {
+   "en": "Talk to Magistrate Sevren in Brill",
+   "uk": "Поговоріть із мировим суддею Севреном у Бриллі"
+  },
+  "3084": {
+   "en": "Tunnels Collapsed",
+   "uk": "тунелів обвалено"
+  },
+  "3086": {
+   "en": "Assess the Damage",
+   "uk": "Оцінка збитків"
+  },
+  "3089": {
+   "en": "Deal with the goblins",
+   "uk": "Розберіться з ґоблінами"
+  },
+  "3098": {
+   "en": "Eliminate the Scarlet Crusaders in Brill",
+   "uk": "Знищте воїнів Багряного ордену в Бриллі"
+  },
+  "3101": {
+   "en": "The zombie and skeleton experiments can knock back the boss when it's weakened",
+   "uk": "Піддослідні зомбі та скелети можуть відкинути боса, коли він ослаблений"
+  },
+  "3110": {
+   "en": "Captain Roderick",
+   "uk": "Капітан Родерік"
+  },
+  "3111": {
+   "en": "Inquisitor Argus",
+   "uk": "Інквізитор Арґус"
+  },
+  "3112": {
+   "en": "Renault Mograine",
+   "uk": "Рено Моґрейн"
+  },
+  "3113": {
+   "en": "Scarlet Commander",
+   "uk": "Багряний командир"
+  },
+  "3114": {
+   "en": "Keever",
+   "uk": "Ківер"
+  },
+  "3115": {
+   "en": "Lexington Mortaim",
+   "uk": "Лексінґтон Мортейм"
+  },
+  "3116": {
+   "en": "Keever",
+   "uk": "Ківер"
+  },
+  "3118": {
+   "en": "Pylon Activated!",
+   "uk": "Пілон увімкнено!"
+  },
+  "3121": {
+   "en": "Pylon Deactivated!",
+   "uk": "Пілон вимкнено!"
+  },
+  "3125": {
+   "en": "Pylon ready!",
+   "uk": "Пілон готовий!"
+  },
+  "3127": {
+   "en": "Overcharge!",
+   "uk": "Перевантаження!"
+  },
+  "3130": {
+   "en": "At least 1 worker must survive",
+   "uk": "Щонайменше 1 робітник має вижити"
+  },
+  "3133": {
+   "en": "All workers died!",
+   "uk": "Усі робітники загинули!"
   },
   "3136": {
    "en": "At least 1 worker must survive",
    "uk": "Щонайменше 1 робітник має вижити"
+  },
+  "3139": {
+   "en": "All workers died!",
+   "uk": "Усі робітники загинули!"
+  },
+  "3143": {
+   "en": "COMPLETED",
+   "uk": "ВИКОНАНО"
+  },
+  "3147": {
+   "en": " (Completed)",
+   "uk": " (Завершено)"
+  },
+  "3157": {
+   "en": "Lexington Mortaim",
+   "uk": "Лексінґтон Мортейм"
+  },
+  "3158": {
+   "en": "Train Lexington Mortaim",
+   "uk": "Тренувати Лексінґтона Мортейма"
+  },
+  "3167": {
+   "en": "You can only use this on lesser experiments.",
+   "uk": "Це діє лише на слабших піддослідних."
+  },
+  "3168": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "3169": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "3170": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "3171": {
+   "en": "Uncover what happened at Balnir Farmstead",
+   "uk": "З'ясуйте, що сталося на фермі Балнірів"
   }
  }
 }

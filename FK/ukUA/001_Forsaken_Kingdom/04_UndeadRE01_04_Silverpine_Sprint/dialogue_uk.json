@@ -1,23 +1,319 @@
 {
  "map": "UndeadRE01_04",
  "locale": "ukUA",
- "note": "Machine UK draft for the site editor (EN->UK), game codes/tags preserved. Proofread via the in-page editor.",
+ "note": "RU-based re-translation checked against EN and the warcraft-in-ua dictionary, 2026-12-26; under review",
  "strings": {
+  "4": {
+   "en": "Silverpine Sprint",
+   "uk": "Сріблястий заїзд"
+  },
+  "60": {
+   "en": "Blizzard Entertainment",
+   "uk": "Blizzard Entertainment"
+  },
+  "82": {
+   "en": "Silverpine Forest",
+   "uk": "Сріблястий бір"
+  },
+  "83": {
+   "en": "The Mechanical Engineers’ Guild of Azeroth, or MEGA for short, sponsors all manner of racing competitions across Azeroth. Despite rumors of lycanthropic worgen howling in the night, MEGA continues to host the Silverpine Sprint on the northern edge of Silverpine Forest.",
+   "uk": "Гільдія інженерів-механіків Азероту, або ж МЕГА, проводить найрізноманітніші перегони по всьому Азероту. Попри чутки про ворґенів, що виють уночі, МЕГА й далі влаштовує «Сріблястий заїзд» на північній околиці Сріблястого бору."
+  },
+  "2183": {
+   "en": "Miko Screwmaker",
+   "uk": "Міко Шурупороб"
+  },
+  "2184": {
+   "en": "Ginsi Masterwrench",
+   "uk": "Ґінсі Гайкокрут"
+  },
+  "2190": {
+   "en": "Xam Farwalker",
+   "uk": "Ксам Далекохід"
+  },
+  "2193": {
+   "en": "Tim Spark",
+   "uk": "Тім Іскра"
+  },
+  "2194": {
+   "en": "Neva Suncastle",
+   "uk": "Нева Сонцезамок"
+  },
+  "2198": {
+   "en": "Kallix",
+   "uk": "Каллікс"
+  },
+  "2201": {
+   "en": "Verios Sintalon",
+   "uk": "Веріос Сінталон"
+  },
+  "2243": {
+   "en": "Spectator Human Male 1",
+   "uk": "Глядач-людина 1"
+  },
+  "2244": {
+   "en": "Spectator Human Male 2",
+   "uk": "Глядач-людина 2"
+  },
+  "2245": {
+   "en": "Spectator Ogre Mage",
+   "uk": "Глядач — оґр-маг"
+  },
+  "2246": {
+   "en": "Spectator Ogre Warrior",
+   "uk": "Глядач — оґр-воїн"
+  },
+  "2247": {
+   "en": "Spectator Human Female 1",
+   "uk": "Глядачка-людина 1"
+  },
+  "2248": {
+   "en": "Spectator Goblin 1",
+   "uk": "Глядач-ґоблін 1"
+  },
+  "2249": {
+   "en": "Spectator High Elf Male",
+   "uk": "Глядач — високий ельф"
+  },
+  "2250": {
+   "en": "Spectator Human Child",
+   "uk": "Мала дитина серед глядачів"
+  },
+  "2251": {
+   "en": "Spectator High Elf Female",
+   "uk": "Глядачка — висока ельфійка"
+  },
+  "2252": {
+   "en": "Spectator Human Child 2",
+   "uk": "Мала дитина серед глядачів 2"
+  },
+  "2253": {
+   "en": "Spectator Goblin 2",
+   "uk": "Глядач-ґоблін 2"
+  },
+  "2261": {
+   "en": "Spectator Goblin 3",
+   "uk": "Глядач-ґоблін 3"
+  },
+  "2262": {
+   "en": "Spectator Night Elf",
+   "uk": "Глядач — нічний ельф"
+  },
+  "2263": {
+   "en": "Spectator Tauren",
+   "uk": "Глядач-таурен"
+  },
+  "2264": {
+   "en": "Spectator Dog",
+   "uk": "Глядач-собака"
+  },
+  "2267": {
+   "en": "Spectator Peon",
+   "uk": "Глядач-батрак"
+  },
+  "2268": {
+   "en": "Spectator Peasant",
+   "uk": "Глядач-селянин"
+  },
+  "2269": {
+   "en": "Spectator Shredder",
+   "uk": "Глядач-дробитель"
+  },
+  "2270": {
+   "en": "Spectator Blood Elf Engineer",
+   "uk": "Глядач — кривавий ельф-інженер"
+  },
+  "2271": {
+   "en": "Spectator Shaman",
+   "uk": "Глядач-шаман"
+  },
+  "2272": {
+   "en": "Spectator Panda",
+   "uk": "Глядач-панда"
+  },
+  "2274": {
+   "en": "Spectator Dryad",
+   "uk": "Глядачка-дріада"
+  },
+  "2275": {
+   "en": "Spectator Mountain Giant",
+   "uk": "Глядач — гірський велетень"
+  },
+  "2277": {
+   "en": "Spectator Stag",
+   "uk": "Глядач-олень"
+  },
+  "2278": {
+   "en": "Spectator Sorceress",
+   "uk": "Глядачка-чаклунка"
+  },
+  "2279": {
+   "en": "Spectator Archmage",
+   "uk": "Глядач-архімаг"
+  },
+  "2280": {
+   "en": "Spectator Mortar Team",
+   "uk": "Глядачі — мінометний загін"
+  },
+  "2281": {
+   "en": "Spectator Ogre Lord",
+   "uk": "Глядач — володар оґрів"
+  },
+  "2282": {
+   "en": "Spectator Water Elemental",
+   "uk": "Глядач — водяний елементаль"
+  },
+  "2283": {
+   "en": "Spectator Footman",
+   "uk": "Глядач-піхотинець"
+  },
+  "2284": {
+   "en": "Spectator Priest",
+   "uk": "Глядач-жрець"
+  },
+  "2285": {
+   "en": "Spectator Kodo",
+   "uk": "Глядач-кодо"
+  },
+  "2286": {
+   "en": "Spectator Wolf",
+   "uk": "Глядач-вовк"
+  },
+  "2290": {
+   "en": "Spectator Banshee",
+   "uk": "Глядачка-банші"
+  },
+  "2291": {
+   "en": "Spectator Acolyte",
+   "uk": "Глядач-прислужник"
+  },
+  "2292": {
+   "en": "Spectator Skeleton",
+   "uk": "Глядач-скелет"
+  },
+  "2295": {
+   "en": "Ghosts",
+   "uk": "Привиди"
+  },
+  "2300": {
+   "en": "Neutrals",
+   "uk": "Нейтральні"
+  },
+  "2301": {
+   "en": "Spectator Murloc",
+   "uk": "Глядач-мурлок"
+  },
+  "2302": {
+   "en": "Spectator Murloc Yellow",
+   "uk": "Глядач — жовтий мурлок"
+  },
+  "2320": {
+   "en": "Garek Bandarion",
+   "uk": "Ґарек Бандаріон"
+  },
+  "2330": {
+   "en": "Spectator Forest Troll",
+   "uk": "Глядач — лісовий троль"
+  },
+  "2331": {
+   "en": "Spectator Dark Troll",
+   "uk": "Глядач — темний троль"
+  },
+  "2338": {
+   "en": "Spectator Zombie",
+   "uk": "Глядач-зомбі"
+  },
+  "2339": {
+   "en": "Spectator Ghoul",
+   "uk": "Глядач-вурдалак"
+  },
+  "2340": {
+   "en": "Spectator Gnoll",
+   "uk": "Глядач-ґнол"
+  },
+  "2341": {
+   "en": "Spectator Gnoll Warden",
+   "uk": "Глядач — ґнол-наглядач"
+  },
+  "2343": {
+   "en": "Spectator Forsaken Villager (Male)",
+   "uk": "Глядач — селянин-Відречений"
+  },
+  "2344": {
+   "en": "Spectator Forsaken Villager (Female)",
+   "uk": "Глядачка — селянка-Відречена"
+  },
+  "2345": {
+   "en": "Spectator Necromancer",
+   "uk": "Глядач-некромант"
+  },
+  "2347": {
+   "en": "Spectator Druid of the Claw",
+   "uk": "Глядач — друїд кігтя"
+  },
+  "2348": {
+   "en": "Spectator Andos Noonflare",
+   "uk": "Глядач Андос Полудень"
+  },
+  "2352": {
+   "en": "Spectator Grunt",
+   "uk": "Глядач-рубайло"
+  },
+  "2353": {
+   "en": "Red Murloc",
+   "uk": "Червоний мурлок"
+  },
+  "2354": {
+   "en": "Yellow Murloc",
+   "uk": "Жовтий мурлок"
+  },
+  "2355": {
+   "en": "Dark Ranger",
+   "uk": "Темний слідопит"
+  },
+  "2356": {
+   "en": "Zombie",
+   "uk": "Зомбі"
+  },
+  "2358": {
+   "en": "Xenna",
+   "uk": "Ксенна"
+  },
+  "2399": {
+   "en": "Spectator Ghost Male 1",
+   "uk": "Глядач-привид 1"
+  },
+  "2400": {
+   "en": "Spectator Ghost Male 2",
+   "uk": "Глядач-привид 2"
+  },
+  "2401": {
+   "en": "Spectator Ghost Female 1",
+   "uk": "Глядачка-привид 1"
+  },
+  "2411": {
+   "en": "Spectator Ghost Footman",
+   "uk": "Глядач — привид піхотинця"
+  },
+  "2419": {
+   "en": "Spectator Howling Wolf",
+   "uk": "Глядач — вовк-виюн"
+  },
   "2430": {
    "en": "Easy on the throttle, now...",
-   "uk": "Повільніше з газом, обережно..."
+   "uk": "Легше з газом..."
   },
   "2497": {
    "en": "You have to stay on the road!",
-   "uk": "Ти маєш триматися дороги!"
+   "uk": "Тримайся дороги!"
   },
   "2510": {
    "en": "Garek, you're breaking the vehicle!",
-   "uk": "Гареку, ти ламаєш машину!"
+   "uk": "Ґареку, ти ж машину розіб'єш!"
   },
   "2576": {
    "en": "To the left, Garek!",
-   "uk": "Ліворуч, Гареку!"
+   "uk": "Повертай ліворуч, Ґареку!"
   },
   "2577": {
    "en": "Left turn coming up!",
@@ -29,7 +325,7 @@
   },
   "2579": {
    "en": "Turn right, Garek!",
-   "uk": "Праворуч, Гареку!"
+   "uk": "Повертай праворуч, Ґареку!"
   },
   "2580": {
    "en": "Right turn ahead!",
@@ -45,131 +341,339 @@
   },
   "2583": {
    "en": "Garek, Garek, what are you doing, man?!",
-   "uk": "Гареку, Гареку, що ти робиш, друже?!"
+   "uk": "Ґареку, Ґареку, що ти робиш, друже?!"
   },
   "2584": {
    "en": "Garek! Listen to my calls!",
-   "uk": "Гареку! Слухай мої команди!"
+   "uk": "Ґареку! Слухай, що я кажу!"
   },
   "2585": {
    "en": "Concentrate, Garek! Please!",
-   "uk": "Зосередься, Гареку! Благаю!"
+   "uk": "Зосередься, Ґареку! Благаю!"
   },
   "2588": {
    "en": "Triple caution! Triple caution!",
-   "uk": "Потрійна обережність! Потрійна обережність!"
+   "uk": "Обережніше! Обережніше!"
   },
   "2605": {
    "en": "Home stretch! Into the finish, Garek!",
-   "uk": "Фінішна пряма! До фінішу, Гареку!"
+   "uk": "Фінішна пряма! Тисни, Ґареку!"
   },
   "2608": {
    "en": "All right, Garek. You'll be alone on the track, trying to beat the other drivers' times.",
-   "uk": "Гаразд, Гареку. Ти будеш сам на трасі й маєш перевершити час інших гонщиків."
+   "uk": "Отже, Ґареку, на трасі ти сам. Побий час інших гонщиків!"
   },
   "2609": {
    "en": "Listen to my instructions, keep your eyes on the road, and let's win this thing!",
-   "uk": "Слухай мої вказівки, не зводь очей з дороги — і виграймо цю гонку!"
+   "uk": "Слухай мої вказівки, не зводь очей з дороги — і ми виграємо ці перегони!"
   },
   "2613": {
    "en": "Ready... Set... GO!",
-   "uk": "На старт... Увага... РУШ!"
+   "uk": "На старт... Увага... Руш!"
   },
   "2618": {
    "en": "I said easy!",
-   "uk": "Я ж казав — повільніше!"
+   "uk": "Легше, кажу!"
+  },
+  "2714": {
+   "en": "Spectator Rifleman",
+   "uk": "Глядач-стрілець"
+  },
+  "2715": {
+   "en": "Spectator Gryphon Rider",
+   "uk": "Глядач — вершник на грифоні"
+  },
+  "2716": {
+   "en": "Spectator Mountain King",
+   "uk": "Глядач — гірський король"
+  },
+  "2717": {
+   "en": "Spectator Blademaster",
+   "uk": "Глядач — майстер меча"
+  },
+  "2762": {
+   "en": "1st",
+   "uk": "1-ше місце"
+  },
+  "2763": {
+   "en": "2nd",
+   "uk": "2-ге місце"
+  },
+  "2764": {
+   "en": "3rd",
+   "uk": "3-тє місце"
+  },
+  "2765": {
+   "en": "4th",
+   "uk": "4-те місце"
+  },
+  "2766": {
+   "en": "5th",
+   "uk": "5-те місце"
+  },
+  "2767": {
+   "en": "6th",
+   "uk": "6-те місце"
+  },
+  "2768": {
+   "en": "7th",
+   "uk": "7-ме місце"
+  },
+  "2769": {
+   "en": "8th",
+   "uk": "8-ме місце"
+  },
+  "2770": {
+   "en": "9th",
+   "uk": "9-те місце"
+  },
+  "2771": {
+   "en": "10th",
+   "uk": "10-те місце"
+  },
+  "2772": {
+   "en": "WRONG DIRECTION!",
+   "uk": "НЕ В ТОЙ БІК!"
+  },
+  "2774": {
+   "en": "Disable Ghosts",
+   "uk": "Вимкнути привидів"
+  },
+  "2775": {
+   "en": "Disable Co-Driver",
+   "uk": "Вимкнути штурмана"
+  },
+  "2776": {
+   "en": "Restart",
+   "uk": "Почати знову"
+  },
+  "2777": {
+   "en": "Restart Race",
+   "uk": "Почати перегони знову"
+  },
+  "2778": {
+   "en": "Restart this race and get another shot at a podium finish.",
+   "uk": "Почніть перегони знову й ще раз спробуйте зійти на п'єдестал."
+  },
+  "2779": {
+   "en": "Restart Race?",
+   "uk": "Почати перегони знову?"
+  },
+  "2780": {
+   "en": "Exit Map",
+   "uk": "Вийти з мапи"
+  },
+  "2781": {
+   "en": "Exit Map?",
+   "uk": "Вийти з мапи?"
+  },
+  "2782": {
+   "en": "Leave this race and return to the Undercity. If you've finished this race at least once, you may complete the quest and collect rewards based on your best finish.",
+   "uk": "Залишити перегони й повернутися до Підміста. Якщо ви бодай раз дісталися фінішу, можна завершити завдання й отримати винагороду за ваш найкращий результат."
+  },
+  "2783": {
+   "en": "Yes",
+   "uk": "Так"
+  },
+  "2784": {
+   "en": "No",
+   "uk": "Ні"
+  },
+  "2785": {
+   "en": "EXPLODED",
+   "uk": "ВИБУХ"
+  },
+  "2786": {
+   "en": "EATEN BY MURLOCS",
+   "uk": "ВАС З'ЇЛИ МУРЛОКИ"
+  },
+  "2787": {
+   "en": "Press ESC to continue",
+   "uk": "Натисніть ESC, щоб продовжити"
+  },
+  "2788": {
+   "en": "Menu",
+   "uk": "Меню"
+  },
+  "2789": {
+   "en": "Complete Quest",
+   "uk": "Завершити завдання"
+  },
+  "2790": {
+   "en": "Abandon Quest",
+   "uk": "Відмовитися від завдання"
+  },
+  "2791": {
+   "en": "Stay Here",
+   "uk": "Лишитися тут"
+  },
+  "2792": {
+   "en": "Abandon Quest?",
+   "uk": "Відмовитися від завдання?"
+  },
+  "2793": {
+   "en": "Watch Replay",
+   "uk": "Переглянути повтор"
+  },
+  "2794": {
+   "en": "Restart Replay",
+   "uk": "Повтор спочатку"
+  },
+  "2795": {
+   "en": "Return to Undercity?",
+   "uk": "Повернутися до Підміста?"
+  },
+  "2796": {
+   "en": "DNF",
+   "uk": "не фінішував"
+  },
+  "2797": {
+   "en": "Go!",
+   "uk": "Уперед!"
+  },
+  "2798": {
+   "en": "Ok",
+   "uk": "Гаразд"
+  },
+  "2799": {
+   "en": "GO!",
+   "uk": "УПЕРЕД!"
+  },
+  "2800": {
+   "en": "You've finished in |cffffcc00",
+   "uk": "Ви посіли |cffffcc00"
+  },
+  "2801": {
+   "en": " place|r. |n|nYour best finish is |cffffcc00",
+   "uk": " |r. |n|nВаш найкращий результат: |cffffcc00"
+  },
+  "2802": {
+   "en": "|r.|n|nComplete the quest to collect your reward, or race again for a chance to improve your result.",
+   "uk": "|r.|n|nЗавершіть завдання, щоб отримати винагороду, або спробуйте поліпшити результат у новому заїзді."
+  },
+  "2803": {
+   "en": " place|r.|n|nComplete the quest to collect your reward, or race again for a chance to improve your result.",
+   "uk": " |r.|n|nЗавершіть завдання, щоб отримати винагороду, або спробуйте поліпшити результат у новому заїзді."
+  },
+  "2804": {
+   "en": "Ready",
+   "uk": "На старт"
+  },
+  "2805": {
+   "en": "Set",
+   "uk": "Увага"
+  },
+  "2809": {
+   "en": "\"Ready... Set... Go!\"",
+   "uk": "\"На старт... Увага... Руш!\""
+  },
+  "2810": {
+   "en": "Spectator Goblin 1 (on Crate)",
+   "uk": "Глядач-ґоблін 1"
+  },
+  "2811": {
+   "en": "Spectator Goblin 4",
+   "uk": "Глядач-ґоблін 4"
+  },
+  "2812": {
+   "en": "Spectator Goblin 5",
+   "uk": "Глядач-ґоблін 5"
+  },
+  "2813": {
+   "en": "Spectator Goblin 1 (on lower Crate)",
+   "uk": "Глядач-ґоблін 1"
   },
   "2815": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2816": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2817": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2818": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2819": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2820": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2821": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2822": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2823": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2824": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2825": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2826": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2827": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2828": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2829": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2830": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2831": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2832": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2833": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2834": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2835": {
    "en": "Abomination on the road!",
-   "uk": "Мерзота на дорозі!"
+   "uk": "Поганище на дорозі!"
   },
   "2836": {
    "en": "We won?! We won! Never doubted you for a second!",
-   "uk": "Ми перемогли?! Ми перемогли! Жодної миті в тобі не сумнівався!"
+   "uk": "Ми перемогли?! Ми перемогли! Я в тобі ні миті не сумнівався!"
   },
   "2837": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2838": {
    "en": "Not bad for an amateur. I guess.",
@@ -177,15 +681,163 @@
   },
   "2839": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "2840": {
    "en": "Well... any race you can walk away from, yeah?",
-   "uk": "Ну... будь-яка гонка, з якої виходиш живим, — вдала, еге ж?"
+   "uk": "Ну... Не розбився — і то добре, правда ж?"
   },
   "2841": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
+  },
+  "2845": {
+   "en": "Spectator Druid of the Talon",
+   "uk": "Глядач — друїд ворона"
+  },
+  "2846": {
+   "en": "Goblin Blimp",
+   "uk": "Ґоблінський дирижабль"
+  },
+  "2847": {
+   "en": "Mak'Rai",
+   "uk": "Мак'Рай"
+  },
+  "2858": {
+   "en": "Glix",
+   "uk": "Ґлікс"
+  },
+  "2861": {
+   "en": "Isabel Ebeston",
+   "uk": "Ізабель Ебестон"
+  },
+  "2866": {
+   "en": "Control your car with |cffffcc00WASD|r, |cffffcc00arrow keys|r, or |cffffcc00Num-Pad 8|r, |cffffcc004|r, |cffffcc005|r, and |cffffcc006|r.|n|nYou can also brake with |cffffcc00Spacebar|r.|n|n|cffffcc00Brake|r and |cffffcc00steer|r at the same time to turn the car quickly!",
+   "uk": "Кермуйте автівкою за допомогою |cffffcc00WASD|r, |cffffcc00стрілок|r або клавіш |cffffcc008|r, |cffffcc004|r, |cffffcc005|r та |cffffcc006|r на цифровій клавіатурі.|n|nГальмувати можна також |cffffcc00пробілом|r.|n|n|cffffcc00Гальмуйте|r й |cffffcc00повертайте|r водночас, щоб швидко розвернути автівку!"
+  },
+  "2914": {
+   "en": "Andos Noonflare",
+   "uk": "Андос Полудень"
+  },
+  "2915": {
+   "en": "Bernard Rich",
+   "uk": "Бернард Річ"
+  },
+  "2916": {
+   "en": "Brab'jin",
+   "uk": "Браб'джин"
+  },
+  "2917": {
+   "en": "Ginsi Masterwrench",
+   "uk": "Ґінсі Гайкокрут"
+  },
+  "2918": {
+   "en": "Isabel Ebeston",
+   "uk": "Ізабель Ебестон"
+  },
+  "2919": {
+   "en": "Jo Fang",
+   "uk": "Джо Фан"
+  },
+  "2920": {
+   "en": "Kallix Ridgeblaster",
+   "uk": "Каллікс Скелелом"
+  },
+  "2921": {
+   "en": "Konen Icebeard",
+   "uk": "Конен Кригобород"
+  },
+  "2922": {
+   "en": "Mak'Rai",
+   "uk": "Мак'Рай"
+  },
+  "2923": {
+   "en": "Miko Screwmaker",
+   "uk": "Міко Шурупороб"
+  },
+  "2924": {
+   "en": "Neva Suncastle",
+   "uk": "Нева Сонцезамок"
+  },
+  "2925": {
+   "en": "Nikki Hunt",
+   "uk": "Ніккі Гант"
+  },
+  "2926": {
+   "en": "Norro Landowe",
+   "uk": "Норро Ландов"
+  },
+  "2927": {
+   "en": "Patricia Danick",
+   "uk": "Патриція Данік"
+  },
+  "2928": {
+   "en": "Personal Best",
+   "uk": "Особистий рекорд"
+  },
+  "2929": {
+   "en": "Rico Alabaster",
+   "uk": "Ріко Алебастр"
+  },
+  "2930": {
+   "en": "Tim Spark",
+   "uk": "Тім Іскра"
+  },
+  "2931": {
+   "en": "Verios Sintalon",
+   "uk": "Веріос Сінталон"
+  },
+  "2932": {
+   "en": "William H. Stone",
+   "uk": "Вільям Г. Стоун"
+  },
+  "2933": {
+   "en": "Xam Farwalker",
+   "uk": "Ксам Далекохід"
+  },
+  "2934": {
+   "en": "Xenna",
+   "uk": "Ксенна"
+  },
+  "2935": {
+   "en": "Garek Bandarion",
+   "uk": "Ґарек Бандаріон"
+  },
+  "2937": {
+   "en": "Easy",
+   "uk": "Легко"
+  },
+  "2940": {
+   "en": "Normal",
+   "uk": "Звичайно"
+  },
+  "2943": {
+   "en": "Hard",
+   "uk": "Важко"
+  },
+  "2946": {
+   "en": "Insane",
+   "uk": "Шалено"
+  },
+  "2949": {
+   "en": "Select Difficulty",
+   "uk": "Виберіть складність"
+  },
+  "2950": {
+   "en": "The Mechanical Engineers’ Guild of Azeroth sponsors all manner of racing competitions across Azeroth. Despite rumors of lycanthropic worgen howling in the night, MEGA continues to host the Silverpine Sprint on the northern edge of Silverpine Forest.",
+   "uk": "Гільдія інженерів-механіків Азероту проводить найрізноманітніші перегони по всьому Азероту. Попри чутки про ворґенів, що виють уночі, МЕГА й далі влаштовує «Сріблястий заїзд» на північній околиці Сріблястого бору."
+  },
+  "2951": {
+   "en": "Devora Hill",
+   "uk": "Девора Гілл"
+  },
+  "2952": {
+   "en": "Garek & Glix",
+   "uk": "Ґарек і Ґлікс"
+  },
+  "2953": {
+   "en": "Professional Drivers",
+   "uk": "Професійні гонщики"
   }
  }
 }

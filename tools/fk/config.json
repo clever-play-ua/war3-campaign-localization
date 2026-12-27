@@ -1,0 +1,87 @@
+{
+ "game": "F:/Games/Warcraft III",
+ "work": "F:/Games/Warcraft III/FK_work",
+ "install": "~/Documents/Warcraft III/Campaigns",
+ "version": "3.0.1.24371",
+ "versions": {"3.0.1.24371": "."},
+ "forbidden_words": {"юніт": "одиниця", "єгер": "слідопит"},
+ "campaigns": {
+  "main": {
+   "file": "FK_UA.w3n",
+   "name": "Forsaken Kingdom - Кампанія Відречених [v.0.2]",
+   "test_name": "Forsaken Kingdom - Кампанія Відречених [v.0.2]",
+   "description": ["Кампанія Відречених: продовження Forsaken Kingdom українською.", "", "Переклад: Спілка Clever Play UA"],
+   "test_description": ["Кампанія Відречених: продовження Forsaken Kingdom українською.", "", "Тестова збірка v.0.2", "", "Переклад: Спілка Clever Play UA"],
+   "race": "Undead",
+   "texts": "FK/ukUA/001_Forsaken_Kingdom",
+   "corrections": [],
+   "maps": ["UndeadRE01", "UndeadRE01_02", "UndeadRE01_03", "UndeadRE01_04", "UndeadRE01_05", "UndeadRE01_06",
+            "UndeadRE02", "UndeadRE02_01", "UndeadRE02_02", "UndeadRE02_03", "UndeadRE02_04", "UndeadRE02_06",
+            "UndeadRE03Interlude", "UndeadRE03a", "UndeadRE03b"],
+   "acts": [["UndeadRE01", "UndeadRE01_02", "UndeadRE01_03", "UndeadRE01_04", "UndeadRE01_05", "UndeadRE01_06"],
+            ["UndeadRE02", "UndeadRE02_01", "UndeadRE02_02", "UndeadRE02_03", "UndeadRE02_04", "UndeadRE02_06"]],
+   "menu": {
+    "UndeadRE01": ["Акт перший", "Місто мерців"],
+    "UndeadRE02": ["Акт другий", "Багряне полум'я"],
+    "UndeadRE03Interlude": ["Інтерлюдія", "Зловісна тінь"],
+    "UndeadRE03a": ["Акт третій", "Війна проклятих"],
+    "UndeadRE03b": ["Акт третій, фінал", "Наксрамас"]
+   },
+   "titles": {
+    "UndeadRE01": "Акт 1. Місто мерців",
+    "UndeadRE01_02": "Акт 1. Руїни Столиці",
+    "UndeadRE01_03": "Акт 1. Тірісфальське перелісся",
+    "UndeadRE01_04": "Акт 1. Сріблястий заїзд",
+    "UndeadRE01_05": "Акт 1. Святилище потаємних знань",
+    "UndeadRE01_06": "Акт 1. Собор",
+    "UndeadRE02": "Акт 2. Багряне полум'я",
+    "UndeadRE02_01": "Акт 2. Забута печера",
+    "UndeadRE02_02": "Акт 2. Тірісфальське перелісся",
+    "UndeadRE02_03": "Акт 2. Табір клану Чорного Каменю",
+    "UndeadRE02_04": "Акт 2. Варта Світанку",
+    "UndeadRE02_06": "Акт 2. Багряний монастир",
+    "UndeadRE03Interlude": "Інтерлюдія. Зловісна тінь",
+    "UndeadRE03a": "Акт 3. Війна проклятих",
+    "UndeadRE03b": "Акт 3. Наксрамас"
+   },
+   "voice": "voiceover/main",
+   "voices": "voices_main.json",
+   "voice_made_by": "ai",
+   "voice_default": 2,
+   "loading": "loading_undead/ua",
+   "menu_video": "campaign_ui/undead/fk_undead.webm",
+   "preview": "campaign_ui/undead/preview.tga"
+  },
+  "prologue": {
+   "file": "FK_Last_Days_of_Lordaeron_UK_0_2.w3n",
+   "name": "Forsaken Kingdom - Приквел «Останні дні Лордерону» [v.0.2]",
+   "description": ["Пролог кампанії Forsaken Kingdom від Blizzard українською.", "", "Вартовий Ґарек і капітан Ланден зустрічають принца Артаса, що повертається з Нортренду.", "", "Переклад: Clever Play UA"],
+   "race": "Human",
+   "texts": "FK/ukUA/000_The_Last_Days_of_Lordaeron",
+   "corrections": ["fk-uk-from-build-2026-12-21.json"],
+   "maps": ["HumanRE01", "HumanRE02", "HumanRE02Interlude", "HumanRE03", "HumanRE04"],
+   "acts": [],
+   "menu": {
+    "HumanRE01": ["Розділ I", "Повернення додому"],
+    "HumanRE02": ["Розділ II", "Віроломство"],
+    "HumanRE02Interlude": ["Інтерлюдія", "Світлоносець"],
+    "HumanRE03": ["Розділ III", "Облога"],
+    "HumanRE04": ["Розділ IV", "Відплата"]
+   },
+   "titles": {
+    "HumanRE01": "Розділ I. Повернення додому",
+    "HumanRE02": "Розділ II. Віроломство",
+    "HumanRE02Interlude": "Інтерлюдія. Світлоносець",
+    "HumanRE03": "Розділ III. Облога",
+    "HumanRE04": "Розділ IV. Відплата"
+   },
+   "voice": "voiceover/prologue",
+   "voices": "voices_prologue.json",
+   "voice_made_by": "ai",
+   "voice_default": 2,
+   "loading": "loading_ua/crest",
+   "menu_video": "fk_human_menu.webm",
+   "preview": "campaign_ui/preview.tga"
+  }
+ }
+}

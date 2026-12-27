@@ -1,9 +1,13 @@
 """Check a decompiled Forsaken Kingdom script against Blizzard's original bytecode (docs/KNOWLEDGE.md 7.1c).
 
-    python tools/fk_lua_check.py structure <orig.luac> <decompiled.lua>
-    python tools/fk_lua_check.py diff      <orig.luac> <decompiled.lua> --api <dir with common.j, Blizzard.j> [--seeds 3]
-    python tools/fk_lua_check.py all       <luac_dir> <lua_dir> --api <dir> [--maps ...] [--report out.json]
-    python tools/fk_lua_check.py selftest  <decompiled.lua> --api <dir>      # harness check: compares the source with itself
+    python tools/fk/check_lua.py all [--version V] [--maps ...] [--seeds 5] [--fix]        # the scripts of a version
+    python tools/fk/check_lua.py structure <orig.luac> <decompiled.lua>
+    python tools/fk/check_lua.py diff      <orig.luac> <decompiled.lua> [--seeds 3]
+    python tools/fk/check_lua.py selftest  <decompiled.lua>                                # compares the source with itself
+
+--fix: with the repairs of patch_paths.fix_decompiler, as in the build. Expected: 0 errors; UndeadRE01_04, UndeadRE02 and
+UndeadRE02_01 show differences in the trace that are noise (KNOWLEDGE.md 7.1c). "all" ends with exit code 1 if a script has errors.
+With --version only the maps are looked at that this version does not share with an older one.
 
 Level 2 "structure": the decompiled source is compiled again with stock Lua 5.3 (lupa) and both function trees are
 compared function by function (same order = source order): parameters, vararg, upvalue count and names, number of
@@ -21,6 +25,8 @@ native calls; the traces of the original and the decompiled script must be ident
 branches on stub results go both ways.
 """
 import argparse, json, os, re, struct, sys, time
+
+import common
 
 # ----------------------------------------------------------------------------- Lua 5.3 bytecode
 
@@ -543,9 +549,8 @@ def check_map(luac_path, lua_path, api, seeds, budget, do_diff=True, fix=False):
     src = open(lua_path, encoding="utf-8").read()
     t0 = time.time()
     fixes = None
-    if fix:  # check what the build ships: unluac output after fk_build.fix_decompiler
-        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        from fk_build import fix_decompiler
+    if fix:  # check what the build ships: unluac output after patch_paths.fix_decompiler
+        from patch_paths import fix_decompiler
         src, fixes = fix_decompiler(src)
     orig = parse(orig_raw)
     stock = to_stock(orig_raw) if orig["header"]["integer"] != 8 else orig_raw
@@ -580,20 +585,25 @@ def summary(name, rep):
 
 
 def main():
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["structure", "diff", "all", "selftest"])
-    ap.add_argument("a")
+    ap.add_argument("a", nargs="?")
     ap.add_argument("b", nargs="?")
-    ap.add_argument("--api")
+    ap.add_argument("--version", help="which version of the game (default: config.json)")
+    ap.add_argument("--api", help="folder with common.j and Blizzard.j (default: that of the version)")
     ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--budget", type=int, default=20000, help="native calls per step")
     ap.add_argument("--maps", nargs="*")
+    ap.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 4) // 2))
     ap.add_argument("--report")
-    ap.add_argument("--fix", action="store_true", help="apply fk_build.fix_decompiler before checking")
+    ap.add_argument("--fix", action="store_true", help="apply patch_paths.fix_decompiler before checking")
     a = ap.parse_args()
-    api = read_api(a.api) if a.api else None
-    if a.cmd in ("diff", "all", "selftest") and not api:
-        raise SystemExit("--api <dir with common.j and Blizzard.j> is needed")
+    v = common.Version(a.version)
+    if a.cmd == "all" and not a.a:
+        a.a, a.b = os.path.join(v.dir, "luac"), os.path.join(v.dir, "lua")
+    elif not a.a or (a.cmd in ("structure", "diff") and not a.b):
+        raise SystemExit(__doc__)
+    api = read_api(a.api or v.api) if a.cmd != "structure" else None
     reports = {}
     if a.cmd == "selftest":
         src = open(a.a, encoding="utf-8").read()
@@ -616,15 +626,17 @@ def main():
         reports[os.path.basename(a.b)] = rep
         print(summary(os.path.basename(a.b), rep))
     else:
-        names = a.maps or sorted(os.path.splitext(f)[0] for f in os.listdir(a.b) if f.endswith(".lua"))
-        for m in names:
-            luac = os.path.join(a.a, m + ".luac")
-            if not os.path.exists(luac):
-                print("%-20s no original bytecode" % m)
-                continue
-            rep = check_map(luac, os.path.join(a.b, m + ".lua"), api, a.seeds, a.budget, fix=a.fix)
-            reports[m] = rep
-            print(summary(m, rep), "(%ss)" % rep["seconds"])
+        import concurrent.futures
+        names = a.maps or sorted(os.path.splitext(f)[0] for f in (os.listdir(a.b) if os.path.isdir(a.b) else ()) if f.endswith(".lua"))
+        with concurrent.futures.ProcessPoolExecutor(a.jobs) as pool:
+            run = {m: pool.submit(check_map, os.path.join(a.a, m + ".luac"), os.path.join(a.b, m + ".lua"), api, a.seeds, a.budget, fix=a.fix)
+                   for m in names if os.path.exists(os.path.join(a.a, m + ".luac"))}
+            for m in names:
+                if m not in run:
+                    print("%-20s no original bytecode" % m)
+                    continue
+                reports[m] = rep = run[m].result()
+                print(summary(m, rep), "(%ss)" % rep["seconds"], flush=True)
     for m, rep in reports.items():
         for e in rep["structure"]["errors"][:10]:
             print("  %s structure: %s" % (m, e))
@@ -636,6 +648,7 @@ def main():
                                                                                      ensure_ascii=False)[:600]))
     if a.report:
         json.dump(reports, open(a.report, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return a.cmd == "all" and any(rep["structure"]["errors"] for rep in reports.values())
 
 
 def to_stock_roundtrip(stock):
@@ -695,4 +708,4 @@ def to_stock_roundtrip(stock):
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

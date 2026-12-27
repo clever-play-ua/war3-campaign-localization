@@ -1,23 +1,303 @@
 {
  "map": "UndeadRE03a",
  "locale": "ukUA",
- "note": "Machine UK draft for the site editor (EN->UK), game codes/tags preserved. Proofread via the in-page editor.",
+ "note": "RU-based re-translation checked against EN and the warcraft-in-ua dictionary, 2026-12-26; under review",
  "strings": {
+  "3": {
+   "en": "Act III: War of the Damned",
+   "uk": "Акт 3. Війна проклятих"
+  },
+  "4": {
+   "en": "Blizzard Entertainment",
+   "uk": "Blizzard Entertainment"
+  },
+  "6": {
+   "en": "Force 1",
+   "uk": "Сторона 1"
+  },
+  "7": {
+   "en": "Act III",
+   "uk": "Акт третій"
+  },
+  "8": {
+   "en": "War of the Damned",
+   "uk": "Війна проклятих"
+  },
+  "9": {
+   "en": "The sudden appearance of the necropolis Naxxramas above the Capital City’s ruins and the sheer destructive power of its surprise attack has thrown the Undercity into chaos. The Forsaken defenders take the fight to the surface in a desperate attempt to hold back the Scourge’s advance…",
+   "uk": "Раптова поява некрополя Наксрамас над руїнами Столиці та нищівна сила його несподіваного удару занурили Підмісто в хаос. Захисники Відречених виходять на поверхню й відчайдушно намагаються стримати наступ Скари..."
+  },
+  "11": {
+   "en": "Garek",
+   "uk": "Ґарек"
+  },
+  "13": {
+   "en": "Leonid",
+   "uk": "Леонід"
+  },
+  "14": {
+   "en": "Anya",
+   "uk": "Анія"
+  },
+  "19": {
+   "en": "Deathguard",
+   "uk": "Страж смерті"
+  },
+  "20": {
+   "en": "Necromancer",
+   "uk": "Некромант"
+  },
+  "22": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
   "93": {
    "en": "Hold the Line",
-   "uk": "Тримати стрій"
+   "uk": "Відступати нікуди"
   },
   "94": {
    "en": "A powerful blast of magic from Naxxramas has obliterated what remains of the Capital City and punched open a breach into the Undercity from above. Hopelessly outnumbered, you must now lead the Forsaken defenders as they fight tooth and claw to repel the Scourge’s encroaching ground assault.",
-   "uk": "Потужний магічний вибух із Наксрамаса зрівняв із землею те, що лишалося від Столиці, і пробив згори пролом у Підмістя. Безнадійно поступаючись числом, ви маєте тепер очолити захисників-Відрекнутих, що запекло відбивають наземний наступ Погані."
+   "uk": "Потужний магічний удар із Наксрамаса знищив рештки Столиці й пробив згори отвір у Підмісто. Ви маєте очолити Відречених, які зубами й пазурами відбиватимуть наступ наземних військ Скари, хоча ворогів незмірно більше."
   },
   "95": {
    "en": "Defend the Undercity entrance",
-   "uk": "Захистіть вхід до Підмістя"
+   "uk": "Захищайте вхід до Підміста"
+  },
+  "97": {
+   "en": "|cffffcc00MAIN QUEST|r\nHold the Line\n  - Defend the Undercity entrance",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nВідступати нікуди\n  - Захистіть вхід до Підміста"
+  },
+  "116": {
+   "en": "Player 2",
+   "uk": "Гравець 2"
+  },
+  "117": {
+   "en": "Forsaken Defenders",
+   "uk": "Захисники Відречених"
+  },
+  "118": {
+   "en": "The Scourge",
+   "uk": "Скара"
+  },
+  "120": {
+   "en": "Force 2",
+   "uk": "Сторона 2"
+  },
+  "121": {
+   "en": "Revival",
+   "uk": "Воскресіння"
+  },
+  "122": {
+   "en": "Skitterer",
+   "uk": "Швидколап"
+  },
+  "123": {
+   "en": "Poisonous Skitterer",
+   "uk": "Отруйний швидколап"
+  },
+  "124": {
+   "en": "Black Skitterer",
+   "uk": "Чорний швидколап"
+  },
+  "125": {
+   "en": "Giant Skitterer",
+   "uk": "Велетенський швидколап"
+  },
+  "127": {
+   "en": "Flesh Thrower",
+   "uk": "Плотомет"
+  },
+  "129": {
+   "en": "Naxxramas Mutant",
+   "uk": "Наксрамаський мутант"
+  },
+  "130": {
+   "en": "Sludge",
+   "uk": "Слизь"
+  },
+  "131": {
+   "en": "Enraged Mutant",
+   "uk": "Розлючений мутант"
+  },
+  "132": {
+   "en": "Eye Stalker",
+   "uk": "Око-переслідувач"
+  },
+  "144": {
+   "en": "Plagued Mutant",
+   "uk": "Чумний мутант"
+  },
+  "148": {
+   "en": "Beetle Egg",
+   "uk": "Яйце жука"
+  },
+  "149": {
+   "en": "Cocoon",
+   "uk": "Кокон"
+  },
+  "154": {
+   "en": "Walker",
+   "uk": "Ходун"
+  },
+  "162": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "164": {
+   "en": "Dire Ghoul",
+   "uk": "Лютий вурдалак"
+  },
+  "174": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "176": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "177": {
+   "en": "Citizen",
+   "uk": "Мешканець"
+  },
+  "179": {
+   "en": "Hire Citizen",
+   "uk": "Найняти мешканця"
+  },
+  "180": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "183": {
+   "en": "Hire Citizen",
+   "uk": "Найняти мешканця"
+  },
+  "184": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "185": {
+   "en": "Walker",
+   "uk": "Ходун"
+  },
+  "221": {
+   "en": "Leap",
+   "uk": "Стрибок"
+  },
+  "339": {
+   "en": "Reduces all attacks on the unit by <A008:Ansk,DataC1> damage. Attacks cannot be reduced below <A008:Ansk,DataB1> damage.",
+   "uk": "Зменшує шкоду від кожної атаки по цій одиниці на <A008:Ansk,DataC1>. Шкода не може стати меншою за <A008:Ansk,DataB1>."
+  },
+  "362": {
+   "en": "Holy Aura",
+   "uk": "Свята аура"
+  },
+  "475": {
+   "en": "Inspire Courage",
+   "uk": "Заклик до відваги"
+  },
+  "501": {
+   "en": "Prone",
+   "uk": "Збито з ніг"
+  },
+  "502": {
+   "en": "Prone",
+   "uk": "Збито з ніг"
+  },
+  "560": {
+   "en": "Protection Aura",
+   "uk": "Аура захисту"
+  },
+  "665": {
+   "en": "Rallying Chant",
+   "uk": "Підбадьорливий клич"
+  },
+  "667": {
+   "en": "Burns nearby enemy units for <APeI,DataA1> points of damage per second.",
+   "uk": "Обпікає ближні ворожі війська, завдаючи <APeI,DataA1> шкоди за секунду."
+  },
+  "672": {
+   "en": "Fear",
+   "uk": "Страх"
+  },
+  "673": {
+   "en": "Fear",
+   "uk": "Страх"
+  },
+  "675": {
+   "en": "Fear",
+   "uk": "Страх"
+  },
+  "717": {
+   "en": "Leap (Ground Form)",
+   "uk": "Стрибок (на землі)"
+  },
+  "718": {
+   "en": "Leap (Air Form)",
+   "uk": "Стрибок (у повітрі)"
+  },
+  "720": {
+   "en": "Leap",
+   "uk": "Стрибок"
+  },
+  "736": {
+   "en": "This unit is under the effects of Holy Aura; it takes reduced damage and gains bonus healing.",
+   "uk": "Ця одиниця під дією святої аури; вона отримує менше шкоди та більше зцілення."
+  },
+  "738": {
+   "en": "This unit is under the effects of Inspire Courage; it has an increased movement speed.",
+   "uk": "Ця одиниця під дією заклику до відваги; її швидкість пересування збільшено."
+  },
+  "744": {
+   "en": "This unit is under the effects of Protection Aura; it takes reduced damage.",
+   "uk": "Ця одиниця під дією аури захисту; вона отримує менше шкоди."
+  },
+  "745": {
+   "en": "Prone",
+   "uk": "Збито з ніг"
+  },
+  "746": {
+   "en": "This unit is Prone; its movement speed and attack rate have been reduced.",
+   "uk": "Цю одиницю збито з ніг; її швидкість пересування та атак зменшено."
+  },
+  "748": {
+   "en": "This unit is under the effects of Rallying Chant; it has an increased movement speed, attack rate and ability haste.",
+   "uk": "Ця одиниця під дією підбадьорливого кличу; вона швидше рухається, атакує та відновлює здібності."
+  },
+  "749": {
+   "en": "Possessed",
+   "uk": "Одержимість"
+  },
+  "751": {
+   "en": "Fear",
+   "uk": "Страх"
+  },
+  "752": {
+   "en": "This unit is in Fear; it moves randomly.",
+   "uk": "Цю одиницю охопив страх; вона рухається навмання."
+  },
+  "753": {
+   "en": "This unit is slowed; its attack speed is reduced.",
+   "uk": "Цю одиницю сповільнено; її швидкість атак зменшено."
+  },
+  "755": {
+   "en": "Morkath",
+   "uk": "Моркат"
   },
   "767": {
    "en": "|cffffcc00MAIN QUEST COMPLETED|r\nSkyjack",
    "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ВИКОНАНО|r\nНебесне викрадення"
+  },
+  "786": {
+   "en": "Force 3",
+   "uk": "Сторона 3"
+  },
+  "789": {
+   "en": "Necromancer",
+   "uk": "Некромант"
+  },
+  "790": {
+   "en": "Morkath",
+   "uk": "Моркат"
   },
   "791": {
    "en": "Skyjack",
@@ -25,47 +305,107 @@
   },
   "792": {
    "en": "The Argent Dawn’s unexpected arrival has turned the tide of battle and earned you a brief reprieve, but it will prove meaningless if Naxxramas fires another devastating blast upon the city. You must commandeer one of the Scourge’s sky barges and use it to infiltrate the necropolis.",
-   "uk": "Несподіване прибуття Срібного Світанку переломило хід битви й дало вам коротку перепочинок, але вона стане марною, якщо Наксрамас випустить по місту ще один нищівний удар. Ви маєте захопити одну з небесних барж Погані й скористатися нею, щоб проникнути в некрополь."
+   "uk": "Несподівана поява Сріблястого Світанку переломила хід битви й дала вам короткий перепочинок. Та він нічого не вартий, якщо Наксрамас завдасть по місту ще одного нищівного удару. Захопіть одну з небесних барж Скари й проникніть на ній у некрополь."
   },
   "793": {
    "en": "Hijack a Sky Barge",
-   "uk": "Викрадіть небесну баржу"
+   "uk": "Захопіть небесну баржу"
   },
   "794": {
    "en": "All heroes must survive",
    "uk": "Усі герої мають вижити"
   },
+  "801": {
+   "en": "Skyjack",
+   "uk": "Небесне викрадення"
+  },
+  "802": {
+   "en": "The Argent Dawn’s unexpected arrival has turned the tide of battle and earned you a brief reprieve, but it will prove meaningless if Naxxramas fires another devastating blast upon the city. You must commandeer one of the Scourge’s sky barges and use it to infiltrate the necropolis.",
+   "uk": "Несподівана поява Сріблястого Світанку переломила хід битви й дала вам короткий перепочинок. Та він нічого не вартий, якщо Наксрамас завдасть по місту ще одного нищівного удару. Захопіть одну з небесних барж Скари й проникніть на ній у некрополь."
+  },
+  "804": {
+   "en": "All heroes must survive",
+   "uk": "Усі герої мають вижити"
+  },
   "805": {
    "en": "|cffffcc00MAIN QUEST UPDATE|r\nSkyjack\n  - Defeat Morgath\n  - Hijack a Sky Barge\n  - All heroes must survive",
-   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nНебесне викрадення\n  - Здолайте Моргата\n  - Викрадіть небесну баржу\n  - Усі герої мають вижити"
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nНебесне викрадення\n  - Переможіть Морката\n  - Захопіть небесну баржу\n  - Усі герої мають вижити"
+  },
+  "807": {
+   "en": "Forsaken Survivors",
+   "uk": "Уцілілі Відречені"
+  },
+  "809": {
+   "en": "Crypt",
+   "uk": "Склеп"
+  },
+  "811": {
+   "en": "Slaughterhouse",
+   "uk": "Забійня"
+  },
+  "813": {
+   "en": "Temple of the Damned",
+   "uk": "Храм проклятих"
+  },
+  "816": {
+   "en": "Transports troops to friendly structure.",
+   "uk": "Переносить війська до дружньої споруди."
+  },
+  "817": {
+   "en": "Scroll of Portal",
+   "uk": "Сувій порталу"
+  },
+  "818": {
+   "en": "Purchase Scroll of Portal",
+   "uk": "Купити сувій порталу"
+  },
+  "819": {
+   "en": "Teleports the Hero and any of its nearby troops to a target friendly structure.",
+   "uk": "Телепортує героя та війська поблизу нього до вказаної дружньої споруди."
+  },
+  "829": {
+   "en": "Crypt",
+   "uk": "Склеп"
+  },
+  "831": {
+   "en": "Temple of the Damned",
+   "uk": "Храм проклятих"
+  },
+  "833": {
+   "en": "Slaughterhouse",
+   "uk": "Забійня"
   },
   "834": {
    "en": "|cffffcc00MISSION FAILED|r\nAll Forsaken buildings have been destroyed.",
-   "uk": "|cffffcc00МІСІЮ ПРОВАЛЕНО|r\nУсі будівлі Відрекнутих знищено."
+   "uk": "|cffffcc00ЗАВДАННЯ ПРОВАЛЕНО|r\nУсі будівлі Відречених знищено."
   },
   "835": {
    "en": "Defeat!",
    "uk": "Поразка!"
   },
+  "853": {
+   "en": "Hold out",
+   "uk": "Тримайтеся"
+  },
   "902": {
    "en": "|cffffcc00OPTIONAL QUEST COMPLETED|r\nStranded",
-   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ ВИКОНАНО|r\nВідрізані"
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ ВИКОНАНО|r\nВ оточенні"
   },
   "909": {
    "en": "Stranded",
-   "uk": "Відрізані"
+   "uk": "В оточенні"
   },
   "910": {
    "en": "The Scourge’s sudden attack has left several Forsaken units cut off from the rest of the defending army and stranded behind enemy lines. Rescue them so they can rejoin the battle.",
-   "uk": "Раптовий напад Погані відрізав кілька загонів Відрекнутих від решти оборонного війська й лишив їх у ворожому тилу. Врятуйте їх, щоб вони могли повернутися до бою."
+   "uk": "Через раптовий напад Скари кілька загонів Відречених опинилися у ворожому тилу, відрізані від решти оборонців. Урятуйте їх, щоб вони могли повернутися до бою."
   },
   "911": {
    "en": "Rescue all stranded forces (0 of 4 Rescued)",
-   "uk": "Врятуйте всі відрізані загони (0 з 4 врятовано)"
+   "uk": "Урятуйте всі оточені загони (врятовано 0 з 4)"
   },
   "918": {
    "en": "Rescue all stranded forces",
-   "uk": "Врятуйте всі відрізані загони"
+   "uk": "Урятуйте всі оточені загони"
   },
   "932": {
    "en": "|cffffcc00OPTIONAL QUEST UPDATE|r",
@@ -73,27 +413,87 @@
   },
   "933": {
    "en": "Stranded",
-   "uk": "Відрізані"
+   "uk": "В оточенні"
   },
   "951": {
    "en": "  - Rescue all stranded forces (",
-   "uk": "  - Врятуйте всі відрізані загони ("
+   "uk": "  - Урятуйте всі оточені загони (врятовано "
   },
   "952": {
    "en": " of 4 Rescued)",
-   "uk": " з 4 врятовано)"
+   "uk": " з 4)"
+  },
+  "961": {
+   "en": "|cff32cd32HINT|r - Ranged units can be garrisoned for increased efficiency.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Стрільців можна розмістити в укритті, щоб вони били ефективніше."
+  },
+  "964": {
+   "en": "Banshee Queen",
+   "uk": "Королева Банші"
+  },
+  "966": {
+   "en": "Sylvanas",
+   "uk": "Сільвана"
+  },
+  "968": {
+   "en": "Banshee Form",
+   "uk": "Подоба банші"
   },
   "971": {
    "en": "|cffffcc00OPTIONAL QUEST|r\nStranded\n  - Rescue all stranded forces (0 of 4 Rescued)",
-   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ|r\nВідрізані\n  - Врятуйте всі відрізані загони (0 з 4 врятовано)"
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ|r\nВ оточенні\n  - Урятуйте всі оточені загони (врятовано 0 з 4)"
+  },
+  "972": {
+   "en": "Inferno Shooter",
+   "uk": "Пекельна гармата"
+  },
+  "1253": {
+   "en": "Garrison",
+   "uk": "Укриття"
+  },
+  "1254": {
+   "en": "Argent Dawn",
+   "uk": "Сріблястий Світанок"
+  },
+  "1258": {
+   "en": "Inferno Shooter",
+   "uk": "Пекельна гармата"
+  },
+  "1263": {
+   "en": "Not enough essence.",
+   "uk": "Замало есенції."
+  },
+  "1264": {
+   "en": "Essence Income Rate:",
+   "uk": "Приріст есенції:"
+  },
+  "1265": {
+   "en": "Essence:",
+   "uk": "Есенція:"
+  },
+  "1266": {
+   "en": "Essence",
+   "uk": "Есенція"
+  },
+  "1267": {
+   "en": "Essence is gained from enemies.",
+   "uk": "Есенцію здобувають, убиваючи ворогів."
+  },
+  "1268": {
+   "en": "Essence Gained",
+   "uk": "Отримано есенції"
+  },
+  "1278": {
+   "en": "Hijack a Sky Barge",
+   "uk": "Захопіть небесну баржу"
   },
   "1279": {
    "en": "Defeat Morkath",
-   "uk": "Здолайте Морката"
+   "uk": "Переможіть Морката"
   },
   "1280": {
    "en": "|cffffcc00MAIN QUEST UPDATE|r\nSkyjack\n  -|cff808080 Defeat Morgath (Completed)|r\n  - Hijack a Sky Barge\n  - All heroes must survive",
-   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nНебесне викрадення\n  -|cff808080 Здолайте Моргата (Виконано)|r\n  - Викрадіть небесну баржу\n  - Усі герої мають вижити"
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nНебесне викрадення\n  -|cff808080 Переможіть Морката (Завершено)|r\n  - Захопіть небесну баржу\n  - Усі герої мають вижити"
   },
   "1286": {
    "en": "What we do?",
@@ -101,15 +501,87 @@
   },
   "1287": {
    "en": "Abomination",
-   "uk": "Мерзота"
+   "uk": "Поганище"
   },
   "1289": {
    "en": "|cffffcc00MAIN QUEST|r\nSkyjack\n  - Hijack a Sky Barge\n  - All heroes must survive",
-   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nНебесне викрадення\n  - Викрадіть небесну баржу\n  - Усі герої мають вижити"
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nНебесне викрадення\n  - Захопіть небесну баржу\n  - Усі герої мають вижити"
+  },
+  "1291": {
+   "en": "Initiate, Adept, Master",
+   "uk": "Початківець, Знавець, Майстер"
+  },
+  "1292": {
+   "en": "Initiate, Adept, Master",
+   "uk": "Початківець, Знавець, Майстер"
+  },
+  "1293": {
+   "en": "Caster Adept Training",
+   "uk": "Підготовка заклинателів-знавців"
+  },
+  "1294": {
+   "en": "Caster Master Training",
+   "uk": "Підготовка заклинателів-майстрів"
+  },
+  "1295": {
+   "en": "Caster Adept Training",
+   "uk": "Підготовка заклинателів-знавців"
+  },
+  "1296": {
+   "en": "Caster Master Training",
+   "uk": "Підготовка заклинателів-майстрів"
+  },
+  "1297": {
+   "en": "Increases Banshees' and Apothecaries' mana capacity, mana regeneration rate, hit points, and gives them the ability to cast additional spells.",
+   "uk": "Збільшує кількість мани банші та аптекарів, їхню швидкість відновлення мани та здоров'я, а також дає їм нові закляття."
+  },
+  "1298": {
+   "en": "Increases Banshees' and Apothecaries' mana capacity, mana regeneration rate, hit points, and gives them the ability to cast additional spells.",
+   "uk": "Збільшує кількість мани банші та аптекарів, їхню швидкість відновлення мани та здоров'я, а також дає їм нові закляття."
+  },
+  "1299": {
+   "en": "Increases the Ranger's attack range.",
+   "uk": "Збільшує дальність атаки слідопитів."
+  },
+  "1300": {
+   "en": "Increases damage of Rangers by <Remk,base1>.",
+   "uk": "Збільшує шкоду від атак слідопитів на <Remk,base1>."
+  },
+  "1301": {
+   "en": "Enables Abominations to use the Cannibalize ability. Cannibalize consumes a nearby corpse to restore health.",
+   "uk": "Дозволяє поганищам користуватися здібністю канібалізм: з'їсти найближчий труп і цим відновити здоров'я."
+  },
+  "1302": {
+   "en": "Allows Deathguards to use the Defend ability, which increases their defensive capabilities against Piercing attacks.",
+   "uk": "Дозволяє стражам смерті користуватися здібністю щит, яка покращує їхній захист від пробивних атак."
+  },
+  "1303": {
+   "en": "Increases the armor of Deathguards, Rangers, Abominations, and Meat Wagons.",
+   "uk": "Збільшує броню стражів смерті, слідопитів, поганищ і труповозів."
+  },
+  "1304": {
+   "en": "Further increases the armor of Deathguards, Rangers, Abominations, and Meat Wagons.",
+   "uk": "Ще більше збільшує броню стражів смерті, слідопитів, поганищ і труповозів."
+  },
+  "1305": {
+   "en": "Further increases the armor of Deathguards, Rangers, Abominations, and Meat Wagons.",
+   "uk": "Ще більше збільшує броню стражів смерті, слідопитів, поганищ і труповозів."
+  },
+  "1306": {
+   "en": "Increases the attack damage of Deathguards, Rangers, Abominations, and Meat Wagons.",
+   "uk": "Збільшує шкоду від атак стражів смерті, слідопитів, поганищ і труповозів."
+  },
+  "1307": {
+   "en": "Further increases the attack damage of Deathguards, Rangers, Abominations, and Meat Wagons.",
+   "uk": "Ще більше збільшує шкоду від атак стражів смерті, слідопитів, поганищ і труповозів."
+  },
+  "1308": {
+   "en": "Further increases the attack damage of Deathguards, Rangers, Abominations, and Meat Wagons.",
+   "uk": "Ще більше збільшує шкоду від атак стражів смерті, слідопитів, поганищ і труповозів."
   },
   "1334": {
    "en": "|cffffcc00MISSION FAILED|r\nLeonid has been slain.",
-   "uk": "|cffffcc00МІСІЮ ПРОВАЛЕНО|r\nЛеоніда вбито."
+   "uk": "|cffffcc00ЗАВДАННЯ ПРОВАЛЕНО|r\nЛеонід загинув."
   },
   "1335": {
    "en": "Defeat!",
@@ -117,11 +589,11 @@
   },
   "1336": {
    "en": "|cffffcc00MISSION FAILED|r\nAnya has been slain.",
-   "uk": "|cffffcc00МІСІЮ ПРОВАЛЕНО|r\nАню вбито."
+   "uk": "|cffffcc00ЗАВДАННЯ ПРОВАЛЕНО|r\nАнія загинула."
   },
   "1338": {
    "en": "|cffffcc00MISSION FAILED|r\nGarek has been slain.",
-   "uk": "|cffffcc00МІСІЮ ПРОВАЛЕНО|r\nГарека вбито."
+   "uk": "|cffffcc00ЗАВДАННЯ ПРОВАЛЕНО|r\nҐарек загинув."
   },
   "1340": {
    "en": "Defeat!",
@@ -133,35 +605,43 @@
   },
   "1347": {
    "en": "|cff32ceebNEW UNIT ACQUIRED|r\nApothecary - Can now be trained from the Temple of the Damned.",
-   "uk": "|cff32ceebОТРИМАНО НОВИЙ ЗАГІН|r\nАптекар — тепер його можна тренувати в Храмі Проклятих."
+   "uk": "|cff32ceebНОВИЙ ТИП ВІЙСЬК|r\nАптекар. Тепер його можна наймати у Храмі проклятих."
   },
   "1348": {
    "en": "|cff32ceebNEW UNIT ACQUIRED|r\nBanshee - Can now be trained from the Temple of the Damned.",
-   "uk": "|cff32ceebОТРИМАНО НОВИЙ ЗАГІН|r\nБанші — тепер її можна тренувати в Храмі Проклятих."
+   "uk": "|cff32ceebНОВИЙ ТИП ВІЙСЬК|r\nБанші. Тепер її можна наймати у Храмі проклятих."
   },
   "1349": {
    "en": "|cff32ceebNEW UNIT ACQUIRED|r\nMeat Wagon - Can now be trained from the Slaughterhouse.",
-   "uk": "|cff32ceebОТРИМАНО НОВИЙ ЗАГІН|r\nМ'ясний Віз — тепер його можна будувати на Бойні."
+   "uk": "|cff32ceebНОВИЙ ТИП ВІЙСЬК|r\nТруповоз. Тепер його можна будувати в забійні."
   },
   "1350": {
    "en": "|cff32ceebNEW UNIT ACQUIRED|r\nAbomination - Can now be trained from the Slaughterhouse.",
-   "uk": "|cff32ceebОТРИМАНО НОВИЙ ЗАГІН|r\nМерзота — тепер її можна будувати на Бойні."
+   "uk": "|cff32ceebНОВИЙ ТИП ВІЙСЬК|r\nПоганище. Тепер його можна наймати в забійні."
   },
   "1351": {
    "en": "|cff32cd32HINT|r - Additional troops are stranded behind enemy lines.",
-   "uk": "|cff32cd32ПІДКАЗКА|r — Додаткові загони відрізані у ворожому тилу."
+   "uk": "|cff32cd32ПІДКАЗКА|r - У ворожому тилу є ще загони, що потрапили в оточення."
   },
   "1354": {
    "en": "|cffffcc00OPTIONAL QUEST FAILED|r\nStranded",
-   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ ПРОВАЛЕНО|r\nВідрізані"
+   "uk": "|cffffcc00ДОДАТКОВЕ ЗАВДАННЯ ПРОВАЛЕНО|r\nВ оточенні"
+  },
+  "1363": {
+   "en": "Acid Bomb",
+   "uk": "Кислотна бомба"
+  },
+  "1369": {
+   "en": "Acid Bomb",
+   "uk": "Кислотна бомба"
   },
   "1402": {
    "en": "Let terror reign!",
-   "uk": "Нехай панує жах!"
+   "uk": "Хай запанує жах!"
   },
   "1403": {
    "en": "Death Knight",
-   "uk": "Лицар Смерті"
+   "uk": "Лицар смерті"
   },
   "1404": {
    "en": "Embrace the end!",
@@ -171,97 +651,217 @@
    "en": "Lich",
    "uk": "Ліч"
   },
+  "1443": {
+   "en": "Garrisoned (0/4)",
+   "uk": "В укритті (0/4)"
+  },
+  "1449": {
+   "en": "Garrisoned (1/4)",
+   "uk": "В укритті (1/4)"
+  },
+  "1451": {
+   "en": "Garrisoned (2/4)",
+   "uk": "В укритті (2/4)"
+  },
+  "1453": {
+   "en": "Garrisoned (3/4)",
+   "uk": "В укритті (3/4)"
+  },
+  "1461": {
+   "en": "Patchwerk Golem",
+   "uk": "Клаптевий ґолем"
+  },
+  "1485": {
+   "en": "Rune of Essence",
+   "uk": "Руна есенції"
+  },
+  "1486": {
+   "en": "Purchase Rune of Essence",
+   "uk": "Купити руну есенції"
+  },
+  "1488": {
+   "en": "Greater Rune of Essence",
+   "uk": "Більша руна есенції"
+  },
+  "1489": {
+   "en": "Purchase Greater Rune of Essence",
+   "uk": "Купити більшу руну есенції"
+  },
+  "1491": {
+   "en": "Greater Rune of Essence",
+   "uk": "Більша руна есенції"
+  },
+  "1503": {
+   "en": "Gives essence to player and increases essence generation.",
+   "uk": "Дає гравцеві есенцію та пришвидшує її приріст."
+  },
+  "1504": {
+   "en": "Gives <AIlu,DataA1> essence to the player and increases essence generation.when used.",
+   "uk": "Дає гравцеві <AIlu,DataA1> есенції та пришвидшує її приріст."
+  },
+  "1505": {
+   "en": "Gives essence to player and greatly increases essence generation.",
+   "uk": "Дає гравцеві есенцію та значно пришвидшує її приріст."
+  },
+  "1506": {
+   "en": "Gives <A01J:AIlu,DataA1> essence to the player and and greatly increases essence generation when used.",
+   "uk": "Дає гравцеві <A01J:AIlu,DataA1> есенції та значно пришвидшує її приріст."
+  },
+  "1508": {
+   "en": "|cffff0000WARNING|r - Incoming enemy forces!",
+   "uk": "|cffff0000УВАГА|r - Наближаються ворожі війська!"
+  },
+  "1521": {
+   "en": "Rescue stranded Abominations",
+   "uk": "Урятуйте поганищ, що потрапили в оточення"
+  },
+  "1522": {
+   "en": "Rescue stranded Apothecaries",
+   "uk": "Урятуйте аптекарів, що потрапили в оточення"
+  },
+  "1524": {
+   "en": "Rescue stranded Banshees",
+   "uk": "Урятуйте банші, що потрапили в оточення"
+  },
+  "1526": {
+   "en": "Rescue stranded Meat Wagon",
+   "uk": "Урятуйте труповози, що потрапили в оточення"
+  },
+  "1531": {
+   "en": "|cffffcc00MAIN QUEST COMPLETED|r\nHold the Line",
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ВИКОНАНО|r\nВідступати нікуди"
+  },
+  "1541": {
+   "en": "Rune of Essence",
+   "uk": "Руна есенції"
+  },
+  "1563": {
+   "en": "Essence generation is gradually delayed after accumulating more than 1000 Essence.",
+   "uk": "Коли накопичено понад 1000 есенції, вона поступово прибуває дедалі повільніше."
+  },
+  "1587": {
+   "en": "Bone Prison",
+   "uk": "Кістяна в'язниця"
+  },
+  "1588": {
+   "en": "Bone Prison",
+   "uk": "Кістяна в'язниця"
+  },
+  "1589": {
+   "en": "This is preventing movement.",
+   "uk": "Не дає рухатися."
+  },
+  "1590": {
+   "en": "Bone Wall",
+   "uk": "Кістяна стіна"
+  },
+  "1591": {
+   "en": "Teleport Pattern",
+   "uk": "Візерунок телепортації"
+  },
+  "1596": {
+   "en": "Frozen",
+   "uk": "Заморожено"
+  },
+  "1601": {
+   "en": "|cffff0000WARNING|r - Enemy reinforcements are arriving by Sky Barge!",
+   "uk": "|cffff0000УВАГА|r - Небесною баржею прибуває вороже підкріплення!"
+  },
   "1621": {
    "en": "The Scourge will devour all!",
-   "uk": "Погань пожере все!"
+   "uk": "Скара поглине все!"
   },
   "1622": {
    "en": "Crypt Lord",
-   "uk": "Володар Склепу"
+   "uk": "Володар склепу"
+  },
+  "1626": {
+   "en": "Specter",
+   "uk": "Примара"
   },
   "1694": {
    "en": "Anya! Captain Bandarion! Over here!",
-   "uk": "Аню! Капітане Бандаріоне! Сюди!"
+   "uk": "Анія! Капітане Бандаріоне! Сюди!"
   },
   "1695": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1696": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Lady Sylvanas, what the hell is that thing?![/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Леді Сильвано, що це, в біса, за штука?![/\"Surprised\"]"
+   "uk": "Леді Сільвано, що це, в біса, таке?!"
   },
   "1697": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1698": {
    "en": "Naxxramas. An ancient necropolis repurposed into a flying fortress, home to the archlich Kel'Thuzad.",
-   "uk": "Наксрамас. Стародавній некрополь, перероблений на летючу фортецю, оселя архіліча Кел'Тузада."
+   "uk": "Наксрамас. Прадавній некрополь, перероблений на летючу фортецю. Лігво архіліча Кел'Тузада."
   },
   "1699": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1700": {
    "en": "It boasts immense destructive power, but leveling the city's ruins was not the Scourge's goal.",
-   "uk": "Він має величезну руйнівну міць, та зрівняти руїни міста з землею не було метою Погані."
+   "uk": "Його руйнівна сила величезна, але Скара прийшла не для того, щоб зрівняти руїни міста із землею."
   },
   "1701": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1702": {
    "en": "That blast breached the surface, creating an entrance to the Undercity. They seek to invade and reclaim it from the Forsaken.",
-   "uk": "Той удар пробив поверхню, створивши вхід до Підмістя. Вони прагнуть вдертися й відібрати його у Відрекнутих."
+   "uk": "Той вибух пробив поверхню й відкрив вхід до Підміста. Вони хочуть удертися туди й відібрати його у Відречених."
   },
   "1703": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1704": {
    "en": "I can keep the skies clear, but their ground forces are on the march. Our forward defenses will only hold for so long.",
-   "uk": "Я можу тримати небо чистим, але їхні наземні сили вже на марші. Наша передова оборона протримається недовго."
+   "uk": "Я стримуватиму їх у небі, але їхні наземні війська вже йдуть. Наша передова оборона довго не протримається."
   },
   "1705": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1706": {
    "en": "We'll reinforce them with whatever forces we can muster.",
-   "uk": "Ми підкріпимо її всіма силами, які зможемо зібрати."
+   "uk": "Ми зберемо всіх, кого зможемо, і підсилимо її."
   },
   "1707": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1708": {
    "en": "The Scourge will not reach the Undercity, Dark Lady. This I swear.",
-   "uk": "Погань не дійде до Підмістя, Темна Пані. У цьому я присягаюся."
+   "uk": "Скара не дійде до Підміста, Темна Пані. Присягаюся."
   },
   "1709": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1710": {
    "en": "Good. Now go. The fate of the Forsaken is in your hands.",
-   "uk": "Добре. А тепер ідіть. Доля Відрекнутих у ваших руках."
+   "uk": "Добре. А тепер ідіть. Доля Відречених у ваших руках."
   },
   "1711": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1712": {
    "en": "Your arrival was timely, Leonid. And unexpected.",
-   "uk": "Твоє прибуття було вчасним, Леоніде. І несподіваним."
+   "uk": "Ти прибув дуже вчасно, Леоніде. І неочікувано."
   },
   "1713": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1714": {
    "en": "We guessed at the Scourge's intentions when we saw Naxxramas make way toward the Undercity. It cannot be allowed to remain aloft.",
-   "uk": "Ми здогадалися про наміри Погані, коли побачили, як Наксрамас рушив до Підмістя. Не можна дозволити йому лишатися в небі."
+   "uk": "Ми здогадалися про наміри Скари, коли побачили, що Наксрамас летить до Підміста. Його треба скинути з неба."
   },
   "1715": {
    "en": "Leonid",
@@ -269,7 +869,7 @@
   },
   "1716": {
    "en": "The Scourge have deployed their forces via skybarge. If we were to commandeer one, we could use it to reach the necropolis.",
-   "uk": "Погань висаджує свої сили за допомогою небесних барж. Якби ми захопили одну, то могли б дістатися некрополя."
+   "uk": "Скара висаджує війська з небесних барж. Якби ми захопили одну з них, то змогли б дістатися некрополя."
   },
   "1717": {
    "en": "Leonid",
@@ -277,15 +877,15 @@
   },
   "1718": {
    "en": "A skybarge can only transport a few of us at a time. How do we destroy Naxxramas once we're up there?",
-   "uk": "Небесна баржа здатна перевезти лише кількох з нас за раз. Як ми знищимо Наксрамас, коли опинимося нагорі?"
+   "uk": "На небесну баржу поміститься лише кілька бійців. Як ми знищимо Наксрамас, коли опинимося нагорі?"
   },
   "1719": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1720": {
    "en": "I might be able to help with that.",
-   "uk": "Можливо, я зможу з цим допомогти."
+   "uk": "Гадаю, із цим допоможу я."
   },
   "1721": {
    "en": "Bernd",
@@ -293,7 +893,7 @@
   },
   "1722": {
    "en": "These are the explosives I hand out to my demolition crews.",
-   "uk": "Це вибухівка, яку я видаю своїм підривним бригадам."
+   "uk": "Цю вибухівку я видаю своїм підривникам."
   },
   "1723": {
    "en": "Bernd",
@@ -301,7 +901,7 @@
   },
   "1724": {
    "en": "If you detonate them at key structural locations, that entire eyesore will collapse in on itself.",
-   "uk": "Якщо підірвати її в ключових опорних точках, уся ця потворна махина завалиться сама на себе."
+   "uk": "Якщо підірвати її в ключових місцях, уся ця потворна споруда завалиться сама в себе."
   },
   "1725": {
    "en": "Bernd",
@@ -309,15 +909,15 @@
   },
   "1726": {
    "en": "[\"Happy\" type=quad v2=3 v3=3.0 easein=0.25 easeout=0.25]It seems you’ve saved us all, my friend.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=3 v3=3.0 easein=0.25 easeout=0.25]Схоже, ти врятував нас усіх, друже.[/\"Happy\"]"
+   "uk": "Схоже, ти врятував нас усіх, друже."
   },
   "1727": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1728": {
    "en": "[\"Happy\" type=quad v2=3 v3=3.0 easein=0.25 easeout=0.25]Just returning the favor.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=3 v3=3.0 easein=0.25 easeout=0.25]Просто віддячую тобі тим самим.[/\"Happy\"]"
+   "uk": "Просто віддаю борг."
   },
   "1729": {
    "en": "Bernd",
@@ -325,43 +925,43 @@
   },
   "1730": {
    "en": "Then our course of action is clear. Garek, I entrust you with Naxxramas's destruction.",
-   "uk": "Тоді наш план дій зрозумілий. Гареку, доручаю тобі знищення Наксрамаса."
+   "uk": "Тоді все вирішено. Ґареку, знищити Наксрамас я доручаю тобі."
   },
   "1731": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1732": {
    "en": "The rest of our unlikely alliance will defend the Undercity until you return.",
-   "uk": "Решта нашого несподіваного союзу боронитиме Підмістя, доки ти не повернешся."
+   "uk": "А решта нашого несподіваного союзу захищатиме Підмісто, доки ви не повернетеся."
   },
   "1733": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1734": {
    "en": "It will be done, Dark Lady.",
-   "uk": "Так і буде, Темна Пані."
+   "uk": "Буде виконано, Темна Пані."
   },
   "1735": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1736": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1737": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1738": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1739": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1740": {
    "en": "Varimathras",
@@ -377,91 +977,99 @@
   },
   "1743": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1744": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "1745": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1746": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1747": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1748": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1749": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1750": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1751": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1752": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1753": {
    "en": "Rally what forces you can. There may also be others across the battlefield who require your aid.",
-   "uk": "Збери які зможеш сили. На полі бою можуть бути й інші, кому потрібна твоя допомога."
+   "uk": "Зберіть усіх, кого зможете. На полі бою ще можуть бути ті, кому потрібна ваша допомога."
   },
   "1754": {
    "en": "Stopping the ground assault won't accomplish anything if Naxxramas fires on us again.",
-   "uk": "Спинити наземний наступ нічого не дасть, якщо Наксрамас знову вдарить по нас."
+   "uk": "Навіть якщо ми спинимо їхню піхоту, це нічого не дасть, коли Наксрамас знову вдарить по нас."
   },
   "1755": {
    "en": "Then we'll have to find a way to bring it down.",
-   "uk": "Тоді нам доведеться знайти спосіб його повалити."
+   "uk": "Тоді треба знайти спосіб його знищити."
   },
   "1756": {
    "en": "We'll deploy additional troops as needed. Stand strong until we have no choice but to fall back!",
-   "uk": "Ми розгорнемо додаткові загони за потреби. Тримайтеся, доки не лишиться іншого вибору, окрім відступу!"
+   "uk": "Ми надішлемо підкріплення. Тримайтеся, доки не лишиться іншого вибору, крім відступу!"
   },
   "1757": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "1758": {
    "en": "Captain Bandarion! We've secured positions at two other bridges, but they won't hold for long!",
-   "uk": "Капітане Бандаріоне! Ми закріпилися біля двох інших мостів, але довго вони не протримаються!"
+   "uk": "Капітане Бандаріоне! Ми закріпилися біля двох інших мостів, але довго не протримаємося!"
+  },
+  "1759": {
+   "en": "Garek",
+   "uk": "Ґарек"
+  },
+  "1760": {
+   "en": "These meat wagons are on the high ground. Our workers can repair them and bolster our defenses.",
+   "uk": "Ці труповози стоять на висоті. Якщо наші робітники полагодять їх, вони підсилять нашу оборону."
   },
   "1761": {
    "en": "This bridge is lost! Fall back while I cover you!",
-   "uk": "Цей міст утрачено! Відступайте, а я вас прикрию!"
+   "uk": "Цей міст утрачено! Відступайте, я прикрию!"
   },
   "1762": {
    "en": "We cannot hold this position! Head back to the Undercity!",
-   "uk": "Ми не втримаємо цю позицію! Повертайтеся до Підмістя!"
+   "uk": "Нам тут не встояти! Повертайтеся до Підміста!"
   },
   "1763": {
    "en": "There are too many of them! Retreat while you still can!",
-   "uk": "Їх надто багато! Відступайте, доки ще можете!"
+   "uk": "Їх забагато! Відступайте, поки не пізно!"
   },
   "1764": {
    "en": "Is there no end to them?!",
-   "uk": "Невже їм немає кінця?!"
+   "uk": "Та чи буде їм кінець?!"
   },
   "1765": {
    "en": "Hold your ground! If we falter here, the Forsaken are lost!",
-   "uk": "Тримайте позицію! Якщо ми тут здригнемося, Відрекнутим кінець!"
+   "uk": "Тримайте позиції! Якщо ми схибимо тут, Відреченим кінець!"
   },
   "1766": {
    "en": "That's Leonid! The Argent Dawn have joined the battle!",
-   "uk": "Це Леонід! Срібний Світанок приєднався до битви!"
+   "uk": "Це Леонід! Сріблястий Світанок вступив у бій!"
   },
   "1767": {
    "en": "Leonid",
@@ -469,15 +1077,15 @@
   },
   "1768": {
    "en": "Knights of the Argent Dawn! Strike down these Scourge heathens!",
-   "uk": "Лицарі Срібного Світанку! Побийте цих поганських виплодків!"
+   "uk": "Лицарі Сріблястого Світанку! Розбийте цих поплічників Скари!"
   },
   "1769": {
    "en": "We've secured the ruins! Regroup at the entrance to the Undercity!",
-   "uk": "Ми закріпили руїни! Збираймося біля входу до Підмістя!"
+   "uk": "Ми відбили руїни! Усі до входу в Підмісто!"
   },
   "1770": {
    "en": "I will join you for the assault on Naxxramas. I may know where the explosives will do the most damage.",
-   "uk": "Я приєднаюся до вас у штурмі Наксрамаса. Можливо, я знаю, де вибухівка завдасть найбільшої шкоди."
+   "uk": "Я піду з вами на штурм Наксрамаса. Здається, я знаю, де вибухівка завдасть найбільшої шкоди."
   },
   "1771": {
    "en": "Leonid",
@@ -485,7 +1093,7 @@
   },
   "1772": {
    "en": "I have walked the halls of Naxxramas before... as one of the Scourge. I still remember everything I saw within it.",
-   "uk": "Я вже колись ходив залами Наксрамаса... як один із Погані. Я й досі пам'ятаю все, що бачив усередині."
+   "uk": "Я вже ходив залами Наксрамаса... коли служив Скарі. І досі пам'ятаю все, що там бачив."
   },
   "1773": {
    "en": "Leonid",
@@ -493,11 +1101,11 @@
   },
   "1774": {
    "en": "Leonid, how do you know where to place the explosives?",
-   "uk": "Леоніде, звідки ти знаєш, де закладати вибухівку?"
+   "uk": "Леоніде, а звідки ти знаєш, де закладати вибухівку?"
   },
   "1775": {
    "en": "You were at Stratholme, then. That's where it was brought after being torn Northrend's frozen wastes.",
-   "uk": "Отже, ти був у Стратгольмі. Саме туди його принесли, вирвавши з крижаних пустищ Нордролу."
+   "uk": "Отже, ти був у Стратгольмі. Саме туди принесли некрополь, вирвавши його з крижаних пусток Нортренду."
   },
   "1776": {
    "en": "Stratholme... why do I...",
@@ -505,15 +1113,15 @@
   },
   "1777": {
    "en": "No. It's not important now. All that matters is our mission.",
-   "uk": "Ні. Зараз це неважливо. Має значення лише наша місія."
+   "uk": "Ні. Зараз це не має значення. Головне — наше завдання."
   },
   "1778": {
    "en": "We have to reach the skybarge fast or we'll be overwhelmed!",
-   "uk": "Ми мусимо швидко дістатися небесної баржі, бо нас зімнуть!"
+   "uk": "Треба якнайшвидше дістатися небесної баржі, поки нас не оточили!"
   },
   "1779": {
    "en": "Intruders! Your traitorous kind will kneel to the Scourge!",
-   "uk": "Непрохані гості! Ваш зрадницький рід схилиться перед Погані!"
+   "uk": "Чужинці! Ви схилитеся перед Скарою, зрадники!"
   },
   "1780": {
    "en": "Necromancer Morkath",
@@ -521,31 +1129,335 @@
   },
   "1781": {
    "en": "Quickly, to the skybarge! Before reinforcements arrive!",
-   "uk": "Швидше, до небесної баржі! Доки не прибуло підкріплення!"
+   "uk": "Швидше до небесної баржі! Поки не прибуло їхнє підкріплення!"
   },
   "1782": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "1783": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "1784": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "1785": {
    "en": "Good of you to join the fight, Captain Bandarion!",
-   "uk": "Добре, що ти приєднався до бою, Капітане Бандаріоне!"
+   "uk": "Добре, що ви з нами, капітане Бандаріоне!"
   },
   "1786": {
    "en": "These Scourge maggots are going to regret attacking our home!",
-   "uk": "Ці поганські хробаки пошкодують, що напали на нашу домівку!"
+   "uk": "Ці опариші зі Скари ще пошкодують, що напали на наш дім!"
   },
   "1787": {
    "en": "Heh. It takes more than this to defeat the Forsaken!",
-   "uk": "Ха. Щоб здолати Відрекнутих, цього замало!"
+   "uk": "Хе. Відречених так просто не здолати!"
+  },
+  "1797": {
+   "en": "Prepare",
+   "uk": "Приготуйтеся"
+  },
+  "1862": {
+   "en": "|cffFFFF9FTake your time browsing. The green bottles are mostly harmless.\n",
+   "uk": "|cffFFFF9FВибирайте, не поспішайте. Зелені пляшечки майже безпечні.\n"
+  },
+  "1863": {
+   "en": "|cffFFFF9FMind the bubbling vat… unless you’re willing to be a test subject.",
+   "uk": "|cffFFFF9FОбережно, там чан кипить... Хіба що ви хочете стати піддослідним."
+  },
+  "1864": {
+   "en": "|cffFFFF9FFresh brews, bottled plagues, and mildly cursed elixirs. What’ll it be?\n",
+   "uk": "|cffFFFF9FСвіже вариво, чума в пляшках і ледь-ледь прокляті еліксири. Що візьмете?\n"
+  },
+  "1865": {
+   "en": "|cffFFFF9FStep lightly, friend. One spill and we’ll both be growing extra limbs.",
+   "uk": "|cffFFFF9FСтупайте обережно, друже. Одна крапля — і в нас обох виростуть зайві кінцівки."
+  },
+  "1866": {
+   "en": "|cffFFFF9FThe forge never sleeps. Neither do I.",
+   "uk": "|cffFFFF9FКузня ніколи не спить. Як і я."
+  },
+  "1867": {
+   "en": "|cffFFFF9FStrong steel for restless bones. Don’t let it outlast you.",
+   "uk": "|cffFFFF9FМіцна сталь для невгамовних кісток. Глядіть, щоб вона вас не пережила."
+  },
+  "1868": {
+   "en": "|cffFFFF9FDings and dents tell a good story. Repairs keep it from ending.",
+   "uk": "|cffFFFF9FКожна вм'ятина розповідає свою історію. А ремонт не дає їй скінчитися."
+  },
+  "1869": {
+   "en": "|cffFFFF9FSteel is sturdier than gold... but it can’t buy much, can it?",
+   "uk": "|cffFFFF9FСталь міцніша за золото... Та чи багато за неї купиш?"
+  },
+  "1870": {
+   "en": "|cffFFFF9FKnowledge is power! Use it wisely.",
+   "uk": "|cffFFFF9FЗнання — сила! Користуйтеся ними мудро."
+  },
+  "1871": {
+   "en": "|cffFFFF9FA bit of magic is always good in a pinch.",
+   "uk": "|cffFFFF9FУ скруті дрібка магії ніколи не завадить."
+  },
+  "1872": {
+   "en": "|cffFFFF9FSometimes, one needs a little more than steel in their arsenal.",
+   "uk": "|cffFFFF9FІноді самої лише сталі в арсеналі замало."
+  },
+  "1873": {
+   "en": "|cffFFFF9FThe arcane holds great promise for those who study it.",
+   "uk": "|cffFFFF9FПотаємні знання обіцяють чимало тим, хто їх вивчає."
+  },
+  "1874": {
+   "en": "|cffFFFF9FI’ll match any price within reason! My reason, of course.",
+   "uk": "|cffFFFF9FПоступлюся в ціні в розумних межах! Межі, звісно, визначаю я."
+  },
+  "1875": {
+   "en": "|cffFFFF9FGold talks, pal. And my ears are open.",
+   "uk": "|cffFFFF9FЗолото вміє говорити, друже. А я вмію слухати."
+  },
+  "1876": {
+   "en": "|cffFFFF9FIf you got the gold, I got what you need.",
+   "uk": "|cffFFFF9FЄ золото — знайдеться й потрібний товар."
+  },
+  "1877": {
+   "en": "|cffFFFF9FTime is money! Don’t waste any of mine.",
+   "uk": "|cffFFFF9FЧас — це гроші! Тож мій не марнуйте."
+  },
+  "1878": {
+   "en": "|cffFFFF9FAny chance you are in need of more potions?",
+   "uk": "|cffFFFF9FВам, бува, не треба ще зілля?"
+  },
+  "1879": {
+   "en": "|cffFFFF9FPick up a potion or two! Never hurts to be prepared.",
+   "uk": "|cffFFFF9FВізьміть одне-два зілля! Запас ніколи не завадить."
+  },
+  "1880": {
+   "en": "|cffFFFF9FWelcome. Mind the sparks.",
+   "uk": "|cffFFFF9FЛаскаво просимо. Обережно, іскри."
+  },
+  "1881": {
+   "en": "|cffFFFF9FCareful! Fire and the undead don’t get along well.",
+   "uk": "|cffFFFF9FОбережно! Вогонь і невмерлі — кепська компанія."
+  },
+  "1882": {
+   "en": "|cffFFFF9FCan I interest you in some curiosities?",
+   "uk": "|cffFFFF9FНе цікавитеся різними дивовижами?"
+  },
+  "1883": {
+   "en": "|cffFFFF9FAh, an open mind in search of enlightenment!",
+   "uk": "|cffFFFF9FО, відкритий розум у пошуках просвітлення!"
+  },
+  "1884": {
+   "en": "|cffFFFF9FStep right up, friend! Best deals this side of Azeroth!",
+   "uk": "|cffFFFF9FПідходьте, друже! Найкращі ціни по цей бік Азероту!"
+  },
+  "1885": {
+   "en": "|cffFFFF9FLooking to buy? I’m looking to profit! Let's make some deals.",
+   "uk": "|cffFFFF9FХочете купити? А я хочу заробити! Тож до справи."
+  },
+  "1886": {
+   "en": "|cffFFFF9FWelcome back. I have plenty of potent mixtures to sell.",
+   "uk": "|cffFFFF9FЗ поверненням. У мене на продаж чимало міцних сумішей."
+  },
+  "1887": {
+   "en": "|cffFFFF9FYou look like you know how to hold a blade. Care to browse my wares?",
+   "uk": "|cffFFFF9FБачу, з клинком ви давати раду вмієте. Не глянете на мій крам?"
+  },
+  "1888": {
+   "en": "|cffFFFF9FOh, hello! Are you perchance in need of magic? I can oblige!",
+   "uk": "|cffFFFF9FО, вітаю! Вам, бува, не потрібна магія? Радо допоможу!"
+  },
+  "1889": {
+   "en": "|cffFFFF9FHey, it’s you! Wanna look at some of the merchandise you saved?",
+   "uk": "|cffFFFF9FГей, та це ж ви! Не хочете глянути на товар, який самі ж і врятували?"
+  },
+  "1890": {
+   "en": "|cff5ddf26Fresh supplies from the Apothecarium have arrived. Come take a look!",
+   "uk": "|cff5ddf26З Аптекаріуму надійшли свіжі припаси. Підходьте, подивіться!"
+  },
+  "1891": {
+   "en": "|cff5ddf26I’ve forged a number of new items. Could be useful on the battlefield.",
+   "uk": "|cff5ddf26У мене з'явилися нові вироби, щойно з кузні. У бою стануть у пригоді."
+  },
+  "1892": {
+   "en": "|cff5ddf26New discoveries abound! Come, see what has been revealed to me.",
+   "uk": "|cff5ddf26Стільки нових відкриттів! Погляньте, що мені відкрилося."
+  },
+  "1893": {
+   "en": "|cff5ddf26Brand new products in stock! Don’t miss out!",
+   "uk": "|cff5ddf26Новісінький товар! Не проґавте!"
+  },
+  "1894": {
+   "en": "|cffFFFF9FHmm. I suppose I could find a use for this…",
+   "uk": "|cffFFFF9FГм. Гадаю, це мені ще знадобиться..."
+  },
+  "1895": {
+   "en": "|cffFFFF9FWhen it comes to alchemy, anything could be an ingredient.",
+   "uk": "|cffFFFF9FВ алхімії інгредієнтом може стати що завгодно."
+  },
+  "1896": {
+   "en": "|cffFFFF9FInto the cauldron this one goes.",
+   "uk": "|cffFFFF9FА це одразу в казан."
+  },
+  "1897": {
+   "en": "|cffFFFF9FNothing goes to waste around here.",
+   "uk": "|cffFFFF9FТут ніщо не пропадає марно."
+  },
+  "1898": {
+   "en": "|cffFFFF9FIf I can’t reforge it, I’ll reuse it.",
+   "uk": "|cffFFFF9FНе зможу перекувати — знайду інше застосування."
+  },
+  "1899": {
+   "en": "|cffFFFF9FThis is of good make. I’m sure I can do something with it.",
+   "uk": "|cffFFFF9FДобра робота. Щось та й зроблю з цього."
+  },
+  "1900": {
+   "en": "|cffFFFF9FEven the mundane can become magical with effort.",
+   "uk": "|cffFFFF9FЯкщо докласти зусиль, магічним може стати й буденне."
+  },
+  "1901": {
+   "en": "|cffFFFF9FAn intriguing find! I shall have to examine it closely.",
+   "uk": "|cffFFFF9FЦікава знахідка! Треба буде роздивитися її ближче."
+  },
+  "1902": {
+   "en": "|cffFFFF9FIf there's power lingering within this item, I'll find it.",
+   "uk": "|cffFFFF9FЯкщо в цій речі ще жевріє якась сила, я її знайду."
+  },
+  "1903": {
+   "en": "|cffFFFF9FNow that’s a deal! Don’t ask what I’ll do with it.",
+   "uk": "|cffFFFF9FОце я розумію, угода! І не питайте, що я з цим робитиму."
+  },
+  "1904": {
+   "en": "|cffFFFF9FJunk for you, new inventory for me—perfect!",
+   "uk": "|cffFFFF9FДля вас — мотлох, для мене — новий товар. Чудово!"
+  },
+  "1905": {
+   "en": "|cffFFFF9FHey, just don’t expect a cut when I resell this, okay?",
+   "uk": "|cffFFFF9FАле не чекайте на частку, коли я це перепродам, гаразд?"
+  },
+  "1906": {
+   "en": "|cffFFFF9FA stable and effective concoction that won’t dissolve your innards. Probably.",
+   "uk": "|cffFFFF9FСтабільне й дієве зілля, яке не розчинить вам нутрощі. Мабуть."
+  },
+  "1907": {
+   "en": "|cffFFFF9FI’ve refined the formula for that one. There should be fewer side effects.",
+   "uk": "|cffFFFF9FФормулу цього я вже вдосконалив. Побічних ефектів має бути менше."
+  },
+  "1908": {
+   "en": "|cffFFFF9FDistilled from… unusual sources. Handle with care. And gloves.",
+   "uk": "|cffFFFF9FДистильовано з... незвичних джерел. Поводьтеся обережно. І тільки в рукавицях."
+  },
+  "1909": {
+   "en": "|cffFFFF9FThis one is near perfection. You can hardly even taste the decay!",
+   "uk": "|cffFFFF9FЦе майже досконалість. Присмак гнилі ледь відчувається!"
+  },
+  "1910": {
+   "en": "|cffFFFF9FThe finest mixture I’ve ever seen. Every drop is worth its weight in gold.",
+   "uk": "|cffFFFF9FНайкраща суміш, яку я бачив. Кожна крапля на вагу золота."
+  },
+  "1911": {
+   "en": "|cffFFFF9FA bit rusty, but it gets the job done. Sometimes.",
+   "uk": "|cffFFFF9FТрохи іржаве, але діло своє робить. Часом."
+  },
+  "1912": {
+   "en": "|cffFFFF9FOld faithful. Quite reliable.",
+   "uk": "|cffFFFF9FПеревірена річ. Досить надійна."
+  },
+  "1913": {
+   "en": "|cffFFFF9FA keen eye meets a sharp blade. An excellent choice.",
+   "uk": "|cffFFFF9FГостре око до гострого клинка. Чудовий вибір."
+  },
+  "1914": {
+   "en": "|cffFFFF9FA weapon worthy of a conqueror… or a tyrant.",
+   "uk": "|cffFFFF9FЗброя, гідна завойовника... або тирана."
+  },
+  "1915": {
+   "en": "|cffFFFF9FThis blade has a story all its own. Don’t let it end with you.",
+   "uk": "|cffFFFF9FУ цього клинка своя історія. Не дайте їй скінчитися на вас."
+  },
+  "1916": {
+   "en": "|cffFFFF9FA trivial trinket. Still, it thrums with faint traces of magic.",
+   "uk": "|cffFFFF9FПроста дрібничка. А втім, у ній ще бринять слабкі відлуння магії."
+  },
+  "1917": {
+   "en": "|cffFFFF9FI can detect a decent amount of magic in this. Perhaps it will be of use.",
+   "uk": "|cffFFFF9FВідчуваю тут чимало магії. Можливо, вам знадобиться."
+  },
+  "1918": {
+   "en": "|cffFFFF9FThis relic has intricate spellwork woven into it. Use it with caution.",
+   "uk": "|cffFFFF9FУ цю реліквію вплетено химерні чари. Користуйтеся нею обережно."
+  },
+  "1919": {
+   "en": "|cffFFFF9FA powerful item indeed! Great things can be done with the magic it holds.",
+   "uk": "|cffFFFF9FСправді могутня річ! З магією, яку вона береже, можна звершити чимало."
+  },
+  "1920": {
+   "en": "|cffFFFF9FTake good care of this one. With it, you hold the future of the Forsaken.",
+   "uk": "|cffFFFF9FБережіть її. У ваших руках — майбутнє Відречених."
+  },
+  "1921": {
+   "en": "|cffFFFF9FYou get what you pay for!",
+   "uk": "|cffFFFF9FЯка ціна, така й річ!"
+  },
+  "1922": {
+   "en": "|cffFFFF9FNow this is a smart purchase. Trust me!",
+   "uk": "|cffFFFF9FОце розумна покупка. Повірте мені!"
+  },
+  "1923": {
+   "en": "|cffFFFF9FTop-tier goods for a top-tier price. No refunds!",
+   "uk": "|cffFFFF9FНайкращий товар за найвищу ціну. Поверненню не підлягає!"
+  },
+  "1924": {
+   "en": "|cffFFFF9FOho! Premium stock! Don’t ask where I got it.",
+   "uk": "|cffFFFF9FОго! Добірний товар! Не питайте, звідки він у мене."
+  },
+  "1925": {
+   "en": "|cffFFFF9FA one-of-a-kind item for a one-of-a-kind customer! Only available from yours truly!",
+   "uk": "|cffFFFF9FЄдиний у своєму роді товар для єдиного у своєму роді покупця! Лише в мене!"
+  },
+  "1926": {
+   "en": "|cff32CD32HINT|r - Maximum Talent Points acquired, your heroes have their stats increased by 2!",
+   "uk": "|cff32CD32ПІДКАЗКА|r - Ви отримали всі очки талантів, тож характеристики ваших героїв зросли на 2!"
+  },
+  "1927": {
+   "en": "|cff32CD32HINT|r - Your heroes have acquired a Talent Point!",
+   "uk": "|cff32CD32ПІДКАЗКА|r - Ваші герої отримали очко талантів!"
+  },
+  "1928": {
+   "en": "Tome of Knowledge +2",
+   "uk": "Фоліант знань +2"
+  },
+  "1933": {
+   "en": "Act Three - War of the Damned",
+   "uk": "Акт 3. Війна проклятих"
+  },
+  "1935": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "1937": {
+   "en": "|cff32cd32HINT|r - Deathguards and Rangers can be trained from the Crypt.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Стражів смерті та слідопитів можна тренувати у склепі."
+  },
+  "1938": {
+   "en": "Fiona",
+   "uk": "Фіона"
+  },
+  "1939": {
+   "en": "Dirk",
+   "uk": "Дірк"
+  },
+  "1940": {
+   "en": "Glix Xizzix",
+   "uk": "Ґлікс Ксіззікс"
+  },
+  "1941": {
+   "en": "Lexington Mortaim",
+   "uk": "Лексінґтон Мортейм"
+  },
+  "1943": {
+   "en": "|cffff0000WARNING|r - A vital structure is under attack!",
+   "uk": "|cffff0000УВАГА|r - Напад на важливу споруду!"
   }
  }
 }

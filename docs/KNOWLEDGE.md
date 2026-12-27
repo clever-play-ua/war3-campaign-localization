@@ -526,9 +526,10 @@ license-bound). Layout in its `README.txt`: `w3xd\` 20 encrypted maps from CASC,
 `prepare.ps1` (decrypt + extract, download unluac.jar from SourceForge, decompile all, copy original `war3map.luac` to
 `luac\`), because the auto-mode classifier refuses decryption and running a downloaded jar. No JDK on this PC (JRE 1.8
 only), so unluac comes as a ready jar, not built from source. Note: Blizzard's Lua build has 4-byte integers (int32)
-and 4-byte numbers (float32); everything else is stock Lua 5.3.
+and 4-byte numbers (float32); everything else is stock Lua 5.3. Since 2026-12-27 `prepare.py` does this (only maps that are not done, several at
+once); `prepare.ps1` starts it on a PC without Python. Details: FK_MAIN_REFERENCE.md section 2.2.
 
-**`tools/fk_lua_check.py` (needs `pip install lupa`, Lua 5.3 inside Python):**
+**`tools/fk/check_lua.py` (needs `pip install lupa`, Lua 5.3 inside Python):**
 * Level 2 `structure`: own Lua 5.3 bytecode parser (any header widths; Blizzard 4/4 converted to stock 8/8 by `to_stock`).
   The decompiled source is compiled again and compared with the original function by function in source order:
   params, vararg, upvalue count + names, nested function count, constant set (float32/int32 normalized) = hard errors;
@@ -548,8 +549,8 @@ and 4-byte numbers (float32); everything else is stock Lua 5.3.
   the instruction stream catches flipped `==`, `and`/`or`, `<`/`<=` 20/20 each. So: hard structure errors or trace
   differences = real problems; instruction differences = places to read by hand (unluac may write equivalent code
   differently; how often is measured on the real data).
-* Commands: `python tools/fk_lua_check.py all <luac_dir> <lua_dir> --api <FK_work/api> --seeds 5 --report <json>`;
-  `--fix` checks the source after `fk_build.fix_decompiler`, i.e. what the build ships.
+* Commands: `python tools/fk/check_lua.py all <luac_dir> <lua_dir> --api <FK_work/api> --seeds 5 --report <json>`;
+  `--fix` checks the source after `patch_paths.fix_decompiler`, i.e. what the build ships.
 
 **Result on the real data (2026-12-02, all 20 maps, unluac latest from SourceForge, ~60 000 functions).**
 * Raw unluac output: 396 hard errors, all ONE pattern, in the World Editor item-drop functions
@@ -557,13 +558,36 @@ and 4-byte numbers (float32); everything else is stock Lua 5.3.
   `if canDrop and GetChangingUnit() ~= nil then canDrop = (GetChangingUnitPrevOwner() == Player(PLAYER_NEUTRAL_AGGRESSIVE)) end`;
   unluac writes `if GetChangingUnit() ~= nil then canDrop = canDrop and false end`. In game: a creep that changes owner
   (possession, charm) would not drop its items. Every other function was instruction-identical.
-* Fix: `fk_build.fix_decompiler` (exact regex; applied first in `patch_lua`, counted as `decompiler_fix_item_drop`).
+* Fix: `fix_decompiler` in `tools/fk/patch_paths.py` (exact regex; applied first in `patch_lua`, counted as `decompiler_fix_item_drop`).
   With `--fix`: 0 structure errors, instructions equal in all functions of all 20 maps; traces EQUAL in 92 of 100 runs.
 * The 8 remaining trace differences (UndeadRE01_04, UndeadRE02, UndeadRE02_01) are harness noise: Blizzard's original
   bytecode run against ITSELF differs in the same steps (order of `pairs()` depends on Lua's per-state random string
   hash seed). Not a decompiler problem.
 * Route A rebuild of the 5 human maps from these data = the previously installed maps except exactly the item-drop lines
   (all wts, paths, cache names, menu file byte-identical), so the 2026-11-12 Lua was the same unluac output.
+
+### 7.1d Forsaken Kingdom as one custom campaign file with Ukrainian voice-over (2026-12-20)
+
+The prologue (5 maps) as `FK_Last_Days_of_Lordaeron_UK_0_2.w3n` in `Documents\Warcraft III\Campaigns`: no game file
+replaced (also meant for Mac). Contains Ukrainian text, AI voice-over (закадровий переклад) for all 311 voiced lines,
+localized loading screens, the FK menu video, and in HumanRE01 a voice mode choice (VO1 English / VO2 voice-over / VO3
+Ukrainian only, chat commands `VO`, `VO1`..`VO3`), confirmed in game. Tools: [tools/fk/](../tools/fk/README.md).
+Everything (rebuild command, voices, mix values, Lua traps of dialogs in cinematic mode) is in
+[FK_W3N.md](FK_W3N.md).
+
+### 7.1e Forsaken Kingdom, main campaign (15 maps) as `FK_UA.w3n` (2026-12-27)
+
+Text, voices (938 lines, three modes), item and hero texts as object data, jumps between the maps of an act with a save scheme of our own,
+offline test of the jumps. Not yet played in the game. Everything is in [FK_MAIN.md](FK_MAIN.md) and
+[FK_MAIN_REFERENCE.md](FK_MAIN_REFERENCE.md), the tools in [tools/fk/](../tools/fk/README.md). Useful beyond this campaign:
+
+* **Texts from the game's string files can be overridden by a map**: write them into the "original" table of `war3mapSkin.w3a/.w3h/.w3u/.w3t`
+  as `TRIGSTR_n` (`tools/fk/patch_objects.py`). No file in the player's game folder is needed, unlike the loose files of 7.1b.
+* **Zone saves of a custom campaign**: `Documents\Warcraft III\BattleNet\<id>\Campaigns\Custom\<campaign>\CustomSaves\<campaign>\…`; the player's
+  own saves lie two folders higher. Every new build of a `.w3n` makes the old saves unloadable (checksum of the map).
+* **`tools/fk/simulate.py`** runs real map scripts offline, with saves, loads, caches and faults of the disk.
+* **`tools/fk/compare.py`, `script_diff.py`** compare two versions of a map by meaning: string numbers read as texts, the renumbered helper functions
+  of the World Editor put back into their place. Of use for any map after an update.
 
 ### 7.2 BFME1 Ukrainian localization (separate repo)
 Community patch 2.22 at `F:\BFME1`. CSF/font/subtitle files can only come from `lang\english.big`; patch archives
@@ -590,6 +614,7 @@ It was replaced by `tools/l10n.py`; its data is in `archive/`.
 * Forsaken Kingdom UA (7.1b): user playthrough HumanRE01 -> HumanRE02 (subtitles, carry-over); then quests/hints of
   missions 1-2, missions 3-5, menu names (`CAMP_*`), hero/ability texts, undead campaign; a release build without the
   `UA_TEST_` cache prefix.
+* Forsaken Kingdom `.w3n` (7.1d): voice modes in missions 2-5, text fixes, see FK_W3N.md section 8.
 
 ## Italian (IT) for RoA (2026-11-17)
 

@@ -1,27 +1,99 @@
 {
  "map": "UndeadRE03b",
  "locale": "ukUA",
- "note": "Machine UK draft for the site editor (EN->UK), game codes/tags preserved. Proofread via the in-page editor.",
+ "note": "RU-based re-translation checked against EN and the warcraft-in-ua dictionary, 2026-12-26; under review",
  "strings": {
+  "3": {
+   "en": "Act III: Naxxramas",
+   "uk": "Акт 3. Наксрамас"
+  },
+  "4": {
+   "en": "Blizzard Entertainment",
+   "uk": "Blizzard Entertainment"
+  },
+  "6": {
+   "en": "Naxxramas",
+   "uk": "Наксрамас"
+  },
+  "8": {
+   "en": "Force 1",
+   "uk": "Сторона 1"
+  },
+  "10": {
+   "en": "Garek",
+   "uk": "Ґарек"
+  },
+  "22": {
+   "en": "Blightweaver",
+   "uk": "Чумоткач"
+  },
+  "27": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
   "94": {
    "en": "The Necropolis",
    "uk": "Некрополь"
   },
   "95": {
    "en": "A massive crystal atop Naxxramas thrums with immense destructive power, and it is only a matter of time before it fires another blast at the Undercity. You must place the explosives Bernd provided in key structural locations, then detonate them to bring the necropolis crashing down to earth.",
-   "uk": "Величезний кристал на вершині Наксрамаса гуде незмірною руйнівною силою, і лише питання часу, коли він випустить ще один удар по Підмісту. Ти маєш закласти надану Берндом вибухівку в ключових опорних точках, а тоді підірвати її, щоб обрушити некрополь на землю."
+   "uk": "Величезний кристал на вершині Наксрамаса гуде від руйнівної сили, і новий удар по Підмісту — лише питання часу. Закладіть вибухівку, яку дав Бернд, у ключових місцях споруди, а потім підірвіть її, щоб обрушити некрополь на землю."
   },
   "96": {
    "en": "Plant the Explosives (0 of 4 Planted)",
-   "uk": "Закладіть вибухівку (0 з 4 закладено)"
+   "uk": "Закладіть вибухівку (закладено 0 з 4)"
   },
   "98": {
    "en": "|cffffcc00MAIN QUEST|r\nThe Necropolis\n  - Plant the Explosives (0 of 4 Planted)\n  - All heroes must survive",
-   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nНекрополь\n  - Закладіть вибухівку (0 з 4 закладено)\n  - Усі герої мають вижити"
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nНекрополь\n  - Закладіть вибухівку (закладено 0 з 4)\n  - Усі герої мають вижити"
   },
   "99": {
    "en": "|cffffcc00MAIN QUEST COMPLETED|r\nThe Necropolis",
    "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ВИКОНАНО|r\nНекрополь"
+  },
+  "124": {
+   "en": "The Scourge",
+   "uk": "Скара"
+  },
+  "125": {
+   "en": "Force 2",
+   "uk": "Сторона 2"
+  },
+  "126": {
+   "en": "Anubiros",
+   "uk": "Анубірос"
+  },
+  "127": {
+   "en": "Anubiros",
+   "uk": "Анубірос"
+  },
+  "134": {
+   "en": "Beetle Egg",
+   "uk": "Яйце жука"
+  },
+  "139": {
+   "en": "Cocoon",
+   "uk": "Кокон"
+  },
+  "151": {
+   "en": "Corpse Titan",
+   "uk": "Трупний титан"
+  },
+  "152": {
+   "en": "Goremass",
+   "uk": "Кривавиця"
+  },
+  "157": {
+   "en": "Walker",
+   "uk": "Ходун"
+  },
+  "182": {
+   "en": "Knockback - [|cffffcc00Level 5|r]",
+   "uk": "Відкидання - [|cffffcc00рівень 5|r]"
+  },
+  "184": {
+   "en": "Attacks an enemy at close range, dealing <A63H:AHtb,DataA5> damage. The target is knocked back and stunned for <A63H:AHtb,Dur5> seconds.",
+   "uk": "Атакує ворога зблизька й завдає <A63H:AHtb,DataA5> шкоди. Ціль відкидає та оглушує на <A63H:AHtb,Dur5> секунд."
   },
   "247": {
    "en": "|cffffcc00MAIN QUEST UPDATE|r",
@@ -35,13 +107,281 @@
    "en": "Plant the Explosives",
    "uk": "Закладіть вибухівку"
   },
+  "259": {
+   "en": "Naxxramas Gate",
+   "uk": "Брама Наксрамаса"
+  },
+  "260": {
+   "en": "Skitterer",
+   "uk": "Швидколап"
+  },
+  "261": {
+   "en": "Poisonous Skitterer",
+   "uk": "Отруйний швидколап"
+  },
+  "263": {
+   "en": "Black Skitterer",
+   "uk": "Чорний швидколап"
+  },
+  "264": {
+   "en": "Giant Skitterer",
+   "uk": "Велетенський швидколап"
+  },
+  "266": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "269": {
+   "en": "Scourge Arachnids",
+   "uk": "Арахніди Скари"
+  },
+  "270": {
+   "en": "Dire Ghoul",
+   "uk": "Лютий вурдалак"
+  },
+  "271": {
+   "en": "Patchwork Golem",
+   "uk": "Клаптевий ґолем"
+  },
+  "272": {
+   "en": "Scourge Constructs",
+   "uk": "Конструкти Скари"
+  },
+  "276": {
+   "en": "Naxxramas Mutant",
+   "uk": "Наксрамаський мутант"
+  },
+  "277": {
+   "en": "Giant Naxxramas Mutant",
+   "uk": "Велетенський наксрамаський мутант"
+  },
+  "284": {
+   "en": "Naxxramas Key",
+   "uk": "Ключ Наксрамаса"
+  },
+  "286": {
+   "en": "Orc Prisoners",
+   "uk": "Полонені орки"
+  },
+  "287": {
+   "en": "Force 3",
+   "uk": "Сторона 3"
+  },
+  "293": {
+   "en": "Scourge Warriors",
+   "uk": "Воїни Скари"
+  },
+  "294": {
+   "en": "Enraged Mutant",
+   "uk": "Розлючений мутант"
+  },
+  "295": {
+   "en": "Scourge Plaguebringers",
+   "uk": "Чумоносці Скари"
+  },
+  "296": {
+   "en": "Diseased Rat",
+   "uk": "Хворий щур"
+  },
+  "305": {
+   "en": "Naxxramas Gate",
+   "uk": "Брама Наксрамаса"
+  },
+  "306": {
+   "en": "Player User",
+   "uk": "Гравець"
+  },
+  "312": {
+   "en": "Anya",
+   "uk": "Анія"
+  },
+  "355": {
+   "en": "Naxxramas Gate",
+   "uk": "Брама Наксрамаса"
+  },
+  "374": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "376": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "377": {
+   "en": "Citizen",
+   "uk": "Мешканець"
+  },
+  "379": {
+   "en": "Hire Citizen",
+   "uk": "Найняти мешканця"
+  },
+  "380": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "383": {
+   "en": "Hire Citizen",
+   "uk": "Найняти мешканця"
+  },
+  "384": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "423": {
+   "en": "Prone",
+   "uk": "Збито з ніг"
+  },
+  "424": {
+   "en": "Prone",
+   "uk": "Збито з ніг"
+  },
+  "518": {
+   "en": "Protection Aura",
+   "uk": "Аура захисту"
+  },
+  "549": {
+   "en": "Rallying Chant",
+   "uk": "Підбадьорливий клич"
+  },
+  "567": {
+   "en": "Burns nearby enemy units for <APeI,DataA1> points of damage per second.",
+   "uk": "Обпікає ближні ворожі війська, завдаючи <APeI,DataA1> шкоди за секунду."
+  },
+  "604": {
+   "en": "Holy Aura",
+   "uk": "Свята аура"
+  },
+  "691": {
+   "en": "Inspire Courage",
+   "uk": "Заклик до відваги"
+  },
+  "717": {
+   "en": "This unit is under the effects of Holy Aura; it takes reduced damage and gains bonus healing.",
+   "uk": "Ця одиниця під дією святої аури; вона отримує менше шкоди та більше зцілення."
+  },
+  "719": {
+   "en": "This unit is under the effects of Inspire Courage; it has an increased movement speed.",
+   "uk": "Ця одиниця під дією заклику до відваги; її швидкість пересування збільшено."
+  },
+  "725": {
+   "en": "This unit is under the effects of Protection Aura; it takes reduced damage.",
+   "uk": "Ця одиниця під дією аури захисту; вона отримує менше шкоди."
+  },
+  "726": {
+   "en": "Prone",
+   "uk": "Збито з ніг"
+  },
+  "727": {
+   "en": "This unit is Prone; its movement speed and attack rate have been reduced.",
+   "uk": "Цю одиницю збито з ніг; її швидкість пересування та атак зменшено."
+  },
+  "729": {
+   "en": "This unit is under the effects of Rallying Chant; it has an increased movement speed, attack rate and ability haste.",
+   "uk": "Ця одиниця під дією підбадьорливого кличу; вона швидше рухається, атакує та відновлює здібності."
+  },
+  "730": {
+   "en": "Possessed",
+   "uk": "Одержимість"
+  },
+  "732": {
+   "en": "Walker",
+   "uk": "Ходун"
+  },
+  "737": {
+   "en": "Cocoon",
+   "uk": "Кокон"
+  },
+  "738": {
+   "en": "Cocoon",
+   "uk": "Кокон"
+  },
+  "741": {
+   "en": "Reduces all attacks on the unit by <A008:Ansk,DataC1> damage. Attacks cannot be reduced below <A008:Ansk,DataB1> damage.",
+   "uk": "Зменшує шкоду від кожної атаки по цій одиниці на <A008:Ansk,DataC1>. Шкода не може стати меншою за <A008:Ansk,DataB1>."
+  },
+  "743": {
+   "en": "Attacks an enemy at close range, dealing damage. The target is knocked back and stunned.\n\n|cffffcc00Level 1 - |r200 damage, <A610:AHtb,Dur1> second stun.\n|cffffcc00Level 2 - |r350 damage, <A610:AHtb,Dur2> second stun.\n|cffffcc00Level 3 - |r500 damage, <A610:AHtb,Dur3> second stun.",
+   "uk": "Атакує ворога зблизька й завдає шкоди. Ціль відкидає та оглушує.\n\n|cffffcc00Рівень 1 - |r200 шкоди, оглушення на <A610:AHtb,Dur1> с.\n|cffffcc00Рівень 2 - |r350 шкоди, оглушення на <A610:AHtb,Dur2> с.\n|cffffcc00Рівень 3 - |r500 шкоди, оглушення на <A610:AHtb,Dur3> с."
+  },
+  "745": {
+   "en": "Bonebreaker - [|cffffcc00Level 2|r]",
+   "uk": "Кістколом - [|cffffcc00рівень 2|r]"
+  },
+  "746": {
+   "en": "Bonebreaker - [|cffffcc00Level 3|r]",
+   "uk": "Кістколом - [|cffffcc00рівень 3|r]"
+  },
+  "747": {
+   "en": "Attacks an enemy at close range, dealing <A610:AHtb,DataA2> damage. The target is knocked back and stunned for <A610:AHtb,Dur2> seconds.",
+   "uk": "Атакує ворога зблизька й завдає <A610:AHtb,DataA2> шкоди. Ціль відкидає та оглушує на <A610:AHtb,Dur2> секунд."
+  },
+  "748": {
+   "en": "Attacks an enemy at close range, dealing <A610:AHtb,DataA3> damage. The target is knocked back and stunned for <A610:AHtb,Dur3> seconds.",
+   "uk": "Атакує ворога зблизька й завдає <A610:AHtb,DataA3> шкоди. Ціль відкидає та оглушує на <A610:AHtb,Dur3> секунд."
+  },
+  "750": {
+   "en": "Knockback - [|cffffcc00Level 4|r]",
+   "uk": "Відкидання - [|cffffcc00рівень 4|r]"
+  },
+  "751": {
+   "en": "Attacks an enemy at close range, dealing <A63H:AHtb,DataA4> damage. The target is knocked back and stunned for <A63H:AHtb,Dur4> seconds.",
+   "uk": "Атакує ворога зблизька й завдає <A63H:AHtb,DataA4> шкоди. Ціль відкидає та оглушує на <A63H:AHtb,Dur4> секунд."
+  },
+  "792": {
+   "en": "Leonid",
+   "uk": "Леонід"
+  },
+  "814": {
+   "en": "Held aloft by dark magic, the floating necropolis known as Naxxramas is both an indomitable fortress and a potent war machine. Within its halls are some of the Scourge’s most elite military forces and most vile experiments. The infamous archlich Kel’Thuzad holds dominion over Naxxramas, and he intends to use the powerful crystal at its apex to annihilate the Undercity in the Lich King’s name.\n\nGarek, Anya, and Leonid sneak aboard the necropolis on a daring mission of sabotage. Time runs short, and without hope for reinforcements, the trio have only each other to rely upon as they fight to save the Forsaken…",
+   "uk": "Ширяючий некрополь Наксрамас, який тримає в небі темна магія, — це водночас неприступна фортеця і могутня бойова машина. У його залах зібрані добірні війська Скари та найогидніші її експерименти. Наксрамасом править сумнозвісний архіліч Кел'Тузад, який має намір знищити Підмісто в ім'я Короля-Ліча могутнім кристалом на вершині некрополя.\n\nҐарек, Анія та Леонід прокрадаються на борт некрополя, щоб здійснити зухвалу диверсію. Часу обмаль, підкріплення чекати нізвідки, і в цій битві за порятунок Відречених вони можуть покладатися лише одне на одного..."
+  },
+  "817": {
+   "en": "Fear",
+   "uk": "Страх"
+  },
+  "818": {
+   "en": "Fear",
+   "uk": "Страх"
+  },
+  "820": {
+   "en": "Fear",
+   "uk": "Страх"
+  },
+  "822": {
+   "en": "Fear",
+   "uk": "Страх"
+  },
+  "823": {
+   "en": "This unit is in Fear; it moves randomly.",
+   "uk": "Цю одиницю охопив страх; вона рухається навмання."
+  },
+  "848": {
+   "en": "Shadow Clone",
+   "uk": "Тіньовий клон"
+  },
+  "855": {
+   "en": "Shadow Clone",
+   "uk": "Тіньовий клон"
+  },
+  "860": {
+   "en": "Shadow Clone",
+   "uk": "Тіньовий клон"
+  },
+  "863": {
+   "en": "Shadow Clone",
+   "uk": "Тіньовий клон"
+  },
+  "871": {
+   "en": "Takes control of a target enemy unit for 10 seconds.",
+   "uk": "Бере ворожу одиницю під контроль на 10 секунд."
+  },
   "881": {
    "en": "|cffffcc00MAIN QUEST COMPLETED|r\nAscension",
    "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ВИКОНАНО|r\nСходження"
   },
   "886": {
    "en": "|cffffcc00MAIN QUEST|r\nAscension\n  - Reach the top of Naxxramas\n  - Destroy the Power Crystal\n  - All heroes must survive",
-   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nСходження\n  - Дістаньтеся вершини Наксрамаса\n  - Знищте Силовий кристал\n  - Усі герої мають вижити"
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ|r\nСходження\n  - Дістаньтеся вершини Наксрамаса\n  - Знищте кристал сили\n  - Усі герої мають вижити"
   },
   "887": {
    "en": "Ascension",
@@ -49,7 +389,7 @@
   },
   "888": {
    "en": "Without the detonator, you are left without a way to trigger the explosives you set earlier. Your only hope now is to destroy the crystal itself. Fight your way to the top of Naxxramas and do everything in your power to save the Forsaken.",
-   "uk": "Без детонатора ти лишився без змоги підірвати закладену раніше вибухівку. Єдина твоя надія тепер — знищити сам кристал. Пробийся з боями на вершину Наксрамаса й зроби все можливе, щоб урятувати Відрекнутих."
+   "uk": "Без детонатора ви не зможете підірвати закладену раніше вибухівку. Тепер ваша єдина надія — знищити сам кристал. Пробийтеся на вершину Наксрамаса й зробіть усе можливе, щоб урятувати Відречених."
   },
   "889": {
    "en": "Reach the top of Naxxramas",
@@ -57,7 +397,7 @@
   },
   "890": {
    "en": "Destroy the Power Crystal",
-   "uk": "Знищте Силовий кристал"
+   "uk": "Знищте кристал сили"
   },
   "891": {
    "en": "All heroes must survive",
@@ -69,31 +409,359 @@
   },
   "913": {
    "en": "|cffffcc00MAIN QUEST UPDATE|r\nAscension\n  -|cff808080 Reach the top of Naxxramas (Completed)|r\n  - Destroy the Power Crystal\n  - All heroes must survive",
-   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nСходження\n  -|cff808080 Дістаньтеся вершини Наксрамаса (Виконано)|r\n  - Знищте Силовий кристал\n  - Усі герої мають вижити"
+   "uk": "|cffffcc00ГОЛОВНЕ ЗАВДАННЯ ОНОВЛЕНО|r\nСходження\n  -|cff808080 Дістаньтеся вершини Наксрамаса (Завершено)|r\n  - Знищте кристал сили\n  - Усі герої мають вижити"
+  },
+  "914": {
+   "en": "Sludge",
+   "uk": "Слизь"
+  },
+  "915": {
+   "en": "Eye Stalker",
+   "uk": "Око-переслідувач"
   },
   "956": {
    "en": "  - All heroes must survive",
    "uk": "  - Усі герої мають вижити"
   },
+  "957": {
+   "en": "Bone Gate",
+   "uk": "Кістяна брама"
+  },
+  "975": {
+   "en": "Ilastar",
+   "uk": "Іластар"
+  },
+  "991": {
+   "en": "Forsaken",
+   "uk": "Відречені"
+  },
+  "1016": {
+   "en": "Death Pact",
+   "uk": "Договір смерті"
+  },
+  "1021": {
+   "en": "This unit is slowed; its attack speed is reduced.",
+   "uk": "Цю одиницю сповільнено; її швидкість атак зменшено."
+  },
+  "1024": {
+   "en": "Cocoon",
+   "uk": "Кокон"
+  },
+  "1026": {
+   "en": "Cocoon",
+   "uk": "Кокон"
+  },
+  "1027": {
+   "en": "Flesh Thrower",
+   "uk": "Плотомет"
+  },
+  "1028": {
+   "en": "Plague Beast",
+   "uk": "Чумний звір"
+  },
+  "1031": {
+   "en": "Fungal Bloom",
+   "uk": "Грибний цвіт"
+  },
+  "1034": {
+   "en": "Leap (Ground Form)",
+   "uk": "Стрибок (на землі)"
+  },
+  "1035": {
+   "en": "Leap (Air Form)",
+   "uk": "Стрибок (у повітрі)"
+  },
+  "1037": {
+   "en": "Leap",
+   "uk": "Стрибок"
+  },
+  "1039": {
+   "en": "Leap",
+   "uk": "Стрибок"
+  },
+  "1040": {
+   "en": "Belthane",
+   "uk": "Белтейн"
+  },
   "1058": {
    "en": "  - Plant the Explosives (",
-   "uk": "  - Закладіть вибухівку ("
+   "uk": "  - Закладіть вибухівку (закладено "
   },
   "1059": {
    "en": " of 4 Planted)",
-   "uk": " з 4 закладено)"
+   "uk": " з 4)"
+  },
+  "1072": {
+   "en": "Death Pact",
+   "uk": "Договір смерті"
+  },
+  "1079": {
+   "en": "Plagued Mutant",
+   "uk": "Чумний мутант"
+  },
+  "1080": {
+   "en": "Giant Sludge",
+   "uk": "Велетенська слизь"
+  },
+  "1088": {
+   "en": "Blademaster",
+   "uk": "Майстер меча"
+  },
+  "1090": {
+   "en": "Apothecary",
+   "uk": "Аптекар"
+  },
+  "1093": {
+   "en": "Deathguard",
+   "uk": "Страж смерті"
+  },
+  "1140": {
+   "en": "Necromancer",
+   "uk": "Некромант"
+  },
+  "1143": {
+   "en": "Kel'Thuzad",
+   "uk": "Кел'Тузад"
+  },
+  "1147": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер"
+  },
+  "1156": {
+   "en": "Shadow Form",
+   "uk": "Подоба тіні"
+  },
+  "1157": {
+   "en": "Shadow Form",
+   "uk": "Подоба тіні"
+  },
+  "1158": {
+   "en": "Shadow Form",
+   "uk": "Подоба тіні"
+  },
+  "1163": {
+   "en": "Rune of Greater Restoration",
+   "uk": "Руна більшого відновлення"
+  },
+  "1164": {
+   "en": "Purchase Rune of Greater Restoration",
+   "uk": "Купити руну більшого відновлення"
+  },
+  "1165": {
+   "en": "Restores <A01K:APra,DataA1> hit points and <A01K:APra,DataB1> mana of friendly non-mechanical units in an area around your Hero.",
+   "uk": "Відновлює <A01K:APra,DataA1> здоров'я та <A01K:APra,DataB1> мани дружнім немеханічним одиницям довкола вашого героя."
+  },
+  "1250": {
+   "en": "Zeal",
+   "uk": "Завзяття"
+  },
+  "1251": {
+   "en": "Zeal",
+   "uk": "Завзяття"
+  },
+  "1252": {
+   "en": "Holy Hammer",
+   "uk": "Священний молот"
+  },
+  "1254": {
+   "en": "Zeal",
+   "uk": "Завзяття"
+  },
+  "1259": {
+   "en": "This unit is under the effects of Zeal; it has increased armor.",
+   "uk": "Ця одиниця під дією завзяття; її броню збільшено."
+  },
+  "1264": {
+   "en": "This unit is under the effects of Zeal; it has an increased movement speed and attack rate.",
+   "uk": "Ця одиниця під дією завзяття; її швидкість пересування та атак збільшено."
+  },
+  "1292": {
+   "en": "Learn Bond - [|cffffcc00Level %d|r]",
+   "uk": "Вивчити узи - [|cffffcc00рівень %d|r]"
+  },
+  "1295": {
+   "en": "Binds the forces of Naaru with an enemy unit's spirit. When the targeted enemy unit attacks it takes damage.|nLasts 30 seconds.|n|n|cffffcc00Level 1|r - 25 damage. |n|cffffcc00Level 2|r - 40 damage. |n|cffffcc00Level 3|r - 55 damage.",
+   "uk": "Пов'язує сили наару з духом ворожої одиниці. Коли ціль атакує, вона отримує шкоду.|nТриває 30 секунд.|n|n|cffffcc00Рівень 1|r - 25 шкоди. |n|cffffcc00Рівень 2|r - 40 шкоди. |n|cffffcc00Рівень 3|r - 55 шкоди."
+  },
+  "1297": {
+   "en": "Bond - [|cffffcc00Level 2|r]",
+   "uk": "Узи - [|cffffcc00рівень 2|r]"
+  },
+  "1298": {
+   "en": "Bond - [|cffffcc00Level 3|r]",
+   "uk": "Узи - [|cffffcc00рівень 3|r]"
+  },
+  "1299": {
+   "en": "Binds the forces of Naaru with an enemy unit's spirit. When the targeted enemy unit attacks it takes 40 damage.|nLasts 30 seconds.",
+   "uk": "Пов'язує сили наару з духом ворожої одиниці. Коли ціль атакує, вона отримує 40 шкоди.|nТриває 30 секунд."
+  },
+  "1300": {
+   "en": "Binds the forces of Naaru with an enemy unit's spirit. When the targeted enemy unit attacks it takes 55 damage.|nLasts 30 seconds.",
+   "uk": "Пов'язує сили наару з духом ворожої одиниці. Коли ціль атакує, вона отримує 55 шкоди.|nТриває 30 секунд."
+  },
+  "1303": {
+   "en": "This unit takes damage when it attacks.",
+   "uk": "Ця одиниця отримує шкоду, коли атакує."
+  },
+  "1308": {
+   "en": "Sir Zeliek",
+   "uk": "Сір Зелік"
+  },
+  "1313": {
+   "en": "Memories of Landen",
+   "uk": "Спогади про Ландена"
+  },
+  "1314": {
+   "en": "...could make captain yourself...",
+   "uk": "...сам міг би стати капітаном..."
+  },
+  "1315": {
+   "en": "Memories of Uther",
+   "uk": "Спогади про Утера"
+  },
+  "1316": {
+   "en": "...he struck down your captain...",
+   "uk": "...він убив твого капітана..."
+  },
+  "1317": {
+   "en": "Memories of Landen",
+   "uk": "Спогади про Ландена"
+  },
+  "1318": {
+   "en": "Justice will find him...",
+   "uk": "Правосуддя його наздожене..."
+  },
+  "1319": {
+   "en": "Memories of Garek",
+   "uk": "Спогади про Ґарека"
+  },
+  "1320": {
+   "en": "...unless someone brings it to him...",
+   "uk": "...хтось мусить його звершити..."
+  },
+  "1321": {
+   "en": "Memories of Bernd",
+   "uk": "Спогади про Бернда"
+  },
+  "1322": {
+   "en": "Explosives... detonate... key structural locations...",
+   "uk": "Вибухівка... підірвати... у ключових місцях..."
+  },
+  "1325": {
+   "en": "Memories of Landen",
+   "uk": "Спогади про Ландена"
+  },
+  "1326": {
+   "en": "What matters is protecting its people...",
+   "uk": "Головне — захистити його людей..."
+  },
+  "1327": {
+   "en": "Memories of Garek",
+   "uk": "Спогади про Ґарека"
+  },
+  "1328": {
+   "en": "...counting on us to keep them safe. And we failed...",
+   "uk": "...розраховували, що ми їх захистимо. І ми їх підвели..."
+  },
+  "1329": {
+   "en": "Memories of Uther",
+   "uk": "Спогади про Утера"
+  },
+  "1330": {
+   "en": "The Light calls us to protect those who yet live...",
+   "uk": "Світло кличе нас захищати тих, хто ще живий..."
+  },
+  "1331": {
+   "en": "Memories of Landen",
+   "uk": "Спогади про Ландена"
+  },
+  "1332": {
+   "en": "Thank the Light!",
+   "uk": "Хвала Світлу!"
+  },
+  "1333": {
+   "en": "Memories of Leonid",
+   "uk": "Спогади про Леоніда"
+  },
+  "1334": {
+   "en": "...the Holy Light burns me from within...",
+   "uk": "...Світло палить мене зсередини..."
+  },
+  "1335": {
+   "en": "Memories of Anya",
+   "uk": "Спогади про Анію"
+  },
+  "1336": {
+   "en": "The Light abhors the Forsaken...",
+   "uk": "Світло ненавидить Відречених..."
+  },
+  "1337": {
+   "en": "Memories of Leonid",
+   "uk": "Спогади про Леоніда"
+  },
+  "1338": {
+   "en": "The Light can perform miracles...",
+   "uk": "Світло творить дива..."
+  },
+  "1339": {
+   "en": "Memories of Uther",
+   "uk": "Спогади про Утера"
+  },
+  "1340": {
+   "en": "Light guide your path...",
+   "uk": "Хай Світло осяє ваш шлях..."
+  },
+  "1341": {
+   "en": "Memories of Landen",
+   "uk": "Спогади про Ландена"
+  },
+  "1342": {
+   "en": "...Light be with you.",
+   "uk": "...хай буде з вами Світло."
+  },
+  "1343": {
+   "en": "Memories of Garek",
+   "uk": "Спогади про Ґарека"
+  },
+  "1344": {
+   "en": "Light be with you...",
+   "uk": "Хай буде з вами Світло..."
+  },
+  "1345": {
+   "en": "Memories of Uther",
+   "uk": "Спогади про Утера"
+  },
+  "1346": {
+   "en": "Trust in its judgment...",
+   "uk": "Довіртеся його судові..."
+  },
+  "1347": {
+   "en": "Memories of Landen",
+   "uk": "Спогади про Ландена"
+  },
+  "1348": {
+   "en": "Go, Garek...",
+   "uk": "Іди, Ґареку..."
+  },
+  "1349": {
+   "en": "Memories of Landen",
+   "uk": "Спогади про Ландена"
+  },
+  "1350": {
+   "en": "Be who you were meant to be.",
+   "uk": "Стань тим, ким тобі судилося бути."
   },
   "1358": {
    "en": "Remember the plan. We strike fast, set the bombs, and return to the sky barge before detonating them.",
-   "uk": "Пам'ятайте про план. Б'ємо швидко, закладаємо бомби й повертаємося до небесної баржі, перш ніж їх підірвати."
+   "uk": "Пам'ятайте план. Б'ємо швидко, закладаємо бомби й повертаємося на небесну баржу. І лише тоді підриваємо."
   },
   "1359": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1367": {
    "en": "Prepare to meet heavy resistance ahead. These halls are occupied by many of the Scourge’s elite forces.",
-   "uk": "Приготуйтеся зустріти попереду запеклий опір. Ці зали займають численні елітні сили Погані."
+   "uk": "Готуйтеся до запеклого опору. У цих залах повно добірних воїнів Скари."
   },
   "1368": {
    "en": "Leonid",
@@ -101,23 +769,23 @@
   },
   "1376": {
    "en": "Then it is fitting that the Forsaken have sent our elite forces to complete this mission.",
-   "uk": "Тоді цілком доречно, що Відрекнуті послали наші елітні сили, щоб виконати цю місію."
+   "uk": "Тоді недарма Відречені послали на це завдання своїх найкращих воїнів."
   },
   "1377": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1385": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]And the Argent Dawn as well, I suppose.[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]І Срібний Світанок також, гадаю.[/\"Squint\"]"
+   "uk": "Ну і Сріблястий Світанок теж."
   },
   "1386": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1394": {
    "en": "I shall do my best to prove worthy of your company.",
-   "uk": "Я зроблю все можливе, щоб довести, що гідний вашого товариства."
+   "uk": "Я зроблю все, щоб бути гідним вашого товариства."
   },
   "1395": {
    "en": "Leonid",
@@ -125,23 +793,23 @@
   },
   "1403": {
    "en": "You already have, Leonid. Now let’s move.",
-   "uk": "Ти вже довів, Леоніде. А тепер рушаймо."
+   "uk": "Ти вже його гідний, Леоніде. А тепер рушаймо."
   },
   "1404": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1412": {
    "en": "Whatever this place is meant to be, it was heavily defended. Let’s place the last explosive.",
-   "uk": "Хай чим це місце мало бути, його добре боронили. Закладімо останню вибухівку."
+   "uk": "Хай там що це за місце, охороняли його добре. Закладімо останню вибухівку."
   },
   "1413": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1421": {
    "en": "Do my ears deceive me? Could that be Garek Bandarion?",
-   "uk": "Чи не ввижається мені? Невже це Гарек Бандаріон?"
+   "uk": "Чи не зраджує мене слух? Невже це Ґарек Бандаріон?"
   },
   "1422": {
    "en": "Ilastar",
@@ -149,15 +817,15 @@
   },
   "1430": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Who are you? How do you know my name?[/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Хто ти? Звідки ти знаєш моє ім'я?[/\"Surprised\"]"
+   "uk": "Хто ти? Звідки ти знаєш моє ім'я?"
   },
   "1431": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1439": {
    "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]You don't remember me[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ти мене не пам'ятаєш[/\"Happy\"]"
+   "uk": "Ти мене не пам'ятаєш."
   },
   "1440": {
    "en": "Ilastar",
@@ -165,7 +833,7 @@
   },
   "1448": {
    "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]I am Ilastar Songbreeze, and you gave me the greatest gift of all. My demise.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Я Іластар Пісневій, і ти дав мені найбільший дар з усіх. Мою погибель.[/\"Happy\"]"
+   "uk": "Я Іластар Піснесвіт, і ти дав мені найкращий із дарів. Мою загибель."
   },
   "1449": {
    "en": "Ilastar",
@@ -173,7 +841,7 @@
   },
   "1457": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ilastar? What are you talking about?[/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Іластар? Про що ти говориш?[/\"Surprised\"]"
+   "uk": "Іластар? Про що ти говориш?"
   },
   "1458": {
    "en": "Ilastar",
@@ -181,7 +849,7 @@
   },
   "1466": {
    "en": "Because of you, I have been remade in undeath. I am an instrument of the Lich King’s will! And now, you shall all enjoy the same honor.",
-   "uk": "Через тебе мене перетворили в нежиті. Я — знаряддя волі Короля-ліча! А тепер ви всі зазнаєте тієї ж честі."
+   "uk": "Завдяки тобі я відродився невмерлим. Я — знаряддя волі Короля-Ліча! А зараз цієї честі удостоїтеся й ви всі."
   },
   "1467": {
    "en": "Ilastar",
@@ -189,15 +857,15 @@
   },
   "1477": {
    "en": "I will enjoy putting an arrow through your throat.",
-   "uk": "Я з насолодою пущу тобі стрілу в горлянку."
+   "uk": "Залюбки прострелю тобі горлянку."
   },
   "1478": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1486": {
    "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]What horrid company you keep these days, Garek. No matter. If you will not bow, then you will kneel.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Яке жахливе товариство ти нині водиш, Гареку. Та байдуже. Якщо не вклонишся, то станеш на коліна.[/\"Happy\"]"
+   "uk": "З ким ти тепер водишся, Ґареку... Жахливе товариство. Та байдуже. Не схочеш уклонитися — станеш на коліна."
   },
   "1487": {
    "en": "Ilastar",
@@ -205,7 +873,7 @@
   },
   "1495": {
    "en": "You disappoint me, Garek. Perhaps if I tear open your memories...",
-   "uk": "Ти мене розчаровуєш, Гареку. Можливо, якщо я розкрию твої спогади..."
+   "uk": "Ти мене розчаровуєш, Ґареку. Може, варто покопатися у твоїх спогадах..."
   },
   "1496": {
    "en": "Ilastar",
@@ -217,11 +885,11 @@
   },
   "1507": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1515": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]What’s this? You’ve been setting bombs throughout Naxxramas?[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Що це? Ти закладав бомби по всьому Наксрамасу?[/\"Squint\"]"
+   "uk": "Що це? Ви закладали бомби по всьому Наксрамасу?"
   },
   "1516": {
    "en": "Ilastar",
@@ -229,15 +897,15 @@
   },
   "1524": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Stop! What are you doing?![/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Стій! Що ти робиш?![/\"Surprised\"]"
+   "uk": "Стій! Що ти робиш?!"
   },
   "1525": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1533": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Crushing your pathetic hopes for victory.[/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Нищу твої жалюгідні надії на перемогу.[/\"Angry\"]"
+   "uk": "Трощу ваші жалюгідні надії на перемогу."
   },
   "1534": {
    "en": "Ilastar",
@@ -245,7 +913,7 @@
   },
   "1542": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]No! Foul wretch![/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ні! Мерзенний виродку![/\"Angry\"]"
+   "uk": "Ні! Мерзенний виродку!"
   },
   "1543": {
    "en": "Leonid",
@@ -253,7 +921,7 @@
   },
   "1551": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]It seems you three are simply too stubborn to serve the Lich King. How unfortunate.[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Схоже, ви троє просто надто вперті, щоб служити Королю-лічу. Як прикро.[/\"Squint\"]"
+   "uk": "Схоже, ви троє надто вперті, щоб служити Королю-Лічу. Дуже прикро."
   },
   "1552": {
    "en": "Ilastar",
@@ -261,7 +929,7 @@
   },
   "1560": {
    "en": "Garek. Kill them, and then yourself.",
-   "uk": "Гареку. Убий їх, а тоді себе."
+   "uk": "Ґареку. Убий їх, а потім себе."
   },
   "1561": {
    "en": "Ilastar",
@@ -269,7 +937,7 @@
   },
   "1582": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]So our uninvited guests have finally decided to greet me.[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Отже, наші непрохані гості нарешті вирішили мене привітати.[/\"Squint\"]"
+   "uk": "Отже, наші непрохані гості нарешті наважилися показатися."
   },
   "1583": {
    "en": "Kel'Thuzad",
@@ -277,7 +945,7 @@
   },
   "1585": {
    "en": "Sadly, you’ve come at an inconvenient time. I am currently preoccupied...",
-   "uk": "На жаль, ви прийшли невчасно. Я зараз дещо заклопотаний..."
+   "uk": "На жаль, ви не вчасно. Зараз я трохи зайнятий..."
   },
   "1586": {
    "en": "Kel'Thuzad",
@@ -285,7 +953,7 @@
   },
   "1611": {
    "en": "Rivendare! Make yourself useful and dispose of these pests.",
-   "uk": "Рівендере! Стань у пригоді й здихайся цих шкідників."
+   "uk": "Рівендере! Зроби щось корисне й позбудься цих шкідників."
   },
   "1612": {
    "en": "Kel'Thuzad",
@@ -293,15 +961,15 @@
   },
   "1621": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]And for the fall of Quel'Thalas![/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]І за падіння Кель'Таласу![/\"Angry\"]"
+   "uk": "І за падіння Квел'Таласу!"
   },
   "1622": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1625": {
    "en": "With the annihilation of the Undercity.",
-   "uk": "Зі знищенням Підмістя."
+   "uk": "Знищенням Підміста."
   },
   "1626": {
    "en": "Kel'Thuzad",
@@ -309,7 +977,7 @@
   },
   "1633": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Kel'Thuzad! You will answer for your crimes against Lordaeron![/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Кел'Тузаде! Ти відповіси за свої злочини проти Лордерону![/\"Angry\"]"
+   "uk": "Кел'Тузаде! Ти відповіси за свої злочини проти Лордерону!"
   },
   "1634": {
    "en": "Leonid",
@@ -321,11 +989,11 @@
   },
   "1663": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1664": {
    "en": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]You... the little rat who dared to bite me in Stratholme. This is a welcome surprise.[/\"Angry\"]",
-   "uk": "[\"Angry\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ти... той щуреня, що посмів укусити мене в Стратгольмі. Оце приємна несподіванка.[/\"Angry\"]"
+   "uk": "Ти... те щуреня, що посміло вкусити мене в Стратгольмі. Яка приємна несподіванка."
   },
   "1665": {
    "en": "Baron Rivendare",
@@ -333,7 +1001,7 @@
   },
   "1673": {
    "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Now I get to finish what I started.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Тепер я закінчу те, що почав.[/\"Happy\"]"
+   "uk": "Нарешті я завершу те, що почав."
   },
   "1674": {
    "en": "Baron Rivendare",
@@ -341,63 +1009,63 @@
   },
   "1685": {
    "en": "It was finished long ago. This time, I’m not here for vengeance.",
-   "uk": "Це закінчилося давно. Цього разу я тут не заради помсти."
+   "uk": "Усе завершилося давно. Цього разу я прийшов не заради помсти."
   },
   "1686": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1694": {
    "en": "I’m here to protect the Forsaken.",
-   "uk": "Я тут, щоб захистити Відрекнутих."
+   "uk": "Я прийшов захистити Відречених."
   },
   "1695": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1705": {
    "en": "What now? Without the bombs, how do we destroy the crystal before it fires another blast?",
-   "uk": "Що тепер? Без бомб — як нам знищити кристал, перш ніж він випустить ще один удар?"
+   "uk": "Що тепер? Як без бомб знищити кристал, перш ніж він ударить знову?"
   },
   "1706": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1844": {
    "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]That’s the real victory. Never lose sight of it.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ось у чому справжня перемога. Ніколи не випускай її з очей.[/\"Happy\"]"
+   "uk": "Ось справжня перемога. Ніколи не забувай про це."
   },
   "1845": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1856": {
    "en": "[\"Sad\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]No, you won't. Thanks to you, the Forsaken will survive.[/\"Sad\"]",
-   "uk": "[\"Sad\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ні, не будеш. Завдяки тобі Відрекнуті виживуть.[/\"Sad\"]"
+   "uk": "Не останній. Завдяки тобі Відречені виживуть."
   },
   "1857": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1866": {
    "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Watch over the Undercity, Anya. I won't... be the last... who awakens in need of guidance.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Пильнуй Підмістя, Аню. Я не... буду останнім... хто пробудиться, потребуючи напуття.[/\"Happy\"]"
+   "uk": "Бережи Підмісто, Анія. Я не... останній... хто пробудиться й потребуватиме поради."
   },
   "1867": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1876": {
    "en": "[\"Sad\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]I should have let Putress use you for parts.[/\"Sad\"]",
-   "uk": "[\"Sad\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Треба було дозволити Путресу пустити тебе на частини.[/\"Sad\"]"
+   "uk": "Треба було віддати тебе Гнилієві на частини."
   },
   "1877": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1886": {
    "en": "Light be with you, my friend.",
-   "uk": "Нехай Світло буде з тобою, друже."
+   "uk": "Хай буде з тобою Світло, друже мій."
   },
   "1887": {
    "en": "Leonid",
@@ -405,7 +1073,7 @@
   },
   "1892": {
    "en": "I have known many paladins in my time. Fewer heroes. You, Garek, I shall always remember and revere.",
-   "uk": "За свій час я знав багатьох паладинів. Героїв — менше. Тебе, Гареку, я завжди пам'ятатиму й шануватиму."
+   "uk": "Я знав багатьох паладинів. Героїв — значно менше. Тебе, Ґареку, я завжди пам'ятатиму й шануватиму."
   },
   "1893": {
    "en": "Leonid",
@@ -413,43 +1081,43 @@
   },
   "1906": {
    "en": "Not because of the Light... but for... the Forsaken.",
-   "uk": "Не заради Світла... а заради... Відрекнутих."
+   "uk": "Не заради Світла... а заради... Відречених."
   },
   "1907": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1912": {
    "en": "We have all... lost something we had in life... and built something new in undeath. I will preserve it... at any cost.",
-   "uk": "Ми всі... втратили щось, що мали за життя... і збудували щось нове в нежитті. Я збережу це... хай там що."
+   "uk": "Усі ми... втратили те, що мали за життя... і створили щось нове після смерті. Я збережу це... за всяку ціну."
   },
   "1913": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1920": {
    "en": "There’s no other way, Anya. The Light calls us... to protect those who yet live... so to speak.",
-   "uk": "Іншого шляху немає, Аню. Світло кличе нас... захищати тих, хто ще живе... так би мовити."
+   "uk": "Іншого шляху немає, Анія. Світло кличе нас... захищати тих, хто ще живий... так би мовити."
   },
   "1921": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1932": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]No. You are not immolating yourself in holy flame.[/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ні. Ти не спопелиш себе священним полум'ям.[/\"Surprised\"]"
+   "uk": "Ні. Я не дам тобі спалити себе у священному полум'ї."
   },
   "1933": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "1934": {
    "en": "We have... something else... with enough power to do it.",
-   "uk": "У нас є... дещо інше... з достатньою силою, щоб це зробити."
+   "uk": "У нас є... дещо інше... І цієї сили вистачить."
   },
   "1935": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "1950": {
    "en": "The Light.",
@@ -457,55 +1125,55 @@
   },
   "1951": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2001": {
    "en": "...and perhaps this Forsaken kingdom need not stand alone.",
-   "uk": "...і, можливо, цьому королівству Відрекнутих не судилося стояти самотою."
+   "uk": "...і, можливо, королівству Відречених не доведеться стояти самотужки."
   },
   "2002": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "2003": {
    "en": "It is true that we are surrounded by foes both living and undead. And yet, there may be allies for us to discover as well...",
-   "uk": "Це правда, що нас оточують вороги — і живі, і нежить. І все ж, можливо, є й союзники, яких нам ще випаде відкрити..."
+   "uk": "Так, навколо нас вороги, і живі, і невмерлі. Та, можливо, десь є і союзники, яких ми ще не знаємо..."
   },
   "2004": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "2006": {
    "en": "Were it not for Garek wielding the Light, and the Argent Dawn joining our defenses, then the Forsaken might have met extinction.",
-   "uk": "Якби не Гарек, що володів Світлом, і не Срібний Світанок, що приєднався до нашої оборони, Відрекнутих могло б спіткати вимирання."
+   "uk": "Якби Ґарек не скористався Світлом, а Сріблястий Світанок не став нам на допомогу, Відречені могли б зникнути назавжди."
   },
   "2007": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "2009": {
    "en": "This battle--and the actions of Captain Bandarion--have given me much to consider.",
-   "uk": "Ця битва — і вчинки Капітана Бандаріона — дали мені багато над чим поміркувати."
+   "uk": "Ця битва... і вчинки капітана Бандаріона... змусили мене багато над чим замислитися."
   },
   "2010": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "2016": {
    "en": "Anya has informed me of the events that transpired in Naxxramas.",
-   "uk": "Аня повідомила мене про події, що сталися в Наксрамасі."
+   "uk": "Анія розповіла мені про все, що сталося в Наксрамасі."
   },
   "2017": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "2108": {
    "en": "It always has to be spiders, doesn’t it?",
-   "uk": "Чому це завжди мають бути павуки, га?"
+   "uk": "Ну чому це завжди павуки?"
   },
   "2113": {
    "en": "These creatures will soon be the least of our concerns.",
-   "uk": "Ці створіння скоро стануть найменшим з наших клопотів."
+   "uk": "Скоро ці створіння здадуться нам найменшим лихом."
   },
   "2114": {
    "en": "Leonid",
@@ -513,19 +1181,23 @@
   },
   "2141": {
    "en": "It’s an ambush! Watch yourselves!",
-   "uk": "Це засідка! Начувайтеся!"
+   "uk": "Це засідка! Стережіться!"
+  },
+  "2142": {
+   "en": "Anya",
+   "uk": "Анія"
   },
   "2149": {
    "en": "We’ve secured the area! Let’s plant the explosives and push forward!",
-   "uk": "Ми зачистили цю місцину! Закладімо вибухівку й рушаймо вперед!"
+   "uk": "Тут чисто! Закладаймо вибухівку й рушаймо далі!"
   },
   "2150": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2159": {
    "en": "This is the wing of the necropolis where they assemble their flesh golems and other abominations.",
-   "uk": "Це крило некрополя, де вони збирають своїх м'ясних големів та інших мерзот."
+   "uk": "У цьому крилі некрополя вони складають м'ясних ґолемів та інших потвор."
   },
   "2160": {
    "en": "Leonid",
@@ -533,39 +1205,39 @@
   },
   "2170": {
    "en": "Then we shall disassemble them as we make our way through.",
-   "uk": "Тоді ми розбиратимемо їх, доки пробиратимемося крізь нього."
+   "uk": "Тоді дорогою ми їх розберемо."
   },
   "2171": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2180": {
    "en": "Captain Bandarion, is that you?! Help!",
-   "uk": "Капітане Бандаріоне, це ти?! Поможіть!"
+   "uk": "Капітане Бандаріоне, це ви?! Допоможіть!"
   },
   "2181": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "2188": {
    "en": "Thank you, sir! The Scourge took us and several other prisoners in the battle below.",
-   "uk": "Дякую, пане! Погань схопила нас і ще кількох полонених у битві внизу."
+   "uk": "Дякую, сір! Скара взяла в полон нас і ще кількох бійців у битві внизу."
   },
   "2189": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "2199": {
    "en": "We’ll find them and set them free. With us, deathguards!",
-   "uk": "Ми їх знайдемо й визволимо. За нами, вартові Смерті!"
+   "uk": "Ми знайдемо їх і визволимо. За нами, стражі смерті!"
   },
   "2200": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2223": {
    "en": "That should have opened the gate. And it sounds like we have company.",
-   "uk": "Це мало відчинити браму. І, судячи зі звуків, у нас гості."
+   "uk": "Брама мала відчинитися. І, судячи зі звуків, у нас гості."
   },
   "2224": {
    "en": "Leonid",
@@ -573,31 +1245,31 @@
   },
   "2249": {
    "en": "To do so, he slaughtered my people and defiled the Sunwell. Our kingdom died so that Kel’Thuzad could be reborn.",
-   "uk": "Задля цього він вирізав мій народ і споганив Сонячний Колодязь. Наше королівство загинуло, щоб Кел'Тузад міг відродитися."
+   "uk": "Заради цього він вирізав мій народ і осквернив Сонячний Колодязь. Наше королівство загинуло, щоб Кел'Тузад відродився."
   },
   "2250": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2260": {
    "en": "I won’t let the Undercity fall as well. I failed my people in life. I’ll do everything in my power to protect the Forsaken.",
-   "uk": "Я не дозволю, щоб Підмістя також упало. Я підвела свій народ за життя. Я зроблю все, що в моїх силах, щоб захистити Відрекнутих."
+   "uk": "Я не дам загинути ще й Підмісту. За життя я підвела свій народ. Але тепер зроблю все, щоб захистити Відречених."
   },
   "2261": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2281": {
    "en": "Then let’s deal with that monstrosity and do it.",
-   "uk": "Тоді впораймося з тим чудовиськом — і до справи."
+   "uk": "Тоді розберімося з тим чудовиськом, і до роботи."
   },
   "2282": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2287": {
    "en": "This is where we should place the next explosive.",
-   "uk": "Ось тут нам слід закласти наступну вибухівку."
+   "uk": "Наступну вибухівку треба закласти тут."
   },
   "2288": {
    "en": "Leonid",
@@ -605,23 +1277,23 @@
   },
   "2295": {
    "en": "That was a big one. Everyone all right?",
-   "uk": "Оце був потужний вибух. Усі цілі?"
+   "uk": "Оце здоровань. Усі цілі?"
   },
   "2296": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2304": {
    "en": "Well enough. Let’s plant the explosives and keep moving.",
-   "uk": "Більш-менш. Закладімо вибухівку й рухаймося далі."
+   "uk": "Більш-менш. Закладаймо вибухівку й рушаймо далі."
   },
   "2305": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2316": {
    "en": "The Scourge are raising orcs into undeath as well. They would make for terrifying death knights.",
-   "uk": "Погань піднімає в нежить ще й орків. З них вийшли б жаскі лицарі смерті."
+   "uk": "Скара піднімає з мертвих навіть орків. З них вийшли б страшні лицарі смерті."
   },
   "2317": {
    "en": "Leonid",
@@ -629,15 +1301,15 @@
   },
   "2324": {
    "en": "That skeleton... it’s gargantuan!",
-   "uk": "Той скелет... він велетенський!"
+   "uk": "Цей скелет... він велетенський!"
   },
   "2325": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2335": {
    "en": "I doubt we’ll be able to fell it on our own. We must outwit it instead.",
-   "uk": "Сумніваюся, що ми здолаємо його самотужки. Доведеться перехитрити його натомість."
+   "uk": "Навряд чи ми здолаємо його самі. Треба його перехитрити."
   },
   "2336": {
    "en": "Leonid",
@@ -645,63 +1317,63 @@
   },
   "2349": {
    "en": "For the Burning Blade!",
-   "uk": "За Палаючий Клинок!"
+   "uk": "За клан Палаючого Клинка!"
   },
   "2350": {
    "en": "Blademaster",
-   "uk": "Майстер клинка"
+   "uk": "Майстер меча"
   },
   "2359": {
    "en": "This gate requires a key. I’d wager that lumbering skeleton is the one who holds it.",
-   "uk": "Ця брама потребує ключа. Б'юсь об заклад, його тримає той неповороткий скелет."
+   "uk": "Ця брама замкнена на ключ. Закладаюся, він у того незграбного скелета."
   },
   "2360": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2367": {
    "en": "These flames... if we can trap the skeleton in here, we might be able to defeat it.",
-   "uk": "Це полум'я... якщо ми заманимо скелета сюди, то, можливо, зможемо його здолати."
+   "uk": "Це полум'я... якщо заманити скелета сюди, ми, може, його й здолаємо."
   },
   "2368": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2377": {
    "en": "The guardian is slain. Quickly, take its key so we can press on.",
-   "uk": "Вартового вбито. Швидше, забери його ключ, щоб ми могли рухатися далі."
+   "uk": "Стража вбито. Швидше, забираймо ключ і ходімо далі."
   },
   "2378": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2394": {
    "en": "Could it even reach us here? We’re surrounded by death and darkness.",
-   "uk": "Хіба воно взагалі здатне дістати нас тут? Нас оточують смерть і пітьма."
+   "uk": "А воно взагалі може сюди дістатися? Нас оточують смерть і темрява."
   },
   "2395": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2412": {
    "en": "Bold words for one whom the Light would burn to a crisp.",
-   "uk": "Зухвалі слова як на того, кого Світло спопелило б дощенту."
+   "uk": "Сміливі слова для того, кого Світло підсмажить до хрусткої скоринки."
   },
   "2413": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2422": {
    "en": "Turn back, intruders! Else I will be forced to slay you!",
-   "uk": "Назад, непрохані гості! Інакше я буду змушений вас убити!"
+   "uk": "Геть звідси, чужинці! Інакше я буду змушений вас убити!"
   },
   "2423": {
    "en": "Sir Zeliek",
-   "uk": "Сер Зелік"
+   "uk": "Сір Зелік"
   },
   "2429": {
    "en": "Sir Zeliek... he was once a paladin of the Silver Hand!",
-   "uk": "Сер Зелік... колись він був паладином Срібної Руки!"
+   "uk": "Сір Зелік... колись він був паладином Срібної Десниці!"
   },
   "2430": {
    "en": "Leonid",
@@ -709,7 +1381,7 @@
   },
   "2435": {
    "en": "There is nowhere beyond the Light’s reach. One need only have faith.",
-   "uk": "Немає місця поза досяжністю Світла. Треба лише мати віру."
+   "uk": "Для Світла немає перешкод. Треба лише вірити."
   },
   "2436": {
    "en": "Leonid",
@@ -717,19 +1389,19 @@
   },
   "2443": {
    "en": "And now he’s in our way.",
-   "uk": "А тепер він у нас на шляху."
+   "uk": "А тепер він стоїть у нас на шляху."
   },
   "2444": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2464": {
    "en": "I pray that the Light destroys me for it. Then I shall at last be freed from my master’s command.",
-   "uk": "Молюся, щоб Світло знищило мене за це. Тоді я нарешті звільнюся від наказу свого володаря."
+   "uk": "Я молюся, щоб Світло знищило мене за це. Тоді я нарешті звільнюся від влади свого володаря."
   },
   "2465": {
    "en": "Sir Zeliek",
-   "uk": "Сер Зелік"
+   "uk": "Сір Зелік"
   },
   "2466": {
    "en": "The master of this necropolis, Kel’Thuzad... who is he?",
@@ -737,7 +1409,7 @@
   },
   "2467": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2476": {
    "en": "Only the Light... will free me... from servitude...",
@@ -745,19 +1417,19 @@
   },
   "2477": {
    "en": "Sir Zeliek",
-   "uk": "Сер Зелік"
+   "uk": "Сір Зелік"
   },
   "2485": {
    "en": "He could call upon the Light, even in undeath...",
-   "uk": "Він міг прикликати Світло навіть у нежитті..."
+   "uk": "Він міг прикликати Світло навіть після смерті..."
   },
   "2486": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2496": {
    "en": "The Scourge will raise him again, and continue twisting his faith into torment. Sir Zeliek deserves far better than this.",
-   "uk": "Погань підніме його знову й далі перекручуватиме його віру на муку. Сер Зелік заслуговує на значно краще, ніж це."
+   "uk": "Скара знову його підніме й далі обертатиме його віру на муку. Сір Зелік на таке не заслужив."
   },
   "2497": {
    "en": "Leonid",
@@ -765,15 +1437,15 @@
   },
   "2504": {
    "en": "What the hell is that thing?",
-   "uk": "Що це в біса за істота?"
+   "uk": "А це ще що за чортівня?"
   },
   "2505": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2515": {
    "en": "The result of another twisted experiment. Slay it so we can plant the next explosive.",
-   "uk": "Наслідок ще одного збоченого експерименту. Убий її, щоб ми могли закласти наступну вибухівку."
+   "uk": "Плід іще одного моторошного експерименту. Убиймо його, щоб закласти наступну вибухівку."
   },
   "2516": {
    "en": "Leonid",
@@ -781,11 +1453,11 @@
   },
   "2523": {
    "en": "Disgusting creature. Let’s set the explosive and get out of this muck.",
-   "uk": "Огидне створіння. Закладімо вибухівку й виберімося з цього багна."
+   "uk": "Огидне створіння. Закладаймо вибухівку й вибираймося з цього багна."
   },
   "2524": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2531": {
    "en": "Watch out!",
@@ -793,11 +1465,11 @@
   },
   "2532": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2541": {
    "en": "These gates are linked by a chain of switches. We must trigger each of them in turn.",
-   "uk": "Ці брами з'єднані ланцюгом важелів. Ми мусимо почергово смикнути кожен із них."
+   "uk": "Ці брами з'єднані низкою важелів. Треба смикнути кожен по черзі."
   },
   "2542": {
    "en": "Leonid",
@@ -805,15 +1477,15 @@
   },
   "2549": {
    "en": "What is this? It looks like a cathedral.",
-   "uk": "Що це? Воно схоже на собор."
+   "uk": "Що це? Схоже на собор."
   },
   "2550": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2560": {
    "en": "Is there no limit to the Scourge’s blasphemy?!",
-   "uk": "Невже блюзнірству Погані немає меж?!"
+   "uk": "Невже для Скари немає нічого святого?!"
   },
   "2561": {
    "en": "Leonid",
@@ -821,7 +1493,7 @@
   },
   "2572": {
    "en": "Embrace the truth as I have, dark ranger. Quel’Thalas has fallen and the Sunwell is gone. The Scourge are our future now!",
-   "uk": "Прийми правду, як прийняв її я, темна вартова. Кель'Талас упав, а Сонячний Колодязь згинув. Погань — ось наше майбутнє тепер!"
+   "uk": "Прийми правду, як прийняв її я, темний слідопите. Квел'Талас упав, Сонячного Колодязя немає. Тепер наше майбутнє — Скара!"
   },
   "2573": {
    "en": "Ilastar",
@@ -829,15 +1501,15 @@
   },
   "2580": {
    "en": "My future is with the Forsaken! And yours is in the dirt!",
-   "uk": "Моє майбутнє — з Відрекнутими! А твоє — у землі!"
+   "uk": "Моє майбутнє — з Відреченими! А твоє — у землі!"
   },
   "2581": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2590": {
    "en": "You showed promise as one of the Scourge, Leonid Barthalomew. A pity you have squandered it by siding with the living.",
-   "uk": "Ти подавав надії як один із Погані, Леоніде Бартоломью. Шкода, що ти змарнував їх, ставши на бік живих."
+   "uk": "Ти міг стати окрасою Скари, Леоніде Бартоломею. Шкода, що ти все змарнував, ставши на бік живих."
   },
   "2591": {
    "en": "Ilastar",
@@ -845,7 +1517,7 @@
   },
   "2601": {
    "en": "The Argent Dawn renewed my faith in the Light. Their courage will destroy your dark masters!",
-   "uk": "Срібний Світанок відновив мою віру у Світло. Їхня мужність знищить твоїх темних володарів!"
+   "uk": "Сріблястий Світанок повернув мені віру у Світло. Його відвага знищить твоїх темних володарів!"
   },
   "2602": {
    "en": "Leonid",
@@ -853,7 +1525,7 @@
   },
   "2611": {
    "en": "It is not me who you face, but your own doubts and weaknesses!",
-   "uk": "Не зі мною ти стикаєшся, а з власними сумнівами й слабкостями!"
+   "uk": "Ти б'єшся не зі мною, а з власними сумнівами й слабкостями!"
   },
   "2612": {
    "en": "Ilastar",
@@ -861,15 +1533,15 @@
   },
   "2620": {
    "en": "They’re just shadows! Vanquish them and focus on Ilastar!",
-   "uk": "Це лише тіні! Знищте їх і зосередьтеся на Іластарі!"
+   "uk": "Це лише тіні! Знищте їх і беріться за Іластара!"
   },
   "2621": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2630": {
    "en": "How is this possible? How can you channel the Light?!",
-   "uk": "Як це можливо? Як ти можеш черпати Світло?!"
+   "uk": "Як це можливо? Як ти прикликаєш Світло?!"
   },
   "2631": {
    "en": "Ilastar",
@@ -877,31 +1549,31 @@
   },
   "2633": {
    "en": "There is nowhere... the Light cannot reach. This... ends now!",
-   "uk": "Немає місця... якого не дістане Світло. Це... кінець!"
+   "uk": "Для Світла немає... перешкод. Пора... з цим покінчити!"
   },
   "2634": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2641": {
    "en": "You... will not... command us!",
-   "uk": "Ти... не керуватимеш... нами!"
+   "uk": "Ти... не будеш... нами керувати!"
   },
   "2642": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2650": {
    "en": "Garek! You’ll burn yourself to ash!",
-   "uk": "Гареку! Ти спопелиш себе на попіл!"
+   "uk": "Ґареку! Ти ж згориш на попіл!"
   },
   "2651": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2652": {
    "en": "You wield the Light as one of the Scourge? This is sacrilege!",
-   "uk": "Ти володієш Світлом, бувши одним із Погані? Це святотатство!"
+   "uk": "Ти служиш Скарі й користуєшся Світлом? Це святотатство!"
   },
   "2653": {
    "en": "Leonid",
@@ -917,35 +1589,35 @@
   },
   "2676": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2683": {
    "en": "Ilastar... I’m sorry for leading you to this fate.",
-   "uk": "Іластаре... вибач, що привів тебе до цієї долі."
+   "uk": "Іластаре... пробач, що прирік тебе на таку долю."
   },
   "2684": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2692": {
    "en": "What do we do now? We have no way to bring down Naxxramas.",
-   "uk": "Що ж нам тепер робити? У нас немає чим обрушити Наксрамас."
+   "uk": "Що нам тепер робити? Нам нічим знищити Наксрамас."
   },
   "2693": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2695": {
    "en": "We... have to get rid of its crystal... before it fires another blast. And I know how to do it.",
-   "uk": "Ми... мусимо здихатися його кристала... перш ніж він випустить ще один удар. І я знаю, як це зробити."
+   "uk": "Треба... позбутися його кристала... перш ніж він ударить знову. І я знаю, як це зробити."
   },
   "2696": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2705": {
    "en": "You can channel the Light, just like Sir Zeliek... How is this possible?",
-   "uk": "Ти можеш черпати Світло, точно як Сер Зелік... Як це можливо?"
+   "uk": "Ти прикликаєш Світло, точнісінько як сір Зелік... Як це можливо?"
   },
   "2706": {
    "en": "Leonid",
@@ -953,39 +1625,43 @@
   },
   "2714": {
    "en": "I... can feel it burn... each time I call upon it. But... it still... comes to my aid...",
-   "uk": "Я... відчуваю, як воно пече... щоразу, як я його прикликаю. Та... воно все одно... приходить мені на поміч..."
+   "uk": "Я... відчуваю, як воно обпікає... щоразу, коли прикликаю його. Але... воно все одно... приходить на допомогу..."
   },
   "2715": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2723": {
    "en": "You can’t keep this up, Garek. The Light will destroy you.",
-   "uk": "Ти не витримаєш цього надовго, Гареку. Світло тебе знищить."
+   "uk": "Ти довго не витримаєш, Ґареку. Світло тебе знищить."
+  },
+  "2724": {
+   "en": "Anya",
+   "uk": "Анія"
   },
   "2732": {
    "en": "I just need... to hold on long enough... to save the Forsaken...",
-   "uk": "Мені лише треба... протриматися досить довго... щоб урятувати Відрекнутих..."
+   "uk": "Мені треба лише... протриматися ще трохи... щоб урятувати Відречених..."
   },
   "2733": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2740": {
    "en": "I remember... everything. The mistakes I made... the lessons I failed to learn...",
-   "uk": "Я пам'ятаю... усе. Помилки, яких я припустився... уроки, яких я не засвоїв..."
+   "uk": "Я згадав... усе. Свої помилки... уроки, яких так і не засвоїв..."
   },
   "2741": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2749": {
    "en": "You have to put that behind you. Being Forsaken means having the chance to define who you are.",
-   "uk": "Ти мусиш лишити це позаду. Бути Відрекнутим означає мати нагоду визначити, хто ти є."
+   "uk": "Залиш це в минулому. Відречені самі вирішують, ким їм бути."
   },
   "2750": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2753": {
    "en": "Leonid",
@@ -993,23 +1669,23 @@
   },
   "2769": {
    "en": "He brought ruin to humans and elves alike. Now he intends to exterminate the Forsaken. We cannot allow that to happen.",
-   "uk": "Він приніс згубу і людям, і ельфам. Тепер він задумав винищити Відрекнутих. Ми не можемо цього допустити."
+   "uk": "Він приніс погибель і людям, і ельфам. А тепер хоче винищити Відречених. Ми цього не допустимо."
   },
   "2770": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2772": {
    "en": "Come what may... the Forsaken will survive. I swear it... by the Light...",
-   "uk": "Хай буде, що буде... Відрекнуті виживуть. Присягаюся в цьому... Світлом..."
+   "uk": "Хай там що... Відречені виживуть. Присягаюся... Світлом..."
   },
   "2773": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2782": {
    "en": "You struggle in vain. Once I have empowered the crystal, your precious Undercity will be reduced to a blighted crater.",
-   "uk": "Ти борешся марно. Щойно я наповню кристал силою, твоє любе Підмістя обернеться на заражений кратер."
+   "uk": "Даремно стараєтеся. Коли я наповню кристал силою, від вашого любого Підміста лишиться тільки отруєний кратер."
   },
   "2783": {
    "en": "Kel'Thuzad",
@@ -1017,11 +1693,11 @@
   },
   "2793": {
    "en": "We won’t... let that happen!",
-   "uk": "Ми не... дозволимо цьому статися!"
+   "uk": "Ми цього... не допустимо!"
   },
   "2794": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2801": {
    "en": "The Light... it burns...",
@@ -1029,15 +1705,15 @@
   },
   "2802": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2804": {
    "en": "Think yourself some sort of paladin, do you? I should sit back and watch you incinerate yourself!",
-   "uk": "Гадаєш себе якимось паладином, так? Мені б сидіти склавши руки й дивитися, як ти спалюєш сам себе!"
+   "uk": "Уявив себе паладином, га? Мені варто просто сісти й подивитися, як ти сам себе спалиш!"
   },
   "2805": {
    "en": "Baron Rivendare ",
-   "uk": "Барон Рівендер"
+   "uk": "Барон Рівендер "
   },
   "2812": {
    "en": "Pathetic vermin! I am the master of Stratholme! You stand no chance against me!",
@@ -1045,11 +1721,11 @@
   },
   "2813": {
    "en": "Baron Rivendare ",
-   "uk": "Барон Рівендер"
+   "uk": "Барон Рівендер "
   },
   "2825": {
    "en": "Soon you will share the fate of the city you betrayed and destroyed.",
-   "uk": "Невдовзі ти розділиш долю міста, яке зрадив і знищив."
+   "uk": "Скоро ти розділиш долю міста, яке зрадив і знищив."
   },
   "2826": {
    "en": "Leonid",
@@ -1057,7 +1733,7 @@
   },
   "2835": {
    "en": "It is done! In mere moments, the Undercity will be no more!",
-   "uk": "Готово! За лічені миті Підмістя не стане!"
+   "uk": "Готово! За кілька митей від Підміста нічого не лишиться!"
   },
   "2836": {
    "en": "Kel'Thuzad",
@@ -1065,7 +1741,7 @@
   },
   "2846": {
    "en": "Until then, it seems you require aid, Rivendare. Allow me.",
-   "uk": "А доти, схоже, тобі потрібна поміч, Рівендере. Дозволь мені."
+   "uk": "А поки що тобі, бачу, потрібна допомога, Рівендере. Дозволь мені."
   },
   "2847": {
    "en": "Kel'Thuzad",
@@ -1073,15 +1749,15 @@
   },
   "2857": {
    "en": "Now is our chance! Kill them both!",
-   "uk": "Ось наша нагода! Убийте їх обох!"
+   "uk": "Це наш шанс! Убийте їх обох!"
   },
   "2858": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2867": {
    "en": "They... will raise me again... in Stratholme...",
-   "uk": "Вони... піднімуть мене знову... у Стратгольмі..."
+   "uk": "Мене... знову піднімуть... у Стратгольмі..."
   },
   "2868": {
    "en": "Baron Rivendare",
@@ -1089,31 +1765,39 @@
   },
   "2881": {
    "en": "I remember this gate. The switch to open it should be somewhere nearby.",
-   "uk": "Я пам'ятаю цю браму. Важіль, щоб її відчинити, має бути десь поблизу."
+   "uk": "Я пам'ятаю цю браму. Важіль, що її відчиняє, має бути десь поруч."
   },
   "2882": {
    "en": "Leonid",
    "uk": "Леонід"
   },
+  "2904": {
+   "en": "This gate will lead us back to the skybarge when it's time to leave.",
+   "uk": "Крізь цю браму ми повернемося до небесної баржі, коли настане час."
+  },
   "2905": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
+  },
+  "2925": {
+   "en": "Some of these gates appear to open from only one side. We'll have to find a way around them.",
+   "uk": "Схоже, деякі брами відчиняються лише з одного боку. Доведеться їх обходити."
   },
   "2926": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2927": {
    "en": "Kill that nerubian before it ensnares us in its webs!",
-   "uk": "Убий того нерубіанця, доки він не обплутав нас своїм павутинням!"
+   "uk": "Убийте того нерубіанця, поки він не обплутав нас павутинням!"
   },
   "2928": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2945": {
    "en": "Here’s where we should plant the first explosive. Clear the area!",
-   "uk": "Ось тут нам слід закласти першу вибухівку. Зачистіть місцину!"
+   "uk": "Першу вибухівку закладемо тут. Зачистьмо місцину!"
   },
   "2961": {
    "en": "Kel'Thuzad",
@@ -1121,11 +1805,11 @@
   },
   "2987": {
    "en": "This is not the end for me. But it will be for you.",
-   "uk": "Для мене це не кінець. А от для тебе — так."
+   "uk": "Для мене це не кінець. А для вас — так."
   },
   "2991": {
    "en": "A necromancer who spread the plague of undeath across Lordaeron. Prince Arthas killed him, but then later resurrected him as a lich.",
-   "uk": "Некромант, що поширив чуму нежиття по всьому Лордерону. Принц Артас убив його, та згодом воскресив як ліча."
+   "uk": "Некромант, який розніс чуму невмерлих по всьому Лордерону. Принц Артас убив його, але згодом воскресив, і той став лічем."
   },
   "2992": {
    "en": "Leonid",
@@ -1133,7 +1817,7 @@
   },
   "2993": {
    "en": "The Scourge’s depravity is on full display. Would that I could smite them all with the Light.",
-   "uk": "Ницість Погані тут як на долоні. Якби ж я міг вразити їх усіх Світлом."
+   "uk": "Скара показала всю свою ницість. Якби ж я міг покарати їх усіх Світлом."
   },
   "2994": {
    "en": "Leonid",
@@ -1141,7 +1825,7 @@
   },
   "2997": {
    "en": "We are nearing the top of Naxxramas. I am certain we will soon face Kel’Thuzad himself.",
-   "uk": "Ми наближаємося до вершини Наксрамаса. Я певен, що невдовзі ми зіткнемося із самим Кел'Тузадом."
+   "uk": "Ми вже майже на вершині Наксрамаса. Певен, скоро ми зустрінемо самого Кел'Тузада."
   },
   "2998": {
    "en": "Leonid",
@@ -1153,15 +1837,63 @@
   },
   "3000": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]How quaint. But rabble such as you are none of my concern.[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Як мило. Та така потолоч, як ви, мене геть не обходить.[/\"Squint\"]"
+   "uk": "Як мило. Але до такого наброду, як ви, мені байдуже."
+  },
+  "3001": {
+   "en": "Detonator",
+   "uk": "Детонатор"
+  },
+  "3008": {
+   "en": "Baron Rivendare",
+   "uk": "Барон Рівендер"
+  },
+  "3010": {
+   "en": "Kel'Thuzad",
+   "uk": "Кел'Тузад"
+  },
+  "3011": {
+   "en": "Failed Experiments",
+   "uk": "Невдалі експерименти"
+  },
+  "3012": {
+   "en": "|cffffcc00MISSION FAILED|r\nLeonid has been slain.",
+   "uk": "|cffffcc00ЗАВДАННЯ ПРОВАЛЕНО|r\nЛеонід загинув."
+  },
+  "3013": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "3014": {
+   "en": "|cffffcc00MISSION FAILED|r\nAnya has been slain.",
+   "uk": "|cffffcc00ЗАВДАННЯ ПРОВАЛЕНО|r\nАнія загинула."
+  },
+  "3015": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "3016": {
+   "en": "|cffffcc00MISSION FAILED|r\nGarek has been slain.",
+   "uk": "|cffffcc00ЗАВДАННЯ ПРОВАЛЕНО|r\nҐарек загинув."
+  },
+  "3017": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "3020": {
+   "en": "This unit has Unholy Heal; it is healing hit points over time.",
+   "uk": "Ця одиниця під дією нечестивого зцілення; вона з часом відновлює здоров'я."
+  },
+  "3023": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
   },
   "3031": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "3032": {
    "en": "Our enemies will fall!",
-   "uk": "Наші вороги впадуть!"
+   "uk": "Наші вороги загинуть!"
   },
   "3033": {
    "en": "Ready to fight!",
@@ -1169,23 +1901,83 @@
   },
   "3034": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "3035": {
    "en": "Victory for Sylvanas!",
-   "uk": "Перемога за Сильваною!"
+   "uk": "За перемогу Сільвани!"
   },
   "3036": {
    "en": "Deathguard",
-   "uk": "Вартовий Смерті"
+   "uk": "Страж смерті"
   },
   "3037": {
    "en": "You're right, Anya... But knowing who I was... has shown me who I want to be... and what I must do...",
-   "uk": "Твоя правда, Аню... Та знання того, ким я був... показало мені, ким я хочу бути... і що я мушу зробити..."
+   "uk": "Правда твоя, Анія... Та тепер, коли я знаю, ким був... я розумію, ким хочу бути... і що мушу зробити..."
   },
   "3038": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
+  },
+  "3040": {
+   "en": "Act Three - Naxxramas",
+   "uk": "Акт 3. Наксрамас"
+  },
+  "3048": {
+   "en": "Elevator",
+   "uk": "Підйомник"
+  },
+  "3049": {
+   "en": "Upper Naxxramas",
+   "uk": "Верхній Наксрамас"
+  },
+  "3050": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "3070": {
+   "en": "Elevator",
+   "uk": "Підйомник"
+  },
+  "3073": {
+   "en": "Top of Naxxramas",
+   "uk": "Вершина Наксрамаса"
+  },
+  "3074": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "3077": {
+   "en": "Unholy Shield",
+   "uk": "Нечестивий щит"
+  },
+  "3078": {
+   "en": "This unit is under a Unholy Shield; it is invulnerable.",
+   "uk": "Ця одиниця під нечестивим щитом; вона невразлива."
+  },
+  "3081": {
+   "en": "Garek",
+   "uk": "Ґарек"
+  },
+  "3082": {
+   "en": "<primal scream>",
+   "uk": "<первісний крик>"
+  },
+  "3083": {
+   "en": "Initiate, Adept, Master",
+   "uk": "Початківець, Знавець, Майстер"
+  },
+  "3164": {
+   "en": "Holy Hammer",
+   "uk": "Священний молот"
+  },
+  "3177": {
+   "en": "Plant the Explosives (",
+   "uk": "Закладіть вибухівку (закладено"
+  },
+  "3178": {
+   "en": " of 4 Planted)",
+   "uk": " з 4)"
   }
  }
 }

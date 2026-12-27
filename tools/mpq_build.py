@@ -30,8 +30,10 @@ def _store(data):
     return struct.pack("<%dI" % (nsec + 1), *table) + b"".join(secs)
 
 
-def build(members, map_name="Map", players=1):
-    """members: list of (name, bytes); returns the bytes of a .w3x."""
+def build(members, map_name="Map", players=1, raw=()):
+    """members: list of (name, bytes); returns the bytes of a .w3x. Names in `raw` are stored uncompressed (needed for
+    maps inside a .w3n campaign: the game, like the World Editor, keeps embedded maps raw)."""
+    raw = {r.lower() for r in raw}
     names = [n for n, _ in members]
     listfile = ("\r\n".join(names) + "\r\n").encode("utf-8")
     members = list(members) + [("(listfile)", listfile)]
@@ -39,18 +41,31 @@ def build(members, map_name="Map", players=1):
     ht_size = 16
     while ht_size < n * 2:
         ht_size *= 2
-    blocks, body = [], bytearray()
+    blocks, body, member_block, seen = [], bytearray(), [], {}
     pos = 32
     for name, data in members:
+        # identical contents share one block (members are not encrypted, so no per-name key) - e.g. a voice line
+        # put both at its root path and under every _Locales\<loc>\ costs its size once
+        key = (data, name.lower() in raw)
+        if key in seen:
+            member_block.append(seen[key])
+            continue
+        seen[key] = len(blocks)
+        member_block.append(len(blocks))
         if len(data) == 0:
             blocks.append((pos, 0, 0, F_EXISTS))
+            continue
+        if name.lower() in raw:                           # uncompressed: plain bytes, no sector offset table
+            blocks.append((pos, len(data), len(data), F_EXISTS))
+            body += data
+            pos += len(data)
             continue
         st = _store(data)
         blocks.append((pos, len(st), len(data), F_EXISTS | F_COMPRESS))
         body += st
         pos += len(st)
     ht = [(0xFFFFFFFF, 0xFFFFFFFF, 0xFFFF, 0xFFFF, 0xFFFFFFFF)] * ht_size
-    for bi, (name, _) in enumerate(members):
+    for (name, _), bi in zip(members, member_block):
         idx = hash_string(name, 0) % ht_size
         while ht[idx][4] != 0xFFFFFFFF:
             idx = (idx + 1) % ht_size

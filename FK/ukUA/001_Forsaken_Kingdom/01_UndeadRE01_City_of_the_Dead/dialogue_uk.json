@@ -1,8 +1,560 @@
 {
  "map": "UndeadRE01",
  "locale": "ukUA",
- "note": "Machine UK draft for the site editor (EN->UK), game codes/tags preserved. Proofread via the in-page editor.",
+ "note": "RU-based re-translation checked against EN and the warcraft-in-ua dictionary, 2026-12-26; under review",
  "strings": {
+  "2": {
+   "en": "Act One - Undercity",
+   "uk": "Акт 1. Підмісто"
+  },
+  "3": {
+   "en": "Blizzard Entertainment",
+   "uk": "Blizzard Entertainment"
+  },
+  "5": {
+   "en": "Forsaken",
+   "uk": "Відречені"
+  },
+  "18": {
+   "en": "Tomb",
+   "uk": "Гробниця"
+  },
+  "98": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "100": {
+   "en": "Elevator",
+   "uk": "Підйомник"
+  },
+  "102": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "104": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "166": {
+   "en": "Scourge",
+   "uk": "Скара"
+  },
+  "168": {
+   "en": "Alliance",
+   "uk": "Альянс"
+  },
+  "185": {
+   "en": "Big Metal Cage",
+   "uk": "Велика металева клітка"
+  },
+  "187": {
+   "en": "Big Metal Cage",
+   "uk": "Велика металева клітка"
+  },
+  "201": {
+   "en": "Spiders",
+   "uk": "Павуки"
+  },
+  "203": {
+   "en": "Forsaken Guards",
+   "uk": "Вартові-Відречені"
+  },
+  "204": {
+   "en": "Creeps",
+   "uk": "Монстри"
+  },
+  "224": {
+   "en": "To Trade Quarter",
+   "uk": "До Торгового кварталу"
+  },
+  "225": {
+   "en": "To Sewers",
+   "uk": "До стоків"
+  },
+  "226": {
+   "en": "To Lower City",
+   "uk": "До Нижнього міста"
+  },
+  "229": {
+   "en": "Revival Altar",
+   "uk": "Вівтар воскресіння"
+  },
+  "230": {
+   "en": "Elevator",
+   "uk": "Підйомник"
+  },
+  "243": {
+   "en": "|cff00ff00Good job!|r",
+   "uk": "|cff00ff00Чудово!|r"
+  },
+  "271": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "272": {
+   "en": "Trade Quarter",
+   "uk": "Торговий квартал"
+  },
+  "276": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "277": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "278": {
+   "en": "Lower Undercity",
+   "uk": "Нижнє місто"
+  },
+  "282": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "286": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "287": {
+   "en": "Trade Quarter",
+   "uk": "Торговий квартал"
+  },
+  "288": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "289": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "290": {
+   "en": "Trade Quarter",
+   "uk": "Торговий квартал"
+  },
+  "291": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "292": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "294": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "295": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "296": {
+   "en": "Sewers",
+   "uk": "Стоки"
+  },
+  "297": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "298": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "299": {
+   "en": "Catacombs",
+   "uk": "Катакомби"
+  },
+  "300": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "456": {
+   "en": "Act One",
+   "uk": "Акт перший"
+  },
+  "457": {
+   "en": "City of the Dead",
+   "uk": "Місто мерців"
+  },
+  "485": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "486": {
+   "en": "Apothecarium",
+   "uk": "Аптекаріум"
+  },
+  "487": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "488": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "489": {
+   "en": "Trade Quarter",
+   "uk": "Торговий квартал"
+  },
+  "490": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "503": {
+   "en": "Elevator can transport party to another area.",
+   "uk": "Підйомник може перевезти загін до іншої місцевості."
+  },
+  "583": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "587": {
+   "en": "Forsaken Citizen",
+   "uk": "Мешканець-Відречений"
+  },
+  "590": {
+   "en": "Cart",
+   "uk": "Візок"
+  },
+  "599": {
+   "en": "Burning Trap Emitter",
+   "uk": "Вогняна пастка"
+  },
+  "604": {
+   "en": "Burns nearby enemy units for <APeI,DataA1> points of damage per second.",
+   "uk": "Обпікає ближні ворожі війська, завдаючи <APeI,DataA1> шкоди за секунду."
+  },
+  "626": {
+   "en": "Package for Fiona",
+   "uk": "Пакунок для Фіони"
+  },
+  "627": {
+   "en": "Purchase Package",
+   "uk": "Купити пакунок"
+  },
+  "628": {
+   "en": "Smells of Embalming fluid ingredients. |n|n|cffffcc00Quest Item.|r",
+   "uk": "Пахне реагентами для бальзамувальної рідини. |n|n|cffffcc00Предмет завдання.|r"
+  },
+  "629": {
+   "en": "Package from Putters to Fiona.",
+   "uk": "Пакунок від Гнилія для Фіони."
+  },
+  "647": {
+   "en": "Fiona",
+   "uk": "Фіона"
+  },
+  "648": {
+   "en": "Trader",
+   "uk": "Торговка"
+  },
+  "651": {
+   "en": "Trader",
+   "uk": "Торговець"
+  },
+  "652": {
+   "en": "Dirk",
+   "uk": "Дірк"
+  },
+  "654": {
+   "en": "Trader",
+   "uk": "Торговець"
+  },
+  "657": {
+   "en": "Trader",
+   "uk": "Торговець"
+  },
+  "891": {
+   "en": "MAIN QUEST",
+   "uk": "ГОЛОВНЕ ЗАВДАННЯ"
+  },
+  "892": {
+   "en": "OPTIONAL QUEST",
+   "uk": "ДОДАТКОВЕ ЗАВДАННЯ"
+  },
+  "893": {
+   "en": " (Completed)",
+   "uk": " (Завершено)"
+  },
+  "894": {
+   "en": " (Failed)",
+   "uk": " (Провалено)"
+  },
+  "895": {
+   "en": " UPDATE",
+   "uk": " ОНОВЛЕНО"
+  },
+  "896": {
+   "en": " COMPLETED",
+   "uk": " ВИКОНАНО"
+  },
+  "897": {
+   "en": " FAILED",
+   "uk": " ПРОВАЛЕНО"
+  },
+  "1346": {
+   "en": "Forsaken Rogue",
+   "uk": "Пройдисвіт-Відречений"
+  },
+  "1347": {
+   "en": "Hire Rogue",
+   "uk": "Найняти пройдисвіта"
+  },
+  "1349": {
+   "en": "Light melee unit, has Critical Strike Ability. |n|n|cffffcc00Attacks land units.|r",
+   "uk": "Спритна одиниця ближнього бою зі здібністю завдавати критичних ударів. |n|n|cffffcc00Атакує наземні війська.|r"
+  },
+  "1357": {
+   "en": "Quest Objectives:",
+   "uk": "Цілі завдання:"
+  },
+  "1371": {
+   "en": "|cff32cd32HINT|r - You can now recruit Forsaken units in the Rogue Quarter.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Тепер у Кварталі пройдисвітів можна наймати бійців-Відречених."
+  },
+  "1412": {
+   "en": "|cff32cd32HINT|r - Use the Apothecarium elevator to reach the Trade Quarter.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - До Торгового кварталу можна дістатися підйомником з Аптекаріуму."
+  },
+  "1463": {
+   "en": "Anya",
+   "uk": "Анія"
+  },
+  "1465": {
+   "en": "Garek",
+   "uk": "Ґарек"
+  },
+  "1576": {
+   "en": "Enemies left to slay:",
+   "uk": "Лишилося вбити ворогів:"
+  },
+  "1689": {
+   "en": "Summon Maggot",
+   "uk": "Викликати опариша"
+  },
+  "1690": {
+   "en": "Maggots spawn from fresh corpses. |n|n|cffffcc00Attacks land units.|r",
+   "uk": "Опариші вилазять зі свіжих трупів. |n|n|cffffcc00Атакує наземні війська.|r"
+  },
+  "1695": {
+   "en": "Choose Game Mode:",
+   "uk": "Виберіть режим гри:"
+  },
+  "1696": {
+   "en": "Demo",
+   "uk": "Демоверсія"
+  },
+  "1697": {
+   "en": "Normal",
+   "uk": "Звичайний"
+  },
+  "1708": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "1762": {
+   "en": "Varimathras",
+   "uk": "Варіматрас"
+  },
+  "1790": {
+   "en": "Corpse Maggot",
+   "uk": "Трупний опариш"
+  },
+  "1851": {
+   "en": "Brother Damien",
+   "uk": "Брат Даміан"
+  },
+  "1873": {
+   "en": "Fiona",
+   "uk": "Фіона"
+  },
+  "1876": {
+   "en": "Dirk",
+   "uk": "Дірк"
+  },
+  "1888": {
+   "en": "Bernd",
+   "uk": "Бернд"
+  },
+  "1906": {
+   "en": "Iron Coffin",
+   "uk": "Залізна труна"
+  },
+  "1950": {
+   "en": "Flesh Sack",
+   "uk": "Мішок плоті"
+  },
+  "1953": {
+   "en": "Iron Coffin",
+   "uk": "Залізна труна"
+  },
+  "1955": {
+   "en": "Abberation",
+   "uk": "Аберація"
+  },
+  "1956": {
+   "en": "Summon Abberation",
+   "uk": "Викликати аберацію"
+  },
+  "1957": {
+   "en": "Medium melee unit that can poison opponents. |n|n|cffffcc00Attacks land units.|r",
+   "uk": "Середня одиниця ближнього бою, що може отруювати супротивників. |n|n|cffffcc00Атакує наземні війська.|r"
+  },
+  "1962": {
+   "en": "Lana",
+   "uk": "Лана"
+  },
+  "1966": {
+   "en": "Glix Xizzix",
+   "uk": "Ґлікс Ксіззікс"
+  },
+  "1967": {
+   "en": "Flesh Blob",
+   "uk": "Згусток плоті"
+  },
+  "1975": {
+   "en": "Apothecary Keever",
+   "uk": "Аптекар Ківер"
+  },
+  "1977": {
+   "en": "Glix Xizzix",
+   "uk": "Ґлікс Ксіззікс"
+  },
+  "1987": {
+   "en": "Lexington Mortaim",
+   "uk": "Лексінґтон Мортейм"
+  },
+  "1988": {
+   "en": "Lexington Mortaim",
+   "uk": "Лексінґтон Мортейм"
+  },
+  "1993": {
+   "en": "Cursed Tomb Event",
+   "uk": "Прокляті гробниці"
+  },
+  "1994": {
+   "en": "Cursed Tombs Left:",
+   "uk": "Лишилося проклятих гробниць:"
+  },
+  "1995": {
+   "en": "|cffff0000Cursed Tomb Event Started|r\nSurvive the enemy onslaught!",
+   "uk": "|cffff0000Прокляті гробниці пробудилися|r\nВитримайте натиск ворогів!"
+  },
+  "1996": {
+   "en": "|cff00ff00Cursed Tomb Event Completed|r\nClaim your reward.",
+   "uk": "|cff00ff00Прокляті гробниці подолано|r\nЗаберіть свою винагороду."
+  },
+  "1997": {
+   "en": "|cffffff00Cursed Tomb Event Reset|r\nTry again if you dare!",
+   "uk": "|cffffff00Прокляті гробниці знову чекають|r\nСпробуйте ще раз, якщо стане сміливості!"
+  },
+  "1998": {
+   "en": "|cffff0000Cursed Tomb Event Started|r\nSurvive the enemy onslaught!",
+   "uk": "|cffff0000Прокляті гробниці пробудилися|r\nВитримайте натиск ворогів!"
+  },
+  "2002": {
+   "en": "Player 2",
+   "uk": "Гравець 2"
+  },
+  "2005": {
+   "en": "The kingdom of Lordaeron has fallen, brought low by its own Prince Arthas Menethil. But the Lich King’s grasp on the Scourge has weakened and a growing number of the undead led by Sylvanas Windrunner have broken free of their former master’s control. Calling themselves “the Forsaken,” they now seek to carve out their own place in a world that despises them.\n \nMonths after his fatal pursuit of vengeance, Garek Bandarion finds himself in the most unexpected of circumstances…",
+   "uk": "Королівство Лордерон упало від руки власного принца — Артаса Менетіла. Але хватка Короля-Ліча над Скарою ослабла, і дедалі більше невмерлих на чолі з Сільваною Вітрогін виривається з-під влади колишнього господаря. Вони назвалися Відреченими і тепер прагнуть здобути власне місце у світі, який їх зневажає.\n \nМинули місяці після фатальної гонитви за помстою, і Ґарек Бандаріон опиняється там, де найменше сподівався..."
+  },
+  "2018": {
+   "en": "Putress",
+   "uk": "Гнилій"
+  },
+  "2084": {
+   "en": "Sylvanas Windrunner",
+   "uk": "Сільвана Вітрогін"
+  },
+  "2161": {
+   "en": "Lord Francis",
+   "uk": "Лорд Френсіс"
+  },
+  "2166": {
+   "en": "Captain Fransis",
+   "uk": "Капітан Френсіс"
+  },
+  "2167": {
+   "en": "They are all monsters who deserve to be slain. And now we have a way into their foul lair.",
+   "uk": "Усі вони — потвори, яких треба винищити. І тепер ми знаємо шлях до їхнього мерзенного лігва."
+  },
+  "2243": {
+   "en": "Spider Web Gate",
+   "uk": "Павутинна брама"
+  },
+  "2244": {
+   "en": "Spider Web Gate",
+   "uk": "Павутинна брама"
+  },
+  "2245": {
+   "en": "Spider Web Gate",
+   "uk": "Павутинна брама"
+  },
+  "2246": {
+   "en": "Spider Web Gate",
+   "uk": "Павутинна брама"
+  },
+  "2247": {
+   "en": "Web Cocoon",
+   "uk": "Кокон із павутиння"
+  },
+  "2268": {
+   "en": "Learn Spiderlings Swarm",
+   "uk": "Вивчити навалу павученят"
+  },
+  "2270": {
+   "en": "Creates a swarm of angry spiderlings that bite and tear at nearby enemy units. As they chew the enemy flesh, they convert it into a substance that restores hit points to the Crypt Lord when they return. Pierces spell immunity. |nLasts <ASqS,HeroDur1> seconds.",
+   "uk": "Створює навалу лютих павученят, що кусають і роздирають ближні ворожі війська. Пережовуючи ворожу плоть, вони перетворюють її на субстанцію, яка відновлює здоров'я Володаря склепу, коли вони повертаються. Пробиває магічний імунітет. |nТриває <ASqS,HeroDur1> секунд."
+  },
+  "2274": {
+   "en": "Spiderling",
+   "uk": "Павученя"
+  },
+  "2277": {
+   "en": "Creates a swarm of angry spiderlings that bite and tear at nearby enemy units. As they chew the enemy flesh, they convert it into a substance that restores hit points to the Crypt Lord when they return. Pierces spell immunity. |nLasts <ASqS,HeroDur1> seconds.",
+   "uk": "Створює навалу лютих павученят, що кусають і роздирають ближні ворожі війська. Пережовуючи ворожу плоть, вони перетворюють її на субстанцію, яка відновлює здоров'я Володаря склепу, коли вони повертаються. Пробиває магічний імунітет. |nТриває <ASqS,HeroDur1> секунд."
+  },
+  "2288": {
+   "en": "Dummy",
+   "uk": "Манекен"
+  },
+  "2291": {
+   "en": "Cocoon",
+   "uk": "Кокон"
+  },
+  "2292": {
+   "en": "Spawn Cocoon",
+   "uk": "Створити кокон"
+  },
+  "2293": {
+   "en": "Someone is trapped here.",
+   "uk": "Тут хтось у пастці."
+  },
+  "2298": {
+   "en": "Cocoon",
+   "uk": "Кокон"
+  },
+  "2300": {
+   "en": "Cocoon",
+   "uk": "Кокон"
+  },
+  "2311": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
+  "2312": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "2313": {
+   "en": "Send Party to:",
+   "uk": "Відправити загін:"
+  },
+  "2315": {
+   "en": "Stay here",
+   "uk": "Лишитися тут"
+  },
   "2425": {
    "en": " of ",
    "uk": " з "
@@ -19,13 +571,137 @@
    "en": " collected)",
    "uk": " зібрано)"
   },
+  "2429": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "2430": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "2431": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "2432": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "2433": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "2434": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "2435": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "2436": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "2540": {
+   "en": "Varimathras",
+   "uk": "Варіматрас"
+  },
+  "2555": {
+   "en": "Footman",
+   "uk": "Піхотинець"
+  },
+  "2564": {
+   "en": "|cff32cd32HINT|r - Follow the Industrious Ghoul to see what he is up to.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Простежте за працьовитим вурдалаком і з'ясуйте, що він затіяв."
+  },
+  "2565": {
+   "en": "|cff32cd32HINT|r - Gather nearby lumber to help the Industrious Ghoul finish his construction project.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Зберіть деревину поблизу, щоб допомогти працьовитому вурдалакові завершити будівництво."
+  },
+  "2566": {
+   "en": "|cff32cd32HINT|r - Return to the Industrious Ghoul's camp.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Поверніться до табору працьовитого вурдалака."
+  },
+  "2569": {
+   "en": "Lumber left to collect:",
+   "uk": "Лишилося зібрати деревини:"
+  },
+  "2572": {
+   "en": "Ooze",
+   "uk": "Слизняк"
+  },
+  "2574": {
+   "en": "Floating Panel",
+   "uk": "Плавуча панель"
+  },
+  "2575": {
+   "en": "Floating Panel",
+   "uk": "Плавуча панель"
+  },
+  "2577": {
+   "en": "Floating Panel",
+   "uk": "Плавуча панель"
+  },
+  "2578": {
+   "en": "Floating Panel",
+   "uk": "Плавуча панель"
+  },
+  "2580": {
+   "en": "Floating Plank",
+   "uk": "Плавуча дошка"
+  },
+  "2581": {
+   "en": "Floating Plank",
+   "uk": "Плавуча дошка"
+  },
+  "2583": {
+   "en": "Floating Plank",
+   "uk": "Плавуча дошка"
+  },
+  "2584": {
+   "en": "Floating Plank",
+   "uk": "Плавуча дошка"
+  },
+  "2588": {
+   "en": "Vermin",
+   "uk": "Шкідники"
+  },
+  "2589": {
+   "en": "Summon Rat",
+   "uk": "Викликати щура"
+  },
+  "2590": {
+   "en": "Sewer vermin. |n|n|cffffcc00Attacks land units.|r",
+   "uk": "Шкідник зі стоків. |n|n|cffffcc00Атакує наземні війська.|r"
+  },
+  "2591": {
+   "en": "Rat",
+   "uk": "Щур"
+  },
+  "2600": {
+   "en": "Kaelystia Hatebringer",
+   "uk": "Келістія Ненависниця"
+  },
+  "2614": {
+   "en": "|cffaeaeaeYou no take candle!",
+   "uk": "|cffaeaeaeТи не брати свічка!"
+  },
+  "2744": {
+   "en": "Player 24",
+   "uk": "Гравець 24"
+  },
+  "2753": {
+   "en": "|cff32cd32HINT|r - This door requires two Valve Wheels.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Щоб відчинити ці двері, потрібні два вентилі."
+  },
   "2779": {
    "en": "And to answer your earlier question, my name is Anya. Now follow me. You have much to learn.",
-   "uk": "І, відповідаючи на твоє попереднє питання, мене звати Аня. А тепер іди за мною. Тобі ще багато чого треба навчитися."
+   "uk": "А щодо твого запитання: мене звати Анія. Тепер іди за мною. Тобі ще багато чого треба навчитися."
   },
   "2780": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2788": {
    "en": "What happened to me? Am I... dead?",
@@ -33,15 +709,15 @@
   },
   "2789": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2791": {
    "en": "Undead. We Forsaken are former thralls of the Lich King, newly freed by Lady Sylvanas Windrunner.",
-   "uk": "Нежить. Ми, Відрекнуті, — колишні раби Короля-ліча, щойно звільнені Леді Сильваною Віндранер."
+   "uk": "Невмерлий. Ми — Відречені. Колишні раби Короля-Ліча, яких звільнила леді Сільвана Вітрогін."
   },
   "2792": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2815": {
    "en": "Whoever you were in life, you’re now one of us.",
@@ -49,291 +725,291 @@
   },
   "2816": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2831": {
    "en": "Good. Now let’s gauge your combat skills by training with the guards.",
-   "uk": "Добре. А тепер оцінімо твої бойові навички, потренувавшись із вартою."
+   "uk": "Добре. А тепер перевірмо, який ти в бою. Потренуємося з вартою."
   },
   "2832": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2834": {
    "en": "See that fire? It would be wise to let it do the fighting for us.",
-   "uk": "Бачиш той вогонь? Було б мудро дати йому воювати замість нас."
+   "uk": "Бачиш вогонь? Хай він повоює замість нас."
   },
   "2835": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2840": {
    "en": "Well done. It seems you’ve retained more than just your name.",
-   "uk": "Молодець. Схоже, ти зберіг не лише своє ім'я."
+   "uk": "Молодець. Схоже, ти зберіг не лише ім'я."
   },
   "2841": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2848": {
    "en": "Come, we have more tasks to attend in the Trade Quarter.",
-   "uk": "Ходімо, у Торговому кварталі на нас чекає ще кілька справ."
+   "uk": "Ходімо, у Торговому кварталі на нас чекають інші справи."
   },
   "2849": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2857": {
    "en": "My memories... will they ever return?",
-   "uk": "Мої спогади... вони колись повернуться?"
+   "uk": "Мої спогади... Вони колись повернуться?"
   },
   "2858": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2866": {
    "en": "Perhaps, perhaps not. Each Forsaken experiences their awakening differently.",
-   "uk": "Можливо, так, а можливо, й ні. Кожен із Відрекнутих переживає своє пробудження по-своєму."
+   "uk": "Може, так, а може, й ні. Кожен Відречений пробуджується по-своєму."
   },
   "2867": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2875": {
    "en": "Either way, your former life is gone. Remake yourself in undeath.",
-   "uk": "Так чи інак, твоє колишнє життя минуло. Створи себе наново в нежитті."
+   "uk": "Хай там як, колишнього життя вже не повернеш. Тепер ти невмерлий — створи себе наново."
   },
   "2876": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2884": {
    "en": "Fiona often has valuable supplies in stock. Here’s some coin for you to spend.",
-   "uk": "У Фіони часто бувають цінні припаси. Ось тобі трохи монет, щоб було за що купувати."
+   "uk": "У Фіони завжди можна купити щось корисне. Ось тобі трохи монет."
   },
   "2885": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2899": {
    "en": "Once you’re done, come with me. There’s someone you should meet.",
-   "uk": "Коли закінчиш, ходімо зі мною. Є дехто, з ким тобі слід познайомитися."
+   "uk": "Коли закінчиш, ходімо зі мною. Хочу тебе де з ким познайомити."
   },
   "2900": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2909": {
    "en": "Let’s see what you’ve got, newcomer.",
-   "uk": "Ану подивимось, на що ти здатний, новачку."
+   "uk": "Ану покажи, на що ти здатен, новачку."
   },
   "2910": {
    "en": "Forsaken Guard",
-   "uk": "Відрекнута варта"
+   "uk": "Вартовий-Відречений"
   },
   "2919": {
    "en": "Try not to fall too quickly.",
-   "uk": "Спробуй не впасти надто швидко."
+   "uk": "Постарайся не впасти надто швидко."
   },
   "2920": {
    "en": "Forsaken Guard",
-   "uk": "Відрекнута варта"
+   "uk": "Вартовий-Відречений"
   },
   "2923": {
    "en": "Another recruit, Anya? This one better last longer.",
-   "uk": "Ще один рекрут, Аню? Хай цей протримається довше."
+   "uk": "Ще один новобранець, Анія? Сподіваюся, цей протримається довше."
   },
   "2924": {
    "en": "Forsaken Guard",
-   "uk": "Відрекнута варта"
+   "uk": "Вартовий-Відречений"
   },
   "2927": {
    "en": "I’ve been itching for a fight!",
-   "uk": "Мені аж свербіло побитися!"
+   "uk": "Давно кортіло побитися!"
   },
   "2928": {
    "en": "Forsaken Guard",
-   "uk": "Відрекнута варта"
+   "uk": "Вартовий-Відречений"
   },
   "2929": {
    "en": "Finally, something other than a ghoul!",
-   "uk": "Нарешті, хоч щось, окрім гуля!"
+   "uk": "Нарешті хтось, окрім вурдалаків!"
   },
   "2930": {
    "en": "Forsaken Guard",
-   "uk": "Відрекнута варта"
+   "uk": "Вартовий-Відречений"
   },
   "2943": {
    "en": "Rise and shine, rookie!",
-   "uk": "Прокидайся й берися до діла, новобранцю!"
+   "uk": "Прокидайся, новачку!"
   },
   "2944": {
    "en": "Forsaken Guard",
-   "uk": "Відрекнута варта"
+   "uk": "Вартовий-Відречений"
   },
   "2958": {
    "en": "More undead awaken amidst the ruins. Bring these new Forsaken to the safety of the Undercity.",
-   "uk": "Серед руїн пробуджується ще більше нежиті. Приведи цих нових Відрекнутих у безпеку Підмістя."
+   "uk": "У руїнах пробуджується дедалі більше невмерлих. Приведіть цих нових Відречених до Підміста, у безпеку."
   },
   "2959": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "2961": {
    "en": "Seems lively down here. I suppose Sylvanas put everyone to work.",
-   "uk": "Тут, унизу, доволі жваво. Схоже, Сильвана дала роботу всім."
+   "uk": "А тут жваво. Схоже, Сільвана кожному знайшла роботу."
   },
   "2962": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "2969": {
    "en": "We must all do our part if we’re to make this city truly ours.",
-   "uk": "Ми всі мусимо робити свою частку, якщо хочемо, щоб це місто справді стало нашим."
+   "uk": "Щоб це місто справді стало нашим, кожен має докласти зусиль."
   },
   "2970": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "2981": {
    "en": "Well done. The Undercity teems with new Forsaken.",
-   "uk": "Молодець. Підмістя аж роїться новими Відрекнутими."
+   "uk": "Чудово. Підмісто аж кишить новими Відреченими."
   },
   "2982": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "2984": {
    "en": "Grand Apothecary Putress was asking for you. I believe word of your skills is spreading fast.",
-   "uk": "Тебе питав Великий аптекар Путрес. Гадаю, слава про твої вміння ширшає швидко."
+   "uk": "Про тебе питав верховний аптекар Гнилій. Схоже, чутки про твої здібності ширяться швидко."
   },
   "2985": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "2993": {
    "en": "I take it you are not fond of Putress.",
-   "uk": "Як я розумію, ти не надто прихильна до Путреса."
+   "uk": "Бачу, ти не в захваті від Гнилія."
   },
   "2994": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3002": {
    "en": "His genius is undeniable. It’s his demeanor that leaves much to be desired.",
-   "uk": "Його геній незаперечний. От його манери лишають бажати кращого."
+   "uk": "Він геній, цього не заперечиш. А от манери в нього кепські."
   },
   "3003": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3011": {
    "en": "Still, he has earned the Dark Lady’s trust, and so I do my best to tolerate him.",
-   "uk": "І все ж він здобув довіру Темної Пані, тож я роблю все можливе, щоб його терпіти."
+   "uk": "Та все ж він заслужив довіру Темної Пані, тож я намагаюся його терпіти."
   },
   "3012": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3014": {
    "en": "Ah, the reagents I requested. I trust they were not too troublesome to procure.",
-   "uk": "А, реагенти, які я просив. Сподіваюся, їх було не надто клопітно роздобути."
+   "uk": "О, реагенти, які я просив. Сподіваюся, роздобути їх було нескладно."
   },
   "3015": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "3020": {
    "en": "By the way, the mason you rescued earlier requires your assistance. You’ll find him near the canal.",
-   "uk": "До речі, муляру, якого ти раніше врятував, потрібна твоя поміч. Знайдеш його біля каналу."
+   "uk": "До речі, мулярові, якого ти врятував, потрібна твоя допомога. Він десь біля каналу."
   },
   "3021": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "3029": {
    "en": "Plaguing the city’s water supply seems like an extreme measure.",
-   "uk": "Отруювати міський водогін — це, здається, надто крайній захід."
+   "uk": "Труїти чумою міську воду — хіба це не занадто?"
   },
   "3030": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3038": {
    "en": "Only the Forsaken call the Undercity home. Making it inhospitable is the perfect defense against the living.",
-   "uk": "Лише Відрекнуті звуть Підмістя домівкою. Зробити його непридатним для життя — ідеальний захист від живих."
+   "uk": "Підмісто — дім лише для Відречених. Якщо тут буде небезпечно, живі сюди не потикатимуться."
   },
   "3039": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3047": {
    "en": "Do the living hate us that much? We share a common enemy in the Scourge.",
-   "uk": "Невже живі так сильно нас ненавидять? У нас же спільний ворог в особі Погані."
+   "uk": "Невже живі аж так нас ненавидять? Адже Скара — наш спільний ворог."
   },
   "3048": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3056": {
    "en": "As far as the living are concerned, the Forsaken and the Scourge are one and the same.",
-   "uk": "Як на живих, Відрекнуті й Погань — одне й те саме."
+   "uk": "Для живих що Відречені, що Скара — усе одно."
   },
   "3057": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3059": {
    "en": "Edric’s eye is a powerful magical trinket. One that he keeps misplacing.",
-   "uk": "Око Едріка — потужна магічна дрібничка. Яку він раз у раз десь губить."
+   "uk": "Око Едріка — могутній артефакт, який він вічно губить."
   },
   "3060": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3065": {
    "en": "We can return it to him and wait for him to lose it again, or we can equip it ourselves. Your choice.",
-   "uk": "Ми можемо повернути його йому й чекати, доки він знову його загубить, або ж узяти його собі. Твій вибір."
+   "uk": "Можемо повернути йому око й чекати, доки він знову його загубить. Або залишити собі. Вирішуй."
   },
   "3066": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3083": {
    "en": "There’s something familiar about these canals. Like I’ve been here before...",
-   "uk": "У цих каналах є щось знайоме. Ніби я вже тут бував..."
+   "uk": "Ці канали мені чомусь знайомі. Ніби я вже тут бував..."
   },
   "3084": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3092": {
    "en": "Perhaps you were a sanitation worker in life.",
-   "uk": "Можливо, за життя ти був працівником водоканалу."
+   "uk": "Може, за життя ти чистив стоки?"
   },
   "3093": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3097": {
    "en": "It does feel like I had a reason to be down here... something important...",
-   "uk": "І справді таке відчуття, ніби я мав причину бути тут, унизу... щось важливе..."
+   "uk": "Таке відчуття, що я опинився тут не просто так... Щось важливе..."
   },
   "3098": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3111": {
    "en": "Excellent work. The canals flow with plague, and the living will risk much in an attempted invasion.",
-   "uk": "Чудова робота. Канали течуть чумою, і живі багато чим ризикуватимуть, якщо спробують вторгнення."
+   "uk": "Чудова робота. У каналах тепер чума, і живі добре подумають, перш ніж сюди лізти."
   },
   "3112": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "3124": {
    "en": "Did you find my eye? Oh, thank the Dark Lady! I’d never find my way out of here without it!",
-   "uk": "Ти знайшов моє око? О, дякувати Темній Пані! Я б нізащо звідси не вибрався без нього!"
+   "uk": "Ти знайшов моє око? О, хвала Темній Пані! Без нього я б ізвідси нізащо не вибрався!"
   },
   "3125": {
    "en": "Edric",
@@ -341,7 +1017,7 @@
   },
   "3141": {
    "en": "My eye... how will I ever get out of here if I can’t see?",
-   "uk": "Моє око... як же я звідси виберуся, якщо нічого не бачу?"
+   "uk": "Моє око... Як же я звідси виберуся, якщо нічого не бачу?"
   },
   "3142": {
    "en": "Edric",
@@ -349,7 +1025,7 @@
   },
   "3150": {
    "en": "Hmm. These parts will suffice. At least you didn’t damage them. Much.",
-   "uk": "Гм. Ці частини згодяться. Принаймні ти їх не пошкодив. Майже."
+   "uk": "Гм. Ці частини підійдуть. Принаймні ви їх не пошкодили. Майже."
   },
   "3151": {
    "en": "Keever",
@@ -361,11 +1037,11 @@
   },
   "3160": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3168": {
    "en": "Shipments from the quarry are already coming in! I can’t thank you two enough. Please, accept this as a token of gratitude.",
-   "uk": "Поставки з каменоломні вже надходять! Не знаю, як вам обом і дякувати. Прошу, прийми це на знак вдячності."
+   "uk": "З каменоломні вже везуть камінь! Не знаю, як вам обом і дякувати. Ось, прийміть на знак вдячності."
   },
   "3169": {
    "en": "Bernd",
@@ -373,7 +1049,7 @@
   },
   "3177": {
    "en": "I hate to ask something of you again so soon, but one of my excavation crews hasn’t returned. Would you mind tracking them down?",
-   "uk": "Не хочеться знову так скоро тебе про щось просити, та одна з моїх розкопувальних бригад не повернулася. Не міг би ти їх розшукати?"
+   "uk": "Незручно знову вас просити, але одна з моїх бригад не повернулася з розкопок. Чи не могли б ви її розшукати?"
   },
   "3178": {
    "en": "Bernd",
@@ -381,59 +1057,59 @@
   },
   "3192": {
    "en": "Sure. Mark the excavation site on our map and we’ll check it out.",
-   "uk": "Звісно. Познач місце розкопок на нашій мапі, і ми його оглянемо."
+   "uk": "Авжеж. Познач місце розкопок на нашій мапі, і ми перевіримо."
   },
   "3193": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3201": {
    "en": "Anya, look! What is this--",
-   "uk": "Аню, глянь! Що це за--"
+   "uk": "Анія, дивись! Що це за—"
   },
   "3202": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3206": {
    "en": "Slaughter these traitorous Forsaken!",
-   "uk": "Перебийте цих зрадників-Відрекнутих!"
+   "uk": "Убити цих зрадників-Відречених!"
   },
   "3207": {
    "en": "Scourge Fanatic",
-   "uk": "Фанатик Погані"
+   "uk": "Фанатик Скари"
   },
   "3212": {
    "en": "The Scourge!",
-   "uk": "Погань!"
+   "uk": "Скара!"
   },
   "3213": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3215": {
    "en": "Let blood drown the weak!",
-   "uk": "Нехай кров поглине слабких!"
+   "uk": "Слабкі захлинуться кров'ю!"
   },
   "3216": {
    "en": "Scourge Fanatic",
-   "uk": "Фанатик Погані"
+   "uk": "Фанатик Скари"
   },
   "3229": {
    "en": "It’s... it’s happening again...",
-   "uk": "Це... це знову відбувається..."
+   "uk": "Зі мною... знову це коїться..."
   },
   "3230": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3238": {
    "en": "Garek, what are you talking about?",
-   "uk": "Гареку, про що ти говориш?"
+   "uk": "Ґареку, про що ти?"
   },
   "3239": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3247": {
    "en": "Die!",
@@ -445,7 +1121,7 @@
   },
   "3258": {
    "en": "Recruit the forces you require from the mercenary camp. Once you have what you need, strike hard and fast.",
-   "uk": "Набери потрібні сили в таборі найманців. Щойно матимеш усе необхідне, бий сильно й швидко."
+   "uk": "Найміть бійців у таборі найманців. Як будете готові — бийте швидко й без жалю."
   },
   "3259": {
    "en": "Varimathras",
@@ -453,35 +1129,43 @@
   },
   "3275": {
    "en": "Garek. This is not the time to ponder your lost memories. Focus on the here and now.",
-   "uk": "Гареку. Зараз не час розмірковувати про втрачені спогади. Зосередься на тому, що тут і зараз."
+   "uk": "Ґареку, зараз не час думати про втрачені спогади. Зосередься на тому, що є тут і зараз."
   },
   "3276": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
+  },
+  "3278": {
+   "en": "Intruders! They must not interfere with the master’s plans!",
+   "uk": "Чужинці! Вони не повинні завадити планам володаря!"
+  },
+  "3279": {
+   "en": "Scourge Fanatic",
+   "uk": "Фанатик Скари"
   },
   "3281": {
    "en": "They’re raising the dead interred here to bolster their ranks.",
-   "uk": "Вони піднімають поховану тут нежить, щоб поповнити свої лави."
+   "uk": "Вони піднімають похованих тут мерців, щоб поповнити свої лави."
   },
   "3282": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3287": {
    "en": "Can’t the Forsaken do the same?",
-   "uk": "А хіба Відрекнуті не можуть робити так само?"
+   "uk": "А Відречені так не можуть?"
   },
   "3288": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3299": {
    "en": "No. Only the Scourge possess the means to do that. We must rely on their control lapsing in order to recruit more to our side.",
-   "uk": "Ні. Лише Погань має для цього засоби. Ми мусимо покладатися на те, що їхній контроль ослабне, щоб залучити більше на наш бік."
+   "uk": "Ні. На це здатна лише Скара. А ми можемо тільки чекати, доки хтось вирветься з-під її влади, і приймати його до себе."
   },
   "3300": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3308": {
    "en": "We’re trapped! It’s an ambush!",
@@ -489,67 +1173,67 @@
   },
   "3309": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3317": {
    "en": "Something is maintaining that barrier. Survive until it shows itself!",
-   "uk": "Щось підтримує той бар'єр. Виживіть, доки воно не покажеться!"
+   "uk": "Щось живить цей бар'єр. Тримайся, доки воно не з'явиться!"
   },
   "3318": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3320": {
    "en": "The way is clear! Let’s move!",
-   "uk": "Шлях вільний! Рушаймо!"
+   "uk": "Шлях вільний! Вперед!"
   },
   "3321": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3326": {
    "en": "This guardsman’s shield is pristine. He must have taken great pride in defending the city.",
-   "uk": "Щит цього вартового бездоганний. Він, певно, дуже пишався тим, що боронив місто."
+   "uk": "Щит цього вартового як новий. Певно, він дуже пишався тим, що захищає місто."
   },
   "3327": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3332": {
    "en": "Then it would be a shame to let his shield go to rust. Use it to protect the Forsaken.",
-   "uk": "Тоді було б шкода дати його щиту вкритися іржею. Скористайся ним, щоб захищати Відрекнутих."
+   "uk": "Тоді шкода лишати його іржавіти. Тепер він захищатиме Відречених."
   },
   "3333": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3343": {
    "en": "That should be all of them. Let’s inform Varimathras that the catacombs are secure.",
-   "uk": "Схоже, це всі. Повідомимо Варіматраса, що катакомби в безпеці."
+   "uk": "Здається, це всі. Треба повідомити Варіматраса, що в катакомбах чисто."
   },
   "3344": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3346": {
    "en": "To think such a large force could get this close to the Undercity...",
-   "uk": "Подумати тільки, що таке велике військо змогло підібратися так близько до Підмістя..."
+   "uk": "Аж моторошно, що така сила підібралася так близько до Підміста..."
   },
   "3347": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3352": {
    "en": "Many among both the living and dead want to exterminate the Forsaken. We must remain ever vigilant.",
-   "uk": "Багато хто й серед живих, і серед мертвих прагне винищити Відрекнутих. Ми мусимо завжди бути пильними."
+   "uk": "Винищити Відречених хочуть і живі, і мертві. Ми мусимо завжди бути напоготові."
   },
   "3353": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3356": {
    "en": "The Scourge had best think twice before trying that again. Take your reward.",
-   "uk": "Нехай Погань добре подумає, перш ніж спробувати таке знову. Візьми свою винагороду."
+   "uk": "Хай Скара двічі подумає, перш ніж знову сюди сунутися. Ось ваша винагорода."
   },
   "3357": {
    "en": "Varimathras",
@@ -557,7 +1241,7 @@
   },
   "3362": {
    "en": "These workers were not the only ones to go missing. Another group has yet to return from the ventilation corridors.",
-   "uk": "Ці робітники зникли не єдині. Ще один гурт і досі не повернувся з вентиляційних коридорів."
+   "uk": "Зникли не лише ці робітники. Ще одна група досі не повернулася з вентиляційних коридорів."
   },
   "3363": {
    "en": "Varimathras",
@@ -565,7 +1249,7 @@
   },
   "3368": {
    "en": "I want you to follow their trail. Begin in the Trade Quarter, where they were last seen.",
-   "uk": "Я хочу, щоб ти пішов їхнім слідом. Почни з Торгового кварталу, де їх бачили востаннє."
+   "uk": "Знайдіть їх. Почніть із Торгового кварталу — там їх бачили востаннє."
   },
   "3369": {
    "en": "Varimathras",
@@ -573,15 +1257,15 @@
   },
   "3383": {
    "en": "That ghoul looks like one that Keever would want to study.",
-   "uk": "Цей гуль схожий на такого, якого Ківер захотів би вивчити."
+   "uk": "Здається, саме такого вурдалака й хотів вивчити Ківер."
   },
   "3384": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3386": {
    "en": "Each ghoul showed signs of intelligence? Interesting. Keever can make use of this.",
-   "uk": "Кожен гуль виявляв ознаки розуму? Цікаво. Ківер зможе цим скористатися."
+   "uk": "Кожен із вурдалаків виявив ознаки розуму? Цікаво. Ківерові це стане в пригоді."
   },
   "3387": {
    "en": "Keever",
@@ -589,103 +1273,103 @@
   },
   "3390": {
    "en": "Me scary!",
-   "uk": "Моя страшна!"
+   "uk": "Моя страшний!"
   },
   "3391": {
    "en": "Crafty Ghoul",
-   "uk": "Хитрий гуль"
+   "uk": "Хитрий вурдалак"
   },
   "3399": {
    "en": "Whazzup?",
-   "uk": "Як справи?"
+   "uk": "Шо там?"
   },
   "3400": {
    "en": "Crafty Ghoul",
-   "uk": "Хитрий гуль"
+   "uk": "Хитрий вурдалак"
   },
   "3408": {
    "en": "Ah, this is perfect! I hope it wasn’t too difficult to retrieve. You have my sincerest gratitude.",
-   "uk": "А, це ідеально! Сподіваюся, роздобути його було не надто важко. Прийми мою найщирішу вдячність."
+   "uk": "О, це саме воно! Сподіваюся, дістати його було не надто важко. Прийміть мою щиру подяку."
   },
   "3409": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "3410": {
    "en": "Pour the poison here. The flow of water should carry it throughout the rest of the canals.",
-   "uk": "Лий отруту сюди. Течія води рознесе її рештою каналів."
+   "uk": "Вилий отруту тут. Течія рознесе її по всіх каналах."
   },
   "3411": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3419": {
    "en": "No sign of the workers... and no guards, either. Only the rats.",
-   "uk": "Жодного сліду робітників... і жодної варти теж. Самі лише щури."
+   "uk": "Робітників ані сліду... І варти теж. Самі щури."
   },
   "3420": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3430": {
    "en": "This path is blocked. We’ll need to find another way around.",
-   "uk": "Цей шлях перекрито. Нам доведеться шукати інший обхід."
+   "uk": "Тут не пройти. Доведеться шукати інший шлях."
   },
   "3431": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3435": {
    "en": "The gate is controlled by a pair of switches. It won’t open unless both are flipped simultaneously.",
-   "uk": "Браму керують двома важелями. Вона не відчиниться, доки їх не смикнути одночасно."
+   "uk": "Ворота відчиняються двома важелями. Смикнути їх треба одночасно."
   },
   "3436": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3468": {
    "en": "The Knights of the Silver Hand. We have to get rid of them. Now!",
-   "uk": "Лицарі Срібної Руки. Ми мусимо їх позбутися. Негайно!"
+   "uk": "Лицарі Срібної Десниці. Треба їх позбутися. Негайно!"
   },
   "3469": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3471": {
    "en": "I see two keyholes. We’ll probably need both to open the door.",
-   "uk": "Бачу дві замкові щілини. Щоб відчинити двері, нам, напевно, знадобляться обидві."
+   "uk": "Тут дві замкові щілини. Мабуть, потрібні два ключі."
   },
   "3472": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3480": {
    "en": "Who are the Silver Hand?",
-   "uk": "Хто такі ці Срібна Рука?"
+   "uk": "Що за Срібна Десниця?"
   },
   "3481": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3489": {
    "en": "Fanatics who worship the Holy Light. They see us as anathema and want to purge us from the world.",
-   "uk": "Фанатики, що поклоняються Святому Світлу. Вони вважають нас мерзотою й прагнуть очистити від нас світ."
+   "uk": "Фанатики, що поклоняються Святому Світлу. Для них ми — нечисть, яку треба стерти з лиця землі."
   },
   "3490": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3492": {
    "en": "That water will boil us into mush. We need to turn off the heat.",
-   "uk": "Та вода зварить нас на місиво. Треба вимкнути нагрів."
+   "uk": "Ця вода зварить нас на кашу. Треба прибрати жар."
   },
   "3493": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3501": {
    "en": "The undead have discovered us! They must not reach the cathedral!",
-   "uk": "Нежить нас виявила! Вони не повинні дістатися собору!"
+   "uk": "Невмерлі нас виявили! Вони не повинні дістатися собору!"
   },
   "3502": {
    "en": "Lord Francis",
@@ -693,67 +1377,67 @@
   },
   "3510": {
    "en": "We should provision ourselves and recruit troops before proceeding. Once we enter the cathedral, there will be no turning back.",
-   "uk": "Нам слід поповнити припаси й набрати війська, перш ніж рухатися далі. Щойно ми увійдемо в собор, назад дороги не буде."
+   "uk": "Треба запастися всім потрібним і набрати війська. Щойно ввійдемо до собору, вороття не буде."
   },
   "3511": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3521": {
    "en": "Agreed. There may be citizens in the Undercity that still need our help, as well.",
-   "uk": "Згоден. Та й у Підмісті можуть бути мешканці, яким ще потрібна наша поміч."
+   "uk": "Згоден. До того ж комусь у Підмісті ще може знадобитися наша допомога."
   },
   "3522": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3524": {
    "en": "Anya, help! There’s a gigantic spider lurking in the caves!",
-   "uk": "Аню, поможіть! У печерах зачаївся велетенський павук!"
+   "uk": "Анія, рятуй! У печерах завівся велетенський павук!"
   },
   "3525": {
    "en": "Forsaken Citizen",
-   "uk": "Мешканець-Відрекнутий"
+   "uk": "Мешканець-Відречений"
   },
   "3527": {
    "en": "Leave it to us. Better we play the hunter than the prey.",
-   "uk": "Полиш це на нас. Краще бути мисливцем, ніж здобиччю."
+   "uk": "Лиши це нам. Краще бути мисливцями, ніж здобиччю."
   },
   "3528": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3536": {
    "en": "That certainly is a gigantic spider.",
-   "uk": "Оце справді велетенський павук."
+   "uk": "А павук і справді велетенський."
   },
   "3537": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3539": {
    "en": "We can’t reach it up there! Cut down the mushrooms!",
-   "uk": "Нам до нього туди не дотягтися! Зрубайте гриби!"
+   "uk": "Нам туди не дістатися! Рубай гриби!"
   },
   "3540": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3548": {
    "en": "Well done. Now our workers can continue building in peace.",
-   "uk": "Молодець. Тепер наші робітники можуть спокійно будувати далі."
+   "uk": "Молодець. Тепер наші робітники зможуть спокійно працювати."
   },
   "3549": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3551": {
    "en": "The undead have found us! Seal the tunnel!",
-   "uk": "Нежить нас знайшла! Запечатайте тунель!"
+   "uk": "Невмерлі нас знайшли! Запечатайте тунель!"
   },
   "3552": {
    "en": "Silver Hand Footman",
-   "uk": "Піхотинець Срібної Руки"
+   "uk": "Піхотинець Срібної Десниці"
   },
   "3563": {
    "en": "No! Wait for me!",
@@ -761,31 +1445,31 @@
   },
   "3564": {
    "en": "Silver Hand Footman",
-   "uk": "Піхотинець Срібної Руки"
+   "uk": "Піхотинець Срібної Десниці"
   },
   "3578": {
    "en": "For the Lich King!",
-   "uk": "За Короля-ліча!"
+   "uk": "За Короля-Ліча!"
   },
   "3579": {
    "en": "Death Knight",
-   "uk": "Лицар Смерті"
+   "uk": "Лицар смерті"
   },
   "3581": {
    "en": "Quiet. I hear voices up ahead.",
-   "uk": "Тихо. Чую голоси попереду."
+   "uk": "Тихо. Попереду чути голоси."
   },
   "3582": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3587": {
    "en": "Their bodies were burned. Something is amiss.",
-   "uk": "Їхні тіла спалили. Щось тут не так."
+   "uk": "Їхні тіла спалено. Щось тут не так."
   },
   "3588": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3609": {
    "en": "Well, we found the workers.",
@@ -793,7 +1477,7 @@
   },
   "3610": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3619": {
    "en": "What is this place?",
@@ -801,19 +1485,59 @@
   },
   "3620": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3627": {
    "en": "We call it the Undercity, carved from the sewers and catacombs beneath Lordaeron’s fallen capital.",
-   "uk": "Ми звемо його Підмістям, викарбуваним із каналізації й катакомб під полеглою столицею Лордерону."
+   "uk": "Ми звемо його Підмістом. Воно постало зі стоків і катакомб під загиблою столицею Лордерону."
   },
   "3628": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
+  },
+  "3630": {
+   "en": "Edric Hollowgaze",
+   "uk": "Едрік Пустогляд"
+  },
+  "3636": {
+   "en": "The race is being held in Silverpine. I’ll provide the transportation, free of charge!",
+   "uk": "Перегони відбудуться у Сріблястому бору. Я вас туди доправлю, і то безкоштовно!"
+  },
+  "3637": {
+   "en": "Glix Xizzix",
+   "uk": "Ґлікс Ксіззікс"
+  },
+  "3642": {
+   "en": "Nice driving, Garek. Here’s your reward, as promised!",
+   "uk": "Гарно їздиш, Ґареку. Ось твоя винагорода, як і домовлялися!"
+  },
+  "3643": {
+   "en": "Glix Xizzix",
+   "uk": "Ґлікс Ксіззікс"
+  },
+  "3644": {
+   "en": "Bandits",
+   "uk": "Розбійники"
+  },
+  "3645": {
+   "en": "Kobolds",
+   "uk": "Кобольди"
+  },
+  "3667": {
+   "en": "Marya",
+   "uk": "Мар'я"
+  },
+  "3678": {
+   "en": "Guards Left to train with:",
+   "uk": "Лишилося потренуватися з вартовими:"
+  },
+  "3679": {
+   "en": "|cff32CD32HINT|r - Your heroes have acquired a Talent Point!",
+   "uk": "|cff32CD32ПІДКАЗКА|r - Ваші герої отримали очко талантів!"
   },
   "3687": {
    "en": "Undercity",
-   "uk": "Підмістя"
+   "uk": "Підмісто"
   },
   "3688": {
    "en": "Capital City Ruins",
@@ -821,15 +1545,15 @@
   },
   "3689": {
    "en": "Tirisfal Glades",
-   "uk": "Тирисфальські галявини"
+   "uk": "Тірісфальське перелісся"
   },
   "3690": {
    "en": "Silverpine Forest",
-   "uk": "Срібнолісся"
+   "uk": "Сріблястий бір"
   },
   "3691": {
    "en": "Arcane Sanctuary",
-   "uk": "Чародійське святилище"
+   "uk": "Святилище потаємних знань"
   },
   "3692": {
    "en": "The Cathedral",
@@ -841,35 +1565,35 @@
   },
   "3694": {
    "en": "You have awakened to a new existence, both terrifying and disorienting. Remembering only your name, you have no idea who you are or what happened to you before this. Perhaps finding a way to make yourself feel useful can distract you from darker thoughts.",
-   "uk": "Ти пробудився до нового існування, водночас жаского й бентежного. Пам'ятаючи лише своє ім'я, ти гадки не маєш, хто ти і що з тобою сталося до цього. Можливо, знайти спосіб бути корисним допоможе тобі відволіктися від похмуріших думок."
+   "uk": "Ви отямилися в новому існуванні — моторошному й бентежному. Ви пам'ятаєте лише своє ім'я і гадки не маєте, ким були й що з вами сталося. Щоб відволіктися від похмурих думок, спробуйте стати комусь у пригоді."
   },
   "3696": {
    "en": "Train with Anya and the deathguards",
-   "uk": "Потренуйтеся з Анею та вартовими Смерті"
+   "uk": "Потренуйтеся з Анією та стражами смерті"
   },
   "3697": {
    "en": "Help Anya deliver a package in the Trade Quarter",
-   "uk": "Допоможіть Ані доправити посилку в Торговому кварталі"
+   "uk": "Допоможіть Анії доставити пакунок до Торгового кварталу"
   },
   "3698": {
    "en": "Rescue the Forsaken",
-   "uk": "Врятуйте Відрекнутих"
+   "uk": "Врятуйте Відречених"
   },
   "3699": {
    "en": "As the Lich King’s control over the Scourge wanes, increasing numbers of the undead regain their free will. Sylvanas has ordered you to go above ground to the ruins of the Capital City and guide these Forsaken to their new home.",
-   "uk": "Оскільки влада Короля-ліча над Поганню слабне, дедалі більше нежиті повертає собі вільну волю. Сильвана наказала тобі піднятися на поверхню до руїн Столиці й провести цих Відрекнутих до їхньої нової домівки."
+   "uk": "Що слабшає влада Короля-Ліча над Скарою, то більше невмерлих повертають собі свободу волі. Сільвана наказала вам піднятися на поверхню, у руїни Столиці, і провести цих Відречених до їхньої нової домівки."
   },
   "3700": {
    "en": "Travel to the Capital City Ruins",
-   "uk": "Вирушіть до Руїн Столиці"
+   "uk": "Вирушайте до Руїн Столиці"
   },
   "3701": {
    "en": "Find and rescue new Forsaken",
-   "uk": "Знайдіть і врятуйте нових Відрекнутих"
+   "uk": "Знайдіть і врятуйте нових Відречених"
   },
   "3702": {
    "en": "Return to Sylvanas",
-   "uk": "Поверніться до Сильвани"
+   "uk": "Поверніться до Сільвани"
   },
   "3703": {
    "en": "Apothecarium Supplies",
@@ -877,27 +1601,43 @@
   },
   "3704": {
    "en": "The Dark Lady has tasked Grand Apothecary Putress with the creation of powerful new constructs and concoctions to defend the Forsaken against the many foes who would see them destroyed. Do what you can to aid him.",
-   "uk": "Темна Пані доручила Великому аптекарю Путресу створити нові потужні конструкти й суміші, щоб захистити Відрекнутих від численних ворогів, які прагнуть їхнього знищення. Зроби, що зможеш, аби йому допомогти."
+   "uk": "Темна Пані доручила верховному аптекареві Гнилію створити могутніх конструктів і нові зілля, щоб захистити Відречених від численних ворогів, які прагнуть їхньої загибелі. Допоможіть йому, чим зможете."
   },
   "3706": {
    "en": "Travel to Tirisfal Glades",
-   "uk": "Вирушіть до Тирисфальських галявин"
+   "uk": "Вирушайте до Тірісфальського перелісся"
   },
   "3707": {
    "en": "Gather Darkhound blood",
-   "uk": "Зберіть кров Темного гончака"
+   "uk": "Здобудьте кров темного гончака"
+  },
+  "3708": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "3709": {
+   "en": " collected)",
+   "uk": " зібрано)"
   },
   "3710": {
    "en": "Gather Murloc Scales",
-   "uk": "Зберіть Луску мурлоків"
+   "uk": "Здобудьте луску мурлоків"
+  },
+  "3711": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "3712": {
+   "en": " collected)",
+   "uk": " зібрано)"
   },
   "3713": {
    "en": "Gather Broodmother Venom",
-   "uk": "Зберіть Отруту Матері виводка"
+   "uk": "Здобудьте отруту матки виводку"
   },
   "3714": {
    "en": "Return to Putress",
-   "uk": "Поверніться до Путреса"
+   "uk": "Поверніться до Гнилія"
   },
   "3715": {
    "en": "Bone and Stone",
@@ -905,19 +1645,19 @@
   },
   "3716": {
    "en": "Bernd, a stonemason that you previously rescued from the Capital City ruins, now draws upon his expertise in the construction of the Undercity. But he can only do so much without a steady supply of materials, and he needs your help to procure them.",
-   "uk": "Бернд, муляр, якого ти раніше врятував із руїн Столиці, тепер застосовує свій досвід у будівництві Підмістя. Та він може зробити лише стільки без постійного постачання матеріалів, і йому потрібна твоя допомога, щоб їх роздобути."
+   "uk": "Бернд, муляр, якого ви врятували з руїн Столиці, тепер застосовує свій хист у розбудові Підміста. Але без постійного постачання матеріалів він мало що вдіє, тож йому потрібна ваша допомога."
   },
   "3717": {
    "en": "Talk to Bernd",
-   "uk": "Поговоріть з Берндом"
+   "uk": "Поговоріть із Берндом"
   },
   "3718": {
    "en": "Travel to Tirisfal Glades",
-   "uk": "Вирушіть до Тирисфальських галявин"
+   "uk": "Вирушайте до Тірісфальського перелісся"
   },
   "3719": {
    "en": "Defeat the Ogre Lord in the quarry",
-   "uk": "Здолайте Володаря огрів у каменоломні"
+   "uk": "Переможіть володаря оґрів у каменоломні"
   },
   "3720": {
    "en": "Return to Bernd",
@@ -925,11 +1665,11 @@
   },
   "3721": {
    "en": "Digging Deeper",
-   "uk": "Копаючи глибше"
+   "uk": "Копнути глибше"
   },
   "3722": {
    "en": "One of Bernd’s excavation crews has gone missing. Investigate their disappearance and see if they are in need of rescue.",
-   "uk": "Одна з розкопувальних бригад Бернда зникла. Розслідуйте їхнє зникнення й з'ясуйте, чи не потребують вони порятунку."
+   "uk": "Одна з бригад Бернда зникла на розкопках. З'ясуйте, що сталося, і врятуйте робітників, якщо буде потрібно."
   },
   "3723": {
    "en": "Check the excavation site",
@@ -937,7 +1677,7 @@
   },
   "3724": {
    "en": "Destroy the Scourge attacking the excavation site",
-   "uk": "Знищте Погань, що нападає на місце розкопок"
+   "uk": "Знищте загін Скари, що напав на місце розкопок"
   },
   "3725": {
    "en": "Into the Catacombs",
@@ -945,11 +1685,11 @@
   },
   "3726": {
    "en": "Scourge invaders have breached the Undercity by way of the abandoned catacombs. Repel the invasion and protect the Forsaken from further aggression.",
-   "uk": "Загарбники Погані вдерлися в Підмістя через занедбані катакомби. Відбийте вторгнення й захистіть Відрекнутих від подальшої агресії."
+   "uk": "Загарбники зі Скари вдерлися до Підміста через покинуті катакомби. Відбийте вторгнення й захистіть Відречених."
   },
   "3727": {
    "en": "Defeat the Scourge in the catacombs",
-   "uk": "Здолайте Погань у катакомбах"
+   "uk": "Знищте сили Скари в катакомбах"
   },
   "3728": {
    "en": "Report to Varimathras",
@@ -961,23 +1701,23 @@
   },
   "3730": {
    "en": "More Forsaken workers have gone missing in Undercity’s ventilation corridors. Determine if this heralds another potential incursion.",
-   "uk": "У вентиляційних коридорах Підмістя зникло ще більше робітників-Відрекнутих. З'ясуйте, чи не віщує це нове можливе вторгнення."
+   "uk": "У вентиляційних коридорах Підміста зникли ще кілька Відречених-робітників. З'ясуйте, чи не провіщає це нового вторгнення."
   },
   "3731": {
    "en": "Explore the ventilation corridors north of the Trade Quarter",
-   "uk": "Дослідіть вентиляційні коридори на північ від Торгового кварталу"
+   "uk": "Обстежте вентиляційні коридори на північ від Торгового кварталу"
   },
   "3732": {
    "en": "Find the missing Forsaken",
-   "uk": "Знайдіть зниклих Відрекнутих"
+   "uk": "Знайдіть зниклих Відречених"
   },
   "3733": {
    "en": "A Light in the Shadow",
-   "uk": "Світло в пітьмі"
+   "uk": "Світло в темряві"
   },
   "3734": {
    "en": "The remnants of the disbanded Knights of the Silver Hand have discovered a point of entry into the Undercity. Find their base of operations and eliminate them before they can stage a full scale assault on the Forsaken.",
-   "uk": "Рештки розпущеного ордену Лицарів Срібної Руки знайшли вхід до Підмістя. Відшукайте їхню базу й знищте їх, перш ніж вони влаштують повномасштабний напад на Відрекнутих."
+   "uk": "Рештки розпущеного ордену лицарів Срібної Десниці знайшли вхід до Підміста. Відшукайте їхній табір і знищте їх, перш ніж вони підуть на Відречених повномасштабним штурмом."
   },
   "3735": {
    "en": "Find the keys to open the door",
@@ -985,7 +1725,7 @@
   },
   "3736": {
    "en": "Defeat the Silver Hand Remnants",
-   "uk": "Здолайте рештки Срібної Руки"
+   "uk": "Знищте рештки Срібної Десниці"
   },
   "3737": {
    "en": "A Spark of Light",
@@ -993,39 +1733,39 @@
   },
   "3738": {
    "en": "You have learned that the Silver Hand remnants are marshalling in a cathedral among the Capital City’s ruins. Make your preparations, infiltrate their stronghold, and end the threat they pose to the Undercity.",
-   "uk": "Ти дізнався, що рештки Срібної Руки збираються в соборі серед руїн Столиці. Приготуйся, проникни в їхню твердиню й покладіть край загрозі, яку вони становлять для Підмістя."
+   "uk": "Ви дізналися, що рештки Срібної Десниці збирають сили в соборі серед руїн Столиці. Підготуйтеся, проникніть у їхню твердиню й покладіть край загрозі для Підміста."
   },
   "3739": {
    "en": "Travel to the Cathedral",
-   "uk": "Вирушіть до Собору"
+   "uk": "Дістаньтеся до собору"
   },
   "3740": {
    "en": "Defeat the remnants of the Silver Hand",
-   "uk": "Здолайте рештки Срібної Руки"
+   "uk": "Знищте рештки Срібної Десниці"
   },
   "3741": {
    "en": "From Many, One",
-   "uk": "З багатьох — одне"
+   "uk": "Із багатьох — єдине"
   },
   "3742": {
    "en": "Keever needs parts to assemble a new abomination, and since you were originally slated to be the source of those parts, it’s only fair that you help him find suitable replacements.",
-   "uk": "Ківеру потрібні частини, щоб зібрати нову мерзоту, а оскільки спершу джерелом тих частин мав стати саме ти, цілком справедливо, що ти допоможеш йому знайти придатну заміну."
+   "uk": "Ківерові потрібні частини тіла, щоб зібрати нове поганище. А оскільки спершу він розраховував на ваші, буде справедливо, якщо ви допоможете йому знайти заміну."
   },
   "3743": {
    "en": "Defeat the Bandit Lord in Tirisfal Glades",
-   "uk": "Здолайте Володаря розбійників на Тирисфальських галявинах"
+   "uk": "Переможіть ватажка розбійників у Тірісфальському переліссі"
   },
   "3746": {
    "en": "Return the collected body parts to Apothecary Keever",
-   "uk": "Поверніть зібрані частини тіла аптекарю Ківеру"
+   "uk": "Віднесіть зібрані частини тіла аптекареві Ківеру"
   },
   "3747": {
    "en": "Pain Beyond Death",
-   "uk": "Біль по той бік смерті"
+   "uk": "Біль після смерті"
   },
   "3748": {
    "en": "Banshees haunt the ruins of the Capital City, tormented by the memories of their traumatic deaths at the hands of the Scourge. Help them return to their senses and join the Forsaken.",
-   "uk": "Банші блукають руїнами Столиці, катовані спогадами про свою болісну смерть від рук Погані. Допоможіть їм отямитися й приєднатися до Відрекнутих."
+   "uk": "Руїнами Столиці блукають банші, яких мучать спогади про жахливу смерть від рук Скари. Допоможіть їм отямитися й приєднатися до Відречених."
   },
   "3749": {
    "en": "Calm the Banshees",
@@ -1033,11 +1773,11 @@
   },
   "3750": {
    "en": "Keep an Eye Out",
-   "uk": "Пильнуй око"
+   "uk": "Око, що гуляє саме по собі"
   },
   "3751": {
    "en": "You have met Edric Hollowgaze, a Forsaken who has lost his one magical eye deep within the sewers. Help him find it…or take it for yourself!",
-   "uk": "Ти зустрів Едріка Пустогляда, Відрекнутого, що загубив своє єдине магічне око глибоко в каналізації. Допоможи йому знайти його... або забери його собі!"
+   "uk": "Ви зустріли Едріка Пустогляда — Відреченого, що загубив своє єдине магічне око десь глибоко у стоках. Допоможіть йому знайти пропажу... або заберіть око собі!"
   },
   "3752": {
    "en": "Find Edric Hollowgaze’s Lost Eye",
@@ -1045,23 +1785,23 @@
   },
   "3753": {
    "en": "Return the Eye to Edric Hollowgaze",
-   "uk": "Поверніть око Едріку Пустогляду"
+   "uk": "Поверніть око Едрікові Пустогляду"
   },
   "3754": {
    "en": "Or equip the Eye for yourself",
-   "uk": "Або спорядіть око собі"
+   "uk": "Або залиште око собі"
   },
   "3755": {
    "en": "Highway Robbery",
-   "uk": "Грабунок на дорозі"
+   "uk": "Розбій на дорозі"
   },
   "3756": {
    "en": "A goblin merchant caravan led by Glix Xizzix has been robbed by a pack of nearby gnolls. Defeat the gnolls and recover Glix’s stolen wares.",
-   "uk": "Караван ґоблінських торговців на чолі з Ґліксом Ксіззіксом пограбувала зграя сусідніх ґнолів. Здолайте ґнолів і поверніть крам, украдений у Глікса."
+   "uk": "Караван ґобліна-торговця Ґлікса Ксіззікса пограбувала зграя ґнолів, що засіла неподалік. Здолайте грабіжників і поверніть украдений товар."
   },
   "3757": {
    "en": "Recover Glix’s stolen wares",
-   "uk": "Поверніть крам, украдений у Глікса"
+   "uk": "Поверніть украдений товар Ґлікса"
   },
   "3758": {
    "en": "The Plague Must Flow",
@@ -1069,15 +1809,15 @@
   },
   "3759": {
    "en": "Lady Sylvanas has tasked you with poisoning the Undercity’s canals so that they are rendered toxic to the living. Venture into the sewers and contaminate the reservoir.",
-   "uk": "Леді Сильвана доручила тобі отруїти канали Підмістя, щоб вони стали смертоносними для живих. Спустіться в каналізацію й отруйте водойму."
+   "uk": "Леді Сільвана доручила вам заразити чумою канали Підміста, щоб вони стали смертельно небезпечними для живих. Спустіться у стоки й отруйте воду у водосховищі."
   },
   "3760": {
    "en": "Poison the water reservoir",
-   "uk": "Отруйте водойму"
+   "uk": "Отруйте воду у водосховищі"
   },
   "3761": {
    "en": "Return to Sylvanas",
-   "uk": "Поверніться до Сильвани"
+   "uk": "Поверніться до Сільвани"
   },
   "3762": {
    "en": "Relics",
@@ -1085,19 +1825,35 @@
   },
   "3763": {
    "en": "Merchants in the Trade Quarter would be very interested in the relics you can find in the Undercity Catacombs. Collect the relics and bring them to Trade Quarter.",
-   "uk": "Торговці в Торговому кварталі дуже зацікавилися б реліквіями, які можна знайти в Катакомбах Підмістя. Зберіть реліквії й принесіть їх до Торгового кварталу."
+   "uk": "Крамарів із Торгового кварталу дуже зацікавлять реліквії, які можна знайти в катакомбах Підміста. Зберіть їх і віднесіть до Торгового кварталу."
+  },
+  "3764": {
+   "en": "Collect the Relics",
+   "uk": "Зберіть реліквії"
+  },
+  "3765": {
+   "en": " of ",
+   "uk": " з "
+  },
+  "3766": {
+   "en": " collected)",
+   "uk": " зібрано)"
+  },
+  "3767": {
+   "en": "Return Relics to Trade Quarter",
+   "uk": "Віднесіть реліквії до Торгового кварталу"
   },
   "3768": {
    "en": "The Silverpine Sprint",
-   "uk": "Срібнолісний спринт"
+   "uk": "Сріблястий заїзд"
   },
   "3769": {
    "en": "Glix’s driver for the Silverpine Sprint has unceremoniously blown himself up. Rise to the occasion and help Glix’s team win the race!",
-   "uk": "Водій Глікса для Срібнолісного спринту безцеремонно висадив сам себе в повітря. Скористайтеся нагодою й допоможіть команді Глікса виграти перегони!"
+   "uk": "Гонщик Ґлікса, який мав їхати у «Сріблястому заїзді», несподівано сам себе підірвав. Виручіть Ґлікса й допоможіть його команді перемогти!"
   },
   "3770": {
    "en": "Travel to Silverpine Forest",
-   "uk": "Вирушіть до Срібнолісся"
+   "uk": "Вирушайте до Сріблястого бору"
   },
   "3771": {
    "en": "Complete the race",
@@ -1105,7 +1861,7 @@
   },
   "3772": {
    "en": "Return to Glix for a reward",
-   "uk": "Поверніться до Глікса по винагороду"
+   "uk": "Поверніться до Ґлікса по винагороду"
   },
   "3773": {
    "en": "The Widow’s Lair",
@@ -1113,31 +1869,43 @@
   },
   "3774": {
    "en": "Spiders from nearby caves are preying upon the Forsaken’s laborers. Hunt and kill the Broodmother to end this menace.",
-   "uk": "Павуки із сусідніх печер полюють на робітників Відрекнутих. Вистежте й убийте Матір виводка, щоб покласти край цій загрозі."
+   "uk": "Павуки з навколишніх печер полюють на робітників-Відречених. Знайдіть і вбийте матку виводку, щоб покласти цьому край."
   },
   "3775": {
    "en": "Defeat the Broodmother west of the Trade Quarter",
-   "uk": "Здолайте Матір виводка на захід від Торгового кварталу"
+   "uk": "Убийте матку виводку на захід від Торгового кварталу"
   },
   "3776": {
    "en": "Intelligent Behavior",
-   "uk": "Розумна поведінка"
+   "uk": "Проблиски розуму"
   },
   "3777": {
    "en": "Apothecary Keever theorizes that some ghouls may possess enough intelligence to be integrated into Forsaken society. He has asked you to trap any ghouls that show signs of such cognition.",
-   "uk": "Аптекар Ківер припускає, що деякі гулі можуть мати достатньо розуму, щоб стати частиною суспільства Відрекнутих. Він попросив тебе зловити будь-яких гулів, що виявляють ознаки такого мислення."
+   "uk": "Аптекар Ківер вважає, що деяким вурдалакам може вистачити розуму, щоб жити серед Відречених. Він просить вас зловити вурдалаків, які виявляють ознаки мислення."
+  },
+  "3778": {
+   "en": "Locate an intelligent ghoul in the sewers around the Undercity",
+   "uk": "Знайдіть розумного вурдалака у стоках довкола Підміста"
   },
   "3779": {
    "en": "Retrieve lumber for the Industrious Ghoul",
-   "uk": "Роздобудьте деревину для Працьовитого гуля"
+   "uk": "Роздобудьте деревину для працьовитого вурдалака"
+  },
+  "3780": {
+   "en": "Locate an intelligent ghoul in the Capital City Ruins",
+   "uk": "Знайдіть розумного вурдалака в Руїнах Столиці"
   },
   "3781": {
    "en": "Lure the Studious Ghoul out of its hideout using a book",
-   "uk": "Виманіть Старанного гуля зі схованки за допомогою книги"
+   "uk": "Виманіть допитливого вурдалака зі схованки за допомогою книги"
+  },
+  "3782": {
+   "en": "Locate an intelligent ghoul in Tirisfal Glades",
+   "uk": "Знайдіть розумного вурдалака в Тірісфальському переліссі"
   },
   "3783": {
    "en": "Save the Foraging Ghoul from Murlocs",
-   "uk": "Врятуйте Гуля-збирача від мурлоків"
+   "uk": "Врятуйте вурдалака-збирача від мурлоків"
   },
   "3784": {
    "en": "Return to Apothecary Keever",
@@ -1145,15 +1913,15 @@
   },
   "3785": {
    "en": "Relic Raiders",
-   "uk": "Грабіжники реліквій"
+   "uk": "Шукачі реліквій"
   },
   "3786": {
    "en": "Lexington Mortaim believes that a powerful artifact may still be located inside the city’s abandoned Arcane Sanctuary. Retrieve the artifact so that the Forsaken may benefit from studying it.",
-   "uk": "Лексінгтон Мортайм вважає, що в занедбаному Чародійському святилищі міста й досі може бути потужний артефакт. Роздобудьте артефакт, щоб Відрекнуті могли скористатися його вивченням."
+   "uk": "Лексінґтон Мортейм вважає, що в покинутому Святилищі потаємних знань міста й досі може зберігатися могутній артефакт. Принесіть його Відреченим для вивчення."
   },
   "3787": {
    "en": "Find an entrance to the Arcane Sanctuary in the Capital City Ruins",
-   "uk": "Знайдіть вхід до Чародійського святилища в Руїнах Столиці"
+   "uk": "Знайдіть вхід до Святилища потаємних знань у Руїнах Столиці"
   },
   "3788": {
    "en": "Retrieve the Artifact",
@@ -1161,7 +1929,7 @@
   },
   "3789": {
    "en": "Return the Artifact to Lexington Mortaim",
-   "uk": "Поверніть артефакт Лексінгтону Мортайму"
+   "uk": "Віднесіть артефакт Лексінґтонові Мортейму"
   },
   "3790": {
    "en": "Gordo",
@@ -1169,7 +1937,7 @@
   },
   "3791": {
    "en": "The banshee Melisara has informed you that Gordo, one of the camp’s abominations, has wandered into the forest and has yet to return. Keep an eye out for him.",
-   "uk": "Банші Мелісара повідомила тобі, що Ґордо, одна з таборових мерзот, забрів у ліс і досі не повернувся. Пильнуй його."
+   "uk": "Банші Мелісара розповіла вам, що Ґордо, одне з табірних поганищ, забрів у ліс і досі не повернувся. Пошукайте його."
   },
   "3792": {
    "en": "Find Gordo",
@@ -1177,95 +1945,119 @@
   },
   "3793": {
    "en": "Free Gordo",
-   "uk": "Визволіть Ґордо"
+   "uk": "Звільніть Ґордо"
   },
   "3794": {
    "en": "Return to Melisara",
    "uk": "Поверніться до Мелісари"
   },
+  "3795": {
+   "en": "To Tirisfal Glades",
+   "uk": "До Тірісфальського перелісся"
+  },
+  "3796": {
+   "en": "To the Catacombs",
+   "uk": "До катакомб"
+  },
+  "3797": {
+   "en": "To the Cathedral",
+   "uk": "До собору"
+  },
+  "3800": {
+   "en": "Studious Ghoul",
+   "uk": "Допитливий вурдалак"
+  },
+  "3802": {
+   "en": "Industrious Ghoul",
+   "uk": "Працьовитий вурдалак"
+  },
+  "3804": {
+   "en": "Foraging Ghoul",
+   "uk": "Вурдалак-збирач"
+  },
   "3810": {
    "en": "Acquaint yourself with the Revival Altar. You’ll need it if you fall in battle.",
-   "uk": "Ознайомся з Вівтарем воскресіння. Він знадобиться тобі, якщо загинеш у бою."
+   "uk": "Запам'ятай цей вівтар воскресіння. Він тобі знадобиться, якщо загинеш у бою."
   },
   "3811": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3825": {
    "en": "We Forsaken have only just begun to find our place in a world that reviles our very existence.",
-   "uk": "Ми, Відрекнуті, лише починаємо шукати своє місце у світі, що гидує самим нашим існуванням."
+   "uk": "Ми, Відречені, лише починаємо шукати своє місце у світі, якому огидне саме наше існування."
   },
   "3826": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "3834": {
    "en": "There is no home for us, so we must build one for ourselves. And we must do so together.",
-   "uk": "Для нас немає домівки, тож ми мусимо збудувати її самі. І мусимо зробити це разом."
+   "uk": "Домівки в нас немає, тож доведеться збудувати її самим. І зробимо ми це разом."
   },
   "3835": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "3843": {
    "en": "In the coming years, I will rely on your strength, Garek Bandarion. As will all the people of the Undercity.",
-   "uk": "У прийдешні роки я покладатимуся на твою силу, Гареку Бандаріоне. Як і весь народ Підмістя."
+   "uk": "Віднині я покладатимуся на твою силу, Ґареку Бандаріоне. Як і весь народ Підміста."
   },
   "3844": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "3852": {
    "en": "Are you prepared to serve them? To serve the Forsaken?",
-   "uk": "Чи готовий ти служити їм? Служити Відрекнутим?"
+   "uk": "Чи готовий ти служити їм? Служити Відреченим?"
   },
   "3853": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "3870": {
    "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Then I shall leave you to it.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Тоді лишаю тебе до твоєї справи.[/\"Happy\"]"
+   "uk": "Тоді берися до справи."
   },
   "3871": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "3879": {
    "en": "Teach him well, Anya. There is much yet to be done.",
-   "uk": "Навчи його добре, Аню. Попереду ще багато роботи."
+   "uk": "Навчи його всього, Анія. Попереду ще багато роботи."
   },
   "3880": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "3942": {
    "en": "No, I suppose not.",
-   "uk": "Ні, гадаю, що ні."
+   "uk": "Та ні, які там образи."
   },
   "3943": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "3951": {
    "en": "Oh, just a few odds and ends for my research. If you would be so kind.",
-   "uk": "О, лише кілька дрібничок для моїх досліджень. Якщо твоя ласка."
+   "uk": "О, лише кілька дрібничок для моїх досліджень. Якщо ваша ласка."
   },
   "3952": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "3960": {
    "en": "The Dark Lady has asked us to aid you, and so we will. Come, Garek.",
-   "uk": "Темна Пані попросила нас допомогти тобі, тож ми й допоможемо. Ходімо, Гареку."
+   "uk": "Темна Пані попросила тобі допомогти, тож ми допоможемо. Ходімо, Ґареку."
   },
   "3961": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "3986": {
    "en": "As you can see, Lady Sylvanas has already found a task for me. I was a mason in life, and now I can use those skills to build our city.",
-   "uk": "Як бачиш, Леді Сильвана вже знайшла мені справу. За життя я був муляром, а тепер можу застосувати ці вміння, щоб будувати наше місто."
+   "uk": "Як бачите, леді Сільвана вже знайшла мені роботу. За життя я був муляром, і тепер моє вміння придасться для розбудови нашого міста."
   },
   "3987": {
    "en": "Bernd",
@@ -1273,7 +2065,7 @@
   },
   "3997": {
    "en": "But I can’t do much without the stone from the nearby quarry, and it’s been overrun by ogres.",
-   "uk": "Та я мало що можу вдіяти без каменю із сусідньої каменоломні, а її захопили огри."
+   "uk": "Та без каменю з тутешньої каменоломні я мало що вдію, а вона аж кишить оґрами."
   },
   "3998": {
    "en": "Bernd",
@@ -1281,11 +2073,11 @@
   },
   "4006": {
    "en": "So you want us to clear it out for you. Don’t worry. We’ll handle the ogres and get you what you need.",
-   "uk": "То ти хочеш, щоб ми її для тебе вичистили. Не хвилюйся. Ми впораємося з ограми й дістанемо тобі все потрібне."
+   "uk": "То ти хочеш, щоб ми їх звідти викурили. Не хвилюйся: розберемося з оґрами й дістанемо тобі все, що треба."
   },
   "4007": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4026": {
    "en": "This one is mine!",
@@ -1297,31 +2089,31 @@
   },
   "4035": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Who, who are you?[/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Хто, хто ти такий?[/\"Surprised\"]"
+   "uk": "Хто... Хто ти такий?"
   },
   "4036": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4044": {
    "en": "This is the dreadlord Varimathras. Defector from the Scourge, now a servant of the Dark Lady.",
-   "uk": "Це жахолорд Варіматрас. Перебіжчик із Погані, а нині слуга Темної Пані."
+   "uk": "Це повелитель жаху Варіматрас. Він покинув Скару й тепер служить Темній Пані."
   },
   "4045": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4053": {
    "en": "Good of you to finally show up. Where have you been?",
-   "uk": "Добре, що ти нарешті з'явився. Де ти був?"
+   "uk": "Нарешті з'явився. Де пропадав?"
   },
   "4054": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4062": {
    "en": "Investigating this incursion. The Scourge have been digging tunnels through the old catacombs.",
-   "uk": "Розслідував це вторгнення. Погань рила тунелі крізь старі катакомби."
+   "uk": "З'ясовував, звідки це вторгнення. Скара риє тунелі крізь старі катакомби."
   },
   "4063": {
    "en": "Varimathras",
@@ -1329,7 +2121,7 @@
   },
   "4071": {
    "en": "What you fought here was merely a scouting force. I command you to exterminate the rest of them.",
-   "uk": "Те, з чим ви тут бились, було лише розвідувальним загоном. Наказую вам винищити решту."
+   "uk": "Ви билися лише з розвідувальним загоном. Наказую вам винищити решту."
   },
   "4072": {
    "en": "Varimathras",
@@ -1337,15 +2129,15 @@
   },
   "4080": {
    "en": "That may prove difficult for just the two of us.",
-   "uk": "Це може виявитися непросто лише для нас двох."
+   "uk": "Удвох це буде непросто."
   },
   "4081": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4089": {
    "en": "Then recruit more soldiers and form a city guard. Whatever your course of action, do it quickly. I am not as patient as Lady Sylvanas.",
-   "uk": "Тоді наберіть більше вояків і сформуйте міську варту. Хай що ви оберете, робіть це швидко. Я не такий терплячий, як Леді Сильвана."
+   "uk": "То наберіть іще бійців і сформуйте міську варту. Робіть що хочете, але швидко. Я не такий терплячий, як леді Сільвана."
   },
   "4090": {
    "en": "Varimathras",
@@ -1353,7 +2145,7 @@
   },
   "4091": {
    "en": "Ah, it’s you! Thank you for saving me from the Scourge.",
-   "uk": "А, це ти! Дякую, що врятував мене від Погані."
+   "uk": "О, це ти! Дякую, що врятував мене від Скари."
   },
   "4092": {
    "en": "Bernd",
@@ -1361,55 +2153,55 @@
   },
   "4100": {
    "en": "Their leader spoke of a cathedral. He must mean the one in the city’s ruins. I’ll wager that’s their base of operations.",
-   "uk": "Їхній ватажок згадував собор. Він, певно, мав на увазі той, що в руїнах міста. Б'юсь об заклад, це їхня база."
+   "uk": "Їхній ватажок згадував собор. Певно, той, що серед руїн міста. Закладаюся, там їхній табір."
   },
   "4101": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4109": {
    "en": "We’ll follow these tunnels, infiltrate the cathedral and kill whoever we find there.",
-   "uk": "Ми підемо цими тунелями, проникнемо в собор і вб'ємо всіх, кого там знайдемо."
+   "uk": "Підемо цими тунелями, проберемося в собор і вб'ємо всіх, кого там знайдемо."
   },
   "4110": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4118": {
    "en": "The priest that was with these soldiers... he seemed to understand that the Forsaken differ from the Scourge.",
-   "uk": "Той жрець, що був із цими вояками... він, здається, розумів, що Відрекнуті не те саме, що Погань."
+   "uk": "Той жрець, що був із солдатами... Він, здається, розуміє, що Відречені — не те саме, що Скара."
   },
   "4119": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4127": {
    "en": "Do you suppose, if we find him in the cathedral, that we can reason with him?",
-   "uk": "Як гадаєш, якщо ми знайдемо його в соборі, чи зможемо з ним домовитися?"
+   "uk": "Якщо натрапимо на нього в соборі, може, спробуємо поговорити?"
   },
   "4128": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4136": {
    "en": "Absolutely not. Never trust the living, Garek. They are the enemy.",
-   "uk": "Нізащо. Ніколи не довіряй живим, Гареку. Вони — ворог."
+   "uk": "У жодному разі. Живим довіряти не можна, Ґареку. Вони — вороги."
   },
   "4137": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4149": {
    "en": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]If you insist, Anya.[/\"Squint\"]",
-   "uk": "[\"Squint\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Як скажеш, Аню.[/\"Squint\"]"
+   "uk": "Ну, як скажеш, Анія."
   },
   "4150": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4158": {
    "en": "Putress has tasked Keever with assembling a new abomination. But we need another batch of parts.",
-   "uk": "Путрес доручив Ківеру зібрати нову мерзоту. Та нам потрібна ще одна партія частин."
+   "uk": "Гнилій доручив Ківерові зібрати нове поганище. Але для цього потрібна ще одна партія частин тіла."
   },
   "4159": {
    "en": "Keever",
@@ -1417,7 +2209,7 @@
   },
   "4167": {
    "en": "Apparently, the parts Keever was supposed to use woke up and started walking around.",
-   "uk": "Схоже, частини, які Ківер мав використати, прокинулися й почали розгулювати."
+   "uk": "Виявляється, ті частини, які Ківер мав використати, прокинулися й пішли собі гуляти."
   },
   "4168": {
    "en": "Keever",
@@ -1425,15 +2217,15 @@
   },
   "4178": {
    "en": "Sorry to have inconvenienced you.",
-   "uk": "Вибач, що завдав тобі клопоту."
+   "uk": "Вибач за клопіт."
   },
   "4179": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4187": {
    "en": "Hmph. Keever has compiled a list of suitable replacements. Can you manage collecting them?",
-   "uk": "Пхе. Ківер склав список придатної заміни. Упораєшся з її збиранням?"
+   "uk": "Гм. Ківер склав список підхожих замінників. Зможете все зібрати?"
   },
   "4188": {
    "en": "Keever",
@@ -1441,55 +2233,55 @@
   },
   "4196": {
    "en": "I suppose it’s the least I could do. Let’s have the list, then.",
-   "uk": "Гадаю, це найменше, що я можу зробити. Ну, давай той список."
+   "uk": "Це найменше, що я можу зробити. Давай сюди свій список."
   },
   "4197": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4205": {
    "en": "Anya, Garek. You have done well bringing more Forsaken into the Undercity. As our population grows, so too do our chances at survival.",
-   "uk": "Аню, Гареку. Ви добре попрацювали, приводячи нових Відрекнутих у Підмістя. Що більшає наше населення, то більшають і наші шанси на виживання."
+   "uk": "Анія, Ґареку, ви добре попрацювали: Відречених у Підмісті побільшало. Що більше нас, то більше шансів вижити."
   },
   "4206": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "4214": {
    "en": "Unfortunately, we have also become a larger target for those who seek to destroy us. Intruders have been spotted in the city’s canals.",
-   "uk": "На жаль, ми також стали більшою ціллю для тих, хто прагне нас знищити. У міських каналах помітили загарбників."
+   "uk": "На жаль, тепер ми й помітніша мішень для тих, хто прагне нас знищити. У міських каналах бачили чужинців."
   },
   "4215": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "4223": {
    "en": "You are to poison the water supply with plague. Such toxins won’t harm the Forsaken, but will discourage the living from further trespassing.",
-   "uk": "Ви маєте отруїти водогін чумою. Такі токсини не зашкодять Відрекнутим, але відлякають живих від подальших вторгнень."
+   "uk": "Заразіть воду в каналах чумою. Відреченим вона не зашкодить, а от живих відвадить від наших володінь."
   },
   "4224": {
    "en": "Sylvanas",
-   "uk": "Сильвана"
+   "uk": "Сільвана"
   },
   "4232": {
    "en": "It will be done, Dark Lady.",
-   "uk": "Так і буде, Темна Пані."
+   "uk": "Буде виконано, Темна Пані."
   },
   "4233": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4234": {
    "en": "I... Yes. I am, Lady Sylvanas.",
-   "uk": "Я... Так. Готовий, Леді Сильвано."
+   "uk": "Я... Так. Готовий, леді Сільвано."
   },
   "4235": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4243": {
    "en": "[\"Scared\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Hello? Who's there? I can't see without my eye![/\"Scared\"]",
-   "uk": "[\"Scared\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Агов? Хто там? Я нічого не бачу без свого ока![/\"Scared\"]"
+   "uk": "Агов! Хто тут? Без ока я нічого не бачу!"
   },
   "4244": {
    "en": "Edric",
@@ -1497,15 +2289,15 @@
   },
   "4252": {
    "en": "Edric? What are you doing down here?",
-   "uk": "Едріку? Що ти тут унизу робиш?"
+   "uk": "Едріку? Що ти тут робиш?"
   },
   "4253": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4261": {
    "en": "Anya, is that you? I lost my one good eye and now I can’t find my way out of the sewers!",
-   "uk": "Аню, це ти? Я загубив своє єдине добре око й тепер не можу знайти вихід із каналізації!"
+   "uk": "Анія, це ти? Я загубив своє єдине зряче око й тепер не можу вибратися зі стоків!"
   },
   "4262": {
    "en": "Edric",
@@ -1513,15 +2305,15 @@
   },
   "4270": {
    "en": "Well, your chances of finding it are pretty slim. Stay here for now.",
-   "uk": "Ну, шанси його знайти доволі мізерні. Поки що лишайся тут."
+   "uk": "Ну, сам ти його навряд чи знайдеш. Побудь поки що тут."
   },
   "4271": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4281": {
    "en": "Hmm. Do you believe ghouls are capable of sentience, despite the state of their cerebral matter?",
-   "uk": "Гм. Чи віриш ти, що гулі здатні на свідомість, попри стан їхньої мозкової речовини?"
+   "uk": "Гм. Як гадаєш, чи здатні вурдалаки мислити, попри стан їхнього мозку?"
   },
   "4282": {
    "en": "Keever",
@@ -1529,15 +2321,15 @@
   },
   "4290": {
    "en": "This again, Keever? Ghouls are mindless beasts, driven only by hunger.",
-   "uk": "Знову за своє, Ківере? Гулі — безмозкі звірі, яких жене лише голод."
+   "uk": "Знову ти за своє, Ківере? Вурдалаки — безмозкі тварюки, якими керує лише голод."
   },
   "4291": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4299": {
    "en": "A common assumption. One that Keever must prove or disprove.",
-   "uk": "Поширене припущення. Яке Ківер мусить довести або спростувати."
+   "uk": "Поширена думка. Яку Ківерові належить довести або спростувати."
   },
   "4300": {
    "en": "Keever",
@@ -1545,7 +2337,7 @@
   },
   "4308": {
    "en": "There are reports of ghouls nearby who exhibit unusual behavior. Bring them to Keever for observation.",
-   "uk": "Надходять звістки про гулів поблизу, які поводяться незвично. Приведи їх до Ківера для спостереження."
+   "uk": "Кажуть, десь неподалік бачили вурдалаків, які поводяться незвично. Приведіть їх Ківерові для спостережень."
   },
   "4309": {
    "en": "Keever",
@@ -1553,51 +2345,51 @@
   },
   "4310": {
    "en": "Ah, you’ve returned. No hard feelings about before, I hope?",
-   "uk": "А, ти повернувся. Сподіваюся, ти не тримаєш зла за те, що було раніше?"
+   "uk": "О, повернувся. Сподіваюся, без образ за минулий раз?"
   },
   "4311": {
    "en": "Putress",
-   "uk": "Путрес"
+   "uk": "Гнилій"
   },
   "4315": {
    "en": "Anya, Garek, I could very much benefit from your assistance.",
-   "uk": "Аню, Гареку, ваша поміч мені дуже б знадобилася."
+   "uk": "Анія, Ґареку, мені б дуже придалася ваша допомога."
   },
   "4316": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "4331": {
    "en": "You see, I recently discovered that hidden with the ruins of the Capital City is the entrance to an arcane vault.",
-   "uk": "Бачте, я нещодавно виявив, що серед руїн Столиці прихований вхід до чародійського сховища."
+   "uk": "Розумієте, нещодавно я з'ясував, що серед руїн Столиці прихований вхід до магічного сховища."
   },
   "4332": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "4341": {
    "en": "I surmise that it may contain a powerful artifact once used by the Menethils' own royal mages.",
-   "uk": "Я припускаю, що в ньому може бути потужний артефакт, яким колись користувалися придворні маги самих Менетілів."
+   "uk": "Гадаю, там може зберігатися могутній артефакт, яким колись користувалися придворні маги Менетілів."
   },
   "4342": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "4351": {
    "en": "I dare not brave the ruins myself, let along the vault. But if you were to do so for me...",
-   "uk": "Я не наважуюся штурмувати руїни сам, не кажучи вже про сховище. Та якби ви зробили це за мене..."
+   "uk": "Сам я не наважуся поткнутися навіть у руїни, а про сховище годі й казати. От якби ви сходили туди замість мене..."
   },
   "4352": {
    "en": "Lexington",
-   "uk": "Лексінгтон"
+   "uk": "Лексінґтон"
   },
   "4356": {
    "en": "We’ll see what we can do. But if this ends up being a wild goose chase, there will be hell to pay.",
-   "uk": "Побачимо, що можна вдіяти. Та якщо це виявиться гонитвою за вітром, тобі непереливки."
+   "uk": "Побачимо, що вийде. Та якщо ми лише змарнуємо час, ти гірко пошкодуєш."
   },
   "4367": {
    "en": "[\"Scared\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Spare me, please! I'm just a stonemason! I have nothing to do with the Scourge![/\"Scared\"]",
-   "uk": "[\"Scared\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Пощадіть, благаю! Я всього лиш муляр! Я не маю нічого спільного з Поганню![/\"Scared\"]"
+   "uk": "Благаю, пощадіть! Я звичайний муляр! Я не маю нічого спільного зі Скарою!"
   },
   "4368": {
    "en": "Laborer",
@@ -1605,15 +2397,15 @@
   },
   "4387": {
    "en": "Lord Francis, we must bring this man to General Abbendis. If some of the undead have truly broken away from the Scourge--",
-   "uk": "Лорде Френсісе, ми мусимо привести цього чоловіка до генерала Аббендіс. Якщо дехто з нежиті справді відколовся від Погані--"
+   "uk": "Лорде Френсісе, треба доправити цього чоловіка до генерала Аббендіса. Якщо частина невмерлих справді відкололася від Скари—"
   },
   "4388": {
    "en": "Brother Damien",
-   "uk": "Брат Дем'єн"
+   "uk": "Брат Даміан"
   },
   "4390": {
    "en": "General Abbendis’s orders were clear. The undead are to be eliminated. All of them.",
-   "uk": "Накази генерала Аббендіс були чіткі. Нежить має бути знищена. Уся до одного."
+   "uk": "Генерал Аббендіс дав чіткий наказ. Невмерлих треба знищити. Усіх до одного."
   },
   "4391": {
    "en": "Lord Francis",
@@ -1621,23 +2413,23 @@
   },
   "4400": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]You... can speak? And your mind seems intact...[/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ти... умієш говорити? І розум твій, здається, неушкоджений...[/\"Surprised\"]"
+   "uk": "Ти... говориш? І розум, здається, зберіг..."
   },
   "4401": {
    "en": "Brother Damien",
-   "uk": "Брат Дем'єн"
+   "uk": "Брат Даміан"
   },
   "4411": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Stop! What are you doing?![/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Стій! Що ти робиш?![/\"Surprised\"]"
+   "uk": "Стійте! Що ви робите?!"
   },
   "4412": {
    "en": "Brother Damien",
-   "uk": "Брат Дем'єн"
+   "uk": "Брат Даміан"
   },
   "4422": {
    "en": "Claiming vengeance for Lordaeron, Brother Damien. Now burn the corpse.",
-   "uk": "Беру відплату за Лордерон, брате Дем'єне. А тепер спали труп."
+   "uk": "Звершую відплату за Лордерон, брате Даміане. А тепер спали труп."
   },
   "4423": {
    "en": "Lord Francis",
@@ -1645,15 +2437,15 @@
   },
   "4431": {
    "en": "By the Light... if some of the undead can be saved...",
-   "uk": "Присягаюся Світлом... якщо декого з нежиті можна врятувати..."
+   "uk": "О Світло... Але якщо когось із невмерлих іще можна врятувати..."
   },
   "4432": {
    "en": "Brother Damien",
-   "uk": "Брат Дем'єн"
+   "uk": "Брат Даміан"
   },
   "4434": {
    "en": "They are all monsters who deserve to be slain. And now we have a way into their foul lair.",
-   "uk": "Усі вони потвори, що заслуговують на смерть. А тепер ми маємо шлях до їхнього мерзенного лігва."
+   "uk": "Усі вони — потвори, яких треба винищити. І тепер ми знаємо шлях до їхнього мерзенного лігва."
   },
   "4435": {
    "en": "Lord Francis",
@@ -1661,11 +2453,11 @@
   },
   "4449": {
    "en": "Garek! Anya! You got a second?",
-   "uk": "Гареку! Аню! Маєте хвилинку?"
+   "uk": "Ґареку! Анія! Маєте хвилинку?"
   },
   "4450": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "4460": {
    "en": "Not really...",
@@ -1673,67 +2465,79 @@
   },
   "4461": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4472": {
    "en": "Great! I could use some help.",
-   "uk": "Чудово! Мені б не завадила поміч."
+   "uk": "Чудово! Мені якраз потрібна допомога."
   },
   "4473": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "4476": {
    "en": "What do you want, Putress?",
-   "uk": "Чого тобі, Путресе?"
+   "uk": "Чого тобі треба, Гнилію?"
   },
   "4477": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4484": {
    "en": "The Mechanical Engineering Guild of Azeroth hosts an open racing league, but my driver just blew himself up!",
-   "uk": "Гільдія машинобудування Азероту проводить відкриту гоночну лігу, а мій водій щойно висадив себе в повітря!"
+   "uk": "Гільдія інженерів-механіків Азероту організувала гоночну лігу, а мій гонщик щойно сам себе підірвав!"
   },
   "4485": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "4493": {
    "en": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]A racing league?[/\"Surprised\"]",
-   "uk": "[\"Surprised\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Гоночну лігу?[/\"Surprised\"]"
+   "uk": "Гоночну лігу?"
   },
   "4494": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4503": {
    "en": "The fastest rides on wheels, all competing for first place. And I think you’ve got what it takes to win! I’ll even pay you!",
-   "uk": "Найшвидші машини на колесах, усі змагаються за перше місце. І, гадаю, у тебе є все потрібне, щоб перемогти! Я тобі навіть заплачу!"
+   "uk": "Найшвидші машини на колесах змагаються за перше місце. І, гадаю, ти можеш перемогти! Я тобі навіть заплачу!"
   },
   "4504": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "4513": {
    "en": "All right, Glix. But this had better be quick.",
-   "uk": "Гаразд, Ґліксе. Та хай це буде швидко."
+   "uk": "Гаразд, Ґліксе. Але щоб швидко."
   },
   "4514": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
+  },
+  "4517": {
+   "en": "Broodmother",
+   "uk": "Матка виводку"
+  },
+  "4518": {
+   "en": "Summon Broodmother",
+   "uk": "Викликати матку виводку"
+  },
+  "4519": {
+   "en": "Broodmother",
+   "uk": "Матка виводку"
   },
   "4570": {
    "en": "Rend and tear!",
-   "uk": "Рви й шматуй!"
+   "uk": "Рвати й шматувати!"
   },
   "4571": {
    "en": "Abomination",
-   "uk": "Мерзота"
+   "uk": "Поганище"
   },
   "4572": {
    "en": "With me, Damien. We must prepare for a full assault.",
-   "uk": "За мною, Дем'єне. Ми мусимо підготуватися до повного штурму."
+   "uk": "За мною, Даміане. Треба підготуватися до штурму."
   },
   "4573": {
    "en": "Lord Francis",
@@ -1741,63 +2545,435 @@
   },
   "4574": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "4577": {
    "en": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Hah! I was just about to say the same to you! Now let's get you buckled in.[/\"Happy\"]",
-   "uk": "[\"Happy\" type=quad v2=0.5 v3=0.5 easein=0.45 easeout=0.45]Ха! Я саме збирався сказати тобі те саме! Ну ж бо, пристебнімо тебе.[/\"Happy\"]"
+   "uk": "Ха! Я саме хотів сказати тобі те саме! Ну, пристебнися."
   },
   "4578": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
+  },
+  "4644": {
+   "en": "Ah, I didn’t expect this one to awaken.",
+   "uk": "О, я й не сподівався, що цей прокинеться."
+  },
+  "4645": {
+   "en": "No matter. That merely means his parts will be of higher quality.",
+   "uk": "Та дарма. Це лише означає, що його частини будуть кращої якості."
+  },
+  "4646": {
+   "en": "Hold it, Putress.",
+   "uk": "Стривай, Гнилію."
+  },
+  "4647": {
+   "en": "If he’s awake, then the Dark Lady may have use of him.",
+   "uk": "Якщо він прокинувся, то може знадобитися Темній Пані."
+  },
+  "4648": {
+   "en": "Who--who are you? Where am I?!",
+   "uk": "Хто... Хто ви? Де я?!"
+  },
+  "4649": {
+   "en": "You first. What’s your name?",
+   "uk": "Спершу ти. Як тебе звати?"
+  },
+  "4650": {
+   "en": "Garek... Garek Bandarion.",
+   "uk": "Ґарек... Ґарек Бандаріон."
+  },
+  "4651": {
+   "en": "And what were you doing before this?",
+   "uk": "І що ти робив до цього?"
+  },
+  "4652": {
+   "en": "I was... I... don’t remember.",
+   "uk": "Я... Я... не пам'ятаю."
+  },
+  "4653": {
+   "en": "Anya...",
+   "uk": "Анія..."
+  },
+  "4654": {
+   "en": "No. He remembers his name. That’s good enough for now.",
+   "uk": "Ні. Він пам'ятає своє ім'я. Поки що цього досить."
+  },
+  "4655": {
+   "en": "Get up, Garek Bandarion.",
+   "uk": "Вставай, Ґареку Бандаріоне."
+  },
+  "4656": {
+   "en": "Dark Lady. A new recruit joins our ranks. His name is Garek Bandarion.",
+   "uk": "Темна Пані. До наших лав приєднався новий боєць. Його звати Ґарек Бандаріон."
+  },
+  "4657": {
+   "en": "Excellent.",
+   "uk": "Чудово."
+  },
+  "4658": {
+   "en": "Still adjusting, I see. As are we all.",
+   "uk": "Бачу, ти ще звикаєш. Як і всі ми."
+  },
+  "4659": {
+   "en": "Welcome to the Forsaken.",
+   "uk": "Вітаю серед Відречених."
+  },
+  "4660": {
+   "en": "You are now one of the Forsaken.",
+   "uk": "Відтепер ти один із Відречених."
   },
   "4661": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "4662": {
    "en": "Acolyte",
-   "uk": "Послушник"
+   "uk": "Прислужник"
   },
   "4663": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "4664": {
    "en": "Glix",
-   "uk": "Глікс"
+   "uk": "Ґлікс"
   },
   "4665": {
    "en": "All this fighting...in the sewers, in the city... I can almost remember...",
-   "uk": "Уся ця боротьба... у каналізації, у місті... я майже згадую..."
+   "uk": "Усі ці бої... у стоках, у місті... Я майже пригадав..."
   },
   "4666": {
    "en": "Intruders! They must not interfere with the master's plans!",
-   "uk": "Непрохані гості! Вони не повинні завадити планам володаря!"
+   "uk": "Чужинці! Вони не повинні завадити планам володаря!"
   },
   "4667": {
    "en": "The race is being held in Silverpine. I'll provide the transportation, free of charge!",
-   "uk": "Перегони відбуваються в Срібноліссі. Транспорт я надам — безкоштовно!"
+   "uk": "Перегони відбудуться у Сріблястому бору. Доправлю тебе туди зовсім безплатно!"
   },
   "4668": {
    "en": "Nice driving, Garek. Here's your reward, as promised!",
-   "uk": "Гарна їзда, Гареку. Ось твоя винагорода, як і обіцяв!"
+   "uk": "Добре їздиш, Ґареку. Ось обіцяна винагорода!"
+  },
+  "4669": {
+   "en": "Undead Scourge",
+   "uk": "Скара Невмерлих"
+  },
+  "4672": {
+   "en": "Ravenous Undead",
+   "uk": "Ненаситні невмерлі"
+  },
+  "4675": {
+   "en": "|cffFFFF9FTake your time browsing. The green bottles are mostly harmless.\n",
+   "uk": "|cffFFFF9FВибирайте, не поспішайте. Зелені пляшечки майже безпечні.\n"
+  },
+  "4676": {
+   "en": "|cffFFFF9FMind the bubbling vat… unless you’re willing to be a test subject.",
+   "uk": "|cffFFFF9FОбережно, там чан кипить... Хіба що ви хочете стати піддослідним."
+  },
+  "4677": {
+   "en": "|cffFFFF9FFresh brews, bottled plagues, and mildly cursed elixirs. What’ll it be?\n",
+   "uk": "|cffFFFF9FСвіже вариво, чума в пляшках і ледь-ледь прокляті еліксири. Що візьмете?\n"
+  },
+  "4678": {
+   "en": "|cffFFFF9FStep lightly, friend. One spill and we’ll both be growing extra limbs.",
+   "uk": "|cffFFFF9FСтупайте обережно, друже. Одна крапля — і в нас обох виростуть зайві кінцівки."
+  },
+  "4679": {
+   "en": "|cffFFFF9FThe forge never sleeps. Neither do I.",
+   "uk": "|cffFFFF9FКузня ніколи не спить. Як і я."
+  },
+  "4680": {
+   "en": "|cffFFFF9FStrong steel for restless bones. Don’t let it outlast you.",
+   "uk": "|cffFFFF9FМіцна сталь для невгамовних кісток. Глядіть, щоб вона вас не пережила."
+  },
+  "4681": {
+   "en": "|cffFFFF9FDings and dents tell a good story. Repairs keep it from ending.",
+   "uk": "|cffFFFF9FКожна вм'ятина розповідає свою історію. А ремонт не дає їй скінчитися."
+  },
+  "4682": {
+   "en": "|cffFFFF9FSteel is sturdier than gold... but it can’t buy much, can it?",
+   "uk": "|cffFFFF9FСталь міцніша за золото... Та чи багато за неї купиш?"
+  },
+  "4683": {
+   "en": "|cffFFFF9FKnowledge is power! Use it wisely.",
+   "uk": "|cffFFFF9FЗнання — сила! Користуйтеся ними мудро."
+  },
+  "4684": {
+   "en": "|cffFFFF9FA bit of magic is always good in a pinch.",
+   "uk": "|cffFFFF9FУ скруті дрібка магії ніколи не завадить."
+  },
+  "4685": {
+   "en": "|cffFFFF9FSometimes, one needs a little more than steel in their arsenal.",
+   "uk": "|cffFFFF9FІноді самої лише сталі в арсеналі замало."
+  },
+  "4686": {
+   "en": "|cffFFFF9FThe arcane holds great promise for those who study it.",
+   "uk": "|cffFFFF9FПотаємні знання обіцяють чимало тим, хто їх вивчає."
+  },
+  "4687": {
+   "en": "|cffFFFF9FI’ll match any price within reason! My reason, of course.",
+   "uk": "|cffFFFF9FПоступлюся в ціні в розумних межах! Межі, звісно, визначаю я."
+  },
+  "4688": {
+   "en": "|cffFFFF9FGold talks, pal. And my ears are open.",
+   "uk": "|cffFFFF9FЗолото вміє говорити, друже. А я вмію слухати."
+  },
+  "4689": {
+   "en": "|cffFFFF9FIf you got the gold, I got what you need.",
+   "uk": "|cffFFFF9FЄ золото — знайдеться й потрібний товар."
+  },
+  "4690": {
+   "en": "|cffFFFF9FTime is money! Don’t waste any of mine.",
+   "uk": "|cffFFFF9FЧас — це гроші! Тож мій не марнуйте."
+  },
+  "4691": {
+   "en": "|cffFFFF9FAny chance you are in need of more potions?",
+   "uk": "|cffFFFF9FВам, бува, не треба ще зілля?"
+  },
+  "4692": {
+   "en": "|cffFFFF9FPick up a potion or two! Never hurts to be prepared.",
+   "uk": "|cffFFFF9FВізьміть одне-два зілля! Запас ніколи не завадить."
+  },
+  "4693": {
+   "en": "|cffFFFF9FWelcome. Mind the sparks.",
+   "uk": "|cffFFFF9FЛаскаво просимо. Обережно, іскри."
+  },
+  "4694": {
+   "en": "|cffFFFF9FCareful! Fire and the undead don’t get along well.",
+   "uk": "|cffFFFF9FОбережно! Вогонь і невмерлі — кепська компанія."
+  },
+  "4695": {
+   "en": "|cffFFFF9FCan I interest you in some curiosities?",
+   "uk": "|cffFFFF9FНе цікавитеся різними дивовижами?"
+  },
+  "4696": {
+   "en": "|cffFFFF9FAh, an open mind in search of enlightenment!",
+   "uk": "|cffFFFF9FО, відкритий розум у пошуках просвітлення!"
+  },
+  "4697": {
+   "en": "|cffFFFF9FStep right up, friend! Best deals this side of Azeroth!",
+   "uk": "|cffFFFF9FПідходьте, друже! Найкращі ціни по цей бік Азероту!"
+  },
+  "4698": {
+   "en": "|cffFFFF9FLooking to buy? I’m looking to profit! Let's make some deals.",
+   "uk": "|cffFFFF9FХочете купити? А я хочу заробити! Тож до справи."
+  },
+  "4699": {
+   "en": "|cffFFFF9FA new member of the Forsaken? How exciting! Welcome to my shop!",
+   "uk": "|cffFFFF9FНовенькі серед Відречених? Чудово! Ласкаво просимо до моєї крамниці!"
+  },
+  "4700": {
+   "en": "|cffFFFF9FYou look like you know how to hold a blade. Care to browse my wares?",
+   "uk": "|cffFFFF9FБачу, з клинком ви давати раду вмієте. Не глянете на мій крам?"
+  },
+  "4701": {
+   "en": "|cffFFFF9FOh, hello! Are you perchance in need of magic? I can oblige!",
+   "uk": "|cffFFFF9FО, вітаю! Вам, бува, не потрібна магія? Радо допоможу!"
+  },
+  "4702": {
+   "en": "|cffFFFF9FHey, it’s you! Wanna look at some of the merchandise you saved?",
+   "uk": "|cffFFFF9FГей, та це ж ви! Не хочете глянути на товар, який самі ж і врятували?"
+  },
+  "4703": {
+   "en": "|cff5ddf26Fresh supplies from the Apothecarium have arrived. Come take a look!",
+   "uk": "|cff5ddf26З Аптекаріуму надійшли свіжі припаси. Підходьте, подивіться!"
+  },
+  "4704": {
+   "en": "|cff5ddf26I’ve forged a number of new items. Could be useful on the battlefield.",
+   "uk": "|cff5ddf26У мене з'явилися нові вироби, щойно з кузні. У бою стануть у пригоді."
+  },
+  "4705": {
+   "en": "|cff5ddf26New discoveries abound! Come, see what has been revealed to me.",
+   "uk": "|cff5ddf26Стільки нових відкриттів! Погляньте, що мені відкрилося."
+  },
+  "4706": {
+   "en": "|cff5ddf26Brand new products in stock! Don’t miss out!",
+   "uk": "|cff5ddf26Новісінький товар! Не проґавте!"
+  },
+  "4707": {
+   "en": "|cffFFFF9FHmm. I suppose I could find a use for this…",
+   "uk": "|cffFFFF9FГм. Гадаю, це мені ще знадобиться..."
+  },
+  "4708": {
+   "en": "|cffFFFF9FWhen it comes to alchemy, anything could be an ingredient.",
+   "uk": "|cffFFFF9FВ алхімії інгредієнтом може стати що завгодно."
+  },
+  "4709": {
+   "en": "|cffFFFF9FInto the cauldron this one goes.",
+   "uk": "|cffFFFF9FА це одразу в казан."
+  },
+  "4710": {
+   "en": "|cffFFFF9FNothing goes to waste around here.",
+   "uk": "|cffFFFF9FТут ніщо не пропадає марно."
+  },
+  "4711": {
+   "en": "|cffFFFF9FIf I can’t reforge it, I’ll reuse it.",
+   "uk": "|cffFFFF9FНе зможу перекувати — знайду інше застосування."
+  },
+  "4712": {
+   "en": "|cffFFFF9FThis is of good make. I’m sure I can do something with it.",
+   "uk": "|cffFFFF9FДобра робота. Щось та й зроблю з цього."
+  },
+  "4713": {
+   "en": "|cffFFFF9FEven the mundane can become magical with effort.",
+   "uk": "|cffFFFF9FЯкщо докласти зусиль, магічним може стати й буденне."
+  },
+  "4714": {
+   "en": "|cffFFFF9FAn intriguing find! I shall have to examine it closely.",
+   "uk": "|cffFFFF9FЦікава знахідка! Треба буде роздивитися її ближче."
+  },
+  "4715": {
+   "en": "|cffFFFF9FIf there's power lingering within this item, I'll find it.",
+   "uk": "|cffFFFF9FЯкщо в цій речі ще жевріє якась сила, я її знайду."
+  },
+  "4716": {
+   "en": "|cffFFFF9FNow that’s a deal! Don’t ask what I’ll do with it.",
+   "uk": "|cffFFFF9FОце я розумію, угода! І не питайте, що я з цим робитиму."
+  },
+  "4717": {
+   "en": "|cffFFFF9FJunk for you, new inventory for me—perfect!",
+   "uk": "|cffFFFF9FДля вас — мотлох, для мене — новий товар. Чудово!"
+  },
+  "4718": {
+   "en": "|cffFFFF9FHey, just don’t expect a cut when I resell this, okay?",
+   "uk": "|cffFFFF9FАле не чекайте на частку, коли я це перепродам, гаразд?"
+  },
+  "4719": {
+   "en": "|cffFFFF9FA stable and effective concoction that won’t dissolve your innards. Probably.",
+   "uk": "|cffFFFF9FСтабільне й дієве зілля, яке не розчинить вам нутрощі. Мабуть."
+  },
+  "4720": {
+   "en": "|cffFFFF9FI’ve refined the formula for that one. There should be fewer side effects.",
+   "uk": "|cffFFFF9FФормулу цього я вже вдосконалив. Побічних ефектів має бути менше."
+  },
+  "4721": {
+   "en": "|cffFFFF9FDistilled from… unusual sources. Handle with care. And gloves.",
+   "uk": "|cffFFFF9FДистильовано з... незвичних джерел. Поводьтеся обережно. І тільки в рукавицях."
+  },
+  "4722": {
+   "en": "|cffFFFF9FThis one is near perfection. You can hardly even taste the decay!",
+   "uk": "|cffFFFF9FЦе майже досконалість. Присмак гнилі ледь відчувається!"
+  },
+  "4723": {
+   "en": "|cffFFFF9FThe finest mixture I’ve ever seen. Every drop is worth its weight in gold.",
+   "uk": "|cffFFFF9FНайкраща суміш, яку я бачив. Кожна крапля на вагу золота."
+  },
+  "4724": {
+   "en": "|cffFFFF9FA bit rusty, but it gets the job done. Sometimes.",
+   "uk": "|cffFFFF9FТрохи іржаве, але діло своє робить. Часом."
+  },
+  "4725": {
+   "en": "|cffFFFF9FOld faithful. Quite reliable.",
+   "uk": "|cffFFFF9FПеревірена річ. Досить надійна."
+  },
+  "4726": {
+   "en": "|cffFFFF9FA keen eye meets a sharp blade. An excellent choice.",
+   "uk": "|cffFFFF9FГостре око до гострого клинка. Чудовий вибір."
+  },
+  "4727": {
+   "en": "|cffFFFF9FA weapon worthy of a conqueror… or a tyrant.",
+   "uk": "|cffFFFF9FЗброя, гідна завойовника... або тирана."
+  },
+  "4728": {
+   "en": "|cffFFFF9FThis blade has a story all its own. Don’t let it end with you.",
+   "uk": "|cffFFFF9FУ цього клинка своя історія. Не дайте їй скінчитися на вас."
+  },
+  "4729": {
+   "en": "|cffFFFF9FA trivial trinket. Still, it thrums with faint traces of magic.",
+   "uk": "|cffFFFF9FПроста дрібничка. А втім, у ній ще бринять слабкі відлуння магії."
+  },
+  "4730": {
+   "en": "|cffFFFF9FI can detect a decent amount of magic in this. Perhaps it will be of use.",
+   "uk": "|cffFFFF9FВідчуваю тут чимало магії. Можливо, вам знадобиться."
+  },
+  "4731": {
+   "en": "|cffFFFF9FThis relic has intricate spellwork woven into it. Use it with caution.",
+   "uk": "|cffFFFF9FУ цю реліквію вплетено химерні чари. Користуйтеся нею обережно."
+  },
+  "4732": {
+   "en": "|cffFFFF9FA powerful item indeed! Great things can be done with the magic it holds.",
+   "uk": "|cffFFFF9FСправді могутня річ! З магією, яку вона береже, можна звершити чимало."
+  },
+  "4733": {
+   "en": "|cffFFFF9FTake good care of this one. With it, you hold the future of the Forsaken.",
+   "uk": "|cffFFFF9FБережіть її. У ваших руках — майбутнє Відречених."
+  },
+  "4734": {
+   "en": "|cffFFFF9FYou get what you pay for!",
+   "uk": "|cffFFFF9FЯка ціна, така й річ!"
+  },
+  "4735": {
+   "en": "|cffFFFF9FNow this is a smart purchase. Trust me!",
+   "uk": "|cffFFFF9FОце розумна покупка. Повірте мені!"
+  },
+  "4736": {
+   "en": "|cffFFFF9FTop-tier goods for a top-tier price. No refunds!",
+   "uk": "|cffFFFF9FНайкращий товар за найвищу ціну. Поверненню не підлягає!"
+  },
+  "4737": {
+   "en": "|cffFFFF9FOho! Premium stock! Don’t ask where I got it.",
+   "uk": "|cffFFFF9FОго! Добірний товар! Не питайте, звідки він у мене."
+  },
+  "4738": {
+   "en": "|cffFFFF9FA one-of-a-kind item for a one-of-a-kind customer! Only available from yours truly!",
+   "uk": "|cffFFFF9FЄдиний у своєму роді товар для єдиного у своєму роді покупця! Лише в мене!"
   },
   "4765": {
    "en": "Talk to Putress in the Apothecarium",
-   "uk": "Поговоріть з Путресом в Аптекаріумі"
+   "uk": "Поговоріть із Гнилієм в Аптекаріумі"
   },
   "4767": {
    "en": "Gather  your senses",
-   "uk": "Отямтеся"
+   "uk": "Зберіться з думками"
+  },
+  "4768": {
+   "en": "The Silver Hand",
+   "uk": "Срібна Десниця"
+  },
+  "4770": {
+   "en": "Lord Francis",
+   "uk": "Лорд Френсіс"
+  },
+  "4771": {
+   "en": "Silver Hand Captain",
+   "uk": "Капітан Срібної Десниці"
+  },
+  "4772": {
+   "en": "Revive Silver Hand Captain",
+   "uk": "Воскресити капітана Срібної Десниці"
+  },
+  "4773": {
+   "en": "Revive Silver Hand Captain",
+   "uk": "Воскресити капітана Срібної Десниці"
+  },
+  "4777": {
+   "en": "Alexsia",
+   "uk": "Алексія"
   },
   "4779": {
    "en": "Retrieve the remains of the Grand Marshal in the Capital City Ruins",
-   "uk": "Заберіть рештки Великого маршала в Руїнах Столиці"
+   "uk": "Заберіть останки великого маршала з Руїн Столиці"
+  },
+  "4781": {
+   "en": "To Silverpine Forest",
+   "uk": "До Сріблястого бору"
+  },
+  "4783": {
+   "en": "Unable to hire additional mercenaries.,Unable to hire additional mercenaries.,Unable to hire additional mercenaries.,Unable to hire additional mercenaries.",
+   "uk": "Більше найманців найняти не можна.,Більше найманців найняти не можна.,Більше найманців найняти не можна.,Більше найманців найняти не можна."
+  },
+  "4784": {
+   "en": "Heroes take reduced damage from Piercing, Magic, and Siege attacks.",
+   "uk": "Герої отримують менше шкоди від пробивних, магічних та облогових атак."
+  },
+  "4785": {
+   "en": "|cff32cd32HINT|r - Revival Altars will also heal nearby units.",
+   "uk": "|cff32cd32ПІДКАЗКА|r - Вівтарі воскресіння ще й зцілюють тих, хто стоїть поруч."
   },
   "4787": {
    "en": "Defeat the Alliance Remnants in the Capital City Ruins",
-   "uk": "Здолайте рештки Альянсу в Руїнах Столиці"
+   "uk": "Знищте рештки Альянсу в Руїнах Столиці"
   }
  }
 }

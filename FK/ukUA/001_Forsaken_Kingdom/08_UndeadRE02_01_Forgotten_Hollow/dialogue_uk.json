@@ -1,31 +1,83 @@
 {
  "map": "UndeadRE02_01",
  "locale": "ukUA",
- "note": "Machine UK draft for the site editor (EN->UK), game codes/tags preserved. Proofread via the in-page editor.",
+ "note": "RU-based re-translation checked against EN and the warcraft-in-ua dictionary, 2026-12-26; under review",
  "strings": {
+  "1": {
+   "en": "Forgotten Hollow",
+   "uk": "Забута печера"
+  },
+  "2": {
+   "en": "Any",
+   "uk": "Будь-хто"
+  },
+  "3": {
+   "en": "Act Two - Forgotten Hollow",
+   "uk": "Акт 2. Забута печера"
+  },
+  "4": {
+   "en": "Blizzard Entertainment",
+   "uk": "Blizzard Entertainment"
+  },
+  "6": {
+   "en": "Force 1",
+   "uk": "Сторона 1"
+  },
+  "25": {
+   "en": "A mysterious orb that thrums with power.",
+   "uk": "Таємнича сфера, що бринить силою."
+  },
+  "56": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "65": {
+   "en": "Orb of Start",
+   "uk": "Сфера початку"
+  },
+  "66": {
+   "en": "Start",
+   "uk": "Почати"
+  },
+  "72": {
+   "en": "Unholy Altar",
+   "uk": "Нечестивий вівтар"
+  },
+  "76": {
+   "en": "Invite the challenge of the altar. . .",
+   "uk": "Прийміть виклик вівтаря..."
+  },
+  "79": {
+   "en": "Player 2",
+   "uk": "Гравець 2"
+  },
+  "296": {
+   "en": "Forgotten Hollow",
+   "uk": "Забута печера"
+  },
   "304": {
    "en": "It’s some kind of altar. And... I can feel it calling to me...",
-   "uk": "Це якийсь вівтар. І... я відчуваю, як він кличе мене..."
+   "uk": "Якийсь вівтар. І... я відчуваю, що він мене кличе..."
   },
   "305": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "307": {
    "en": "That... was an unusual experience.",
-   "uk": "Це... був незвичний досвід."
+   "uk": "Це було... незвично."
   },
   "308": {
    "en": "Garek",
-   "uk": "Гарек"
+   "uk": "Ґарек"
   },
   "309": {
    "en": "Anya",
-   "uk": "Аня"
+   "uk": "Анія"
   },
   "310": {
    "en": "Not sure what I expected... but it certainly wasn’t that.",
-   "uk": "Не знаю, чого я очікував... але це явно було не те."
+   "uk": "Не знаю, чого я чекала... але точно не цього."
   },
   "311": {
    "en": "Leonid",
@@ -33,19 +85,499 @@
   },
   "312": {
    "en": "What vile sorcery was that?",
-   "uk": "Що це була за мерзенна магія?"
+   "uk": "Що це за мерзенна магія?"
+  },
+  "433": {
+   "en": "This dank and forlorn cavern houses statues and altars so ancient that they may predate Lordaeron itself. Who knows what dark secrets may lie buried within?",
+   "uk": "Статуї та вівтарі в цій вогкій забутій печері такі прадавні, що, можливо, старші за сам Лордерон. Хтозна, які темні таємниці тут поховано?"
+  },
+  "434": {
+   "en": "Defeat!",
+   "uk": "Поразка!"
+  },
+  "463": {
+   "en": "To Undercity Caves",
+   "uk": "До печер Підміста"
+  },
+  "464": {
+   "en": "Fast Travel Portal",
+   "uk": "Портал швидкого переходу"
+  },
+  "465": {
+   "en": "Tome of Knowledge +2",
+   "uk": "Фоліант знань +2"
+  },
+  "556": {
+   "en": "Introducing Leonid",
+   "uk": "Знайомство з Леонідом"
+  },
+  "557": {
+   "en": "|cfffac896Undercity|r|n|nYou have learned that the Scarlet Crusade’s stronghold is located within a fortified monastery. Leonid can lead the Forsaken army to them, but first you must convince Lady Sylvanas to commit to the siege.",
+   "uk": "|cfffac896Підмісто|r|n|nВи дізналися, що твердиня Багряного ордену розташована в укріпленому монастирі. Леонід може привести туди військо Відречених, але спершу ви маєте переконати леді Сільвану почати облогу."
+  },
+  "558": {
+   "en": "Travel to the Undercity",
+   "uk": "Вирушайте до Підміста"
+  },
+  "559": {
+   "en": "Break the siege",
+   "uk": "Прорвіть облогу"
+  },
+  "560": {
+   "en": "Talk to Tyrosus Maxwell",
+   "uk": "Поговоріть із Тайросом Максвеллом"
+  },
+  "561": {
+   "en": "Report to Sylvanas",
+   "uk": "Доповідайте Сільвані"
+  },
+  "562": {
+   "en": "Travel to the Scarlet Monastery",
+   "uk": "Дістаньтеся Багряного монастиря"
+  },
+  "563": {
+   "en": "All heroes must survive",
+   "uk": "Усі герої мають вижити"
+  },
+  "564": {
+   "en": "The prisoners were not rescued",
+   "uk": "Полонених не врятовано"
+  },
+  "565": {
+   "en": "Eliminate the Scarlet Crusaders in Brill",
+   "uk": "Знищте воїнів Багряного ордену в Бриллі"
+  },
+  "566": {
+   "en": "At least 1 worker must survive",
+   "uk": "Щонайменше 1 робітник має вижити"
+  },
+  "567": {
+   "en": "All workers died!",
+   "uk": "Усі робітники загинули!"
+  },
+  "568": {
+   "en": "Defeat High Inquisitor Whitemane",
+   "uk": "Переможіть верховну інквізиторку Білогриву"
+  },
+  "569": {
+   "en": "Solve the murder mystery",
+   "uk": "Розкрийте таємницю вбивства"
+  },
+  "570": {
+   "en": "Deal with the goblins",
+   "uk": "Розберіться з ґоблінами"
+  },
+  "571": {
+   "en": "Return to Magistrate Sevren",
+   "uk": "Поверніться до мирового судді Севрена"
+  },
+  "572": {
+   "en": "Defeat the Essence of Fear",
+   "uk": "Переможіть Есенцію Страху"
+  },
+  "574": {
+   "en": "Defend Deathknell from the Scarlet Crusade assault",
+   "uk": "Захистіть Похоронний Дзвін від нападу Багряного ордену"
+  },
+  "575": {
+   "en": "Return to Executor Arren",
+   "uk": "Поверніться до екзекутора Аррена"
+  },
+  "576": {
+   "en": "Return to Magistrate Sevren",
+   "uk": "Поверніться до мирового судді Севрена"
+  },
+  "577": {
+   "en": "The Dark Lady's Scalpel",
+   "uk": "Скальпель Темної Пані"
+  },
+  "578": {
+   "en": "|cfffac896Map:|r The Scarlet Monastery|n|nHeavily entrenched Scarlet Crusade forces defend the pass to the monastery. The Forsaken army’s advance will come at a great cost unless you flank the Crusade’s defenses and strike at their commanders from behind enemy lines.",
+   "uk": "|cfffac896Мапа:|r Багряний монастир|n|nПрохід до монастиря боронять добре окопані війська Багряного ордену. Якщо військо Відречених піде в лобову атаку, втрати будуть завеликими. Обійдіть оборону Ордену з флангу й ударте по його командирах із тилу."
+  },
+  "579": {
+   "en": "Defeat the Marksmen firing on the Forsaken army",
+   "uk": "Здолайте стрільців, що ведуть вогонь по війську Відречених"
+  },
+  "580": {
+   "en": "Defeat Captain Tychos",
+   "uk": "Переможіть капітана Тайкоса"
+  },
+  "581": {
+   "en": "Defeat the Inquisitors maintaining the protective field",
+   "uk": "Здолайте інквізиторів, що підтримують захисне поле"
+  },
+  "582": {
+   "en": "Destroy the cannons protecting the towers",
+   "uk": "Знищте гармати, що захищають вежі"
+  },
+  "583": {
+   "en": "Defeat Scarlet Commander Mograine and High Inquisitor Whitemane",
+   "uk": "Переможіть Багряного командира Моґрейна та верховну інквізиторку Білогриву"
+  },
+  "584": {
+   "en": "They Never Miss",
+   "uk": "Без промаху"
+  },
+  "585": {
+   "en": "|cfffac896Map:|r The Scarlet Monastery|n|nSmall strike teams of dark rangers have been skirmishing with the Scarlet Crusade’s forces on the outskirts of the battlefield. Aid them so they can join your forces.",
+   "uk": "|cfffac896Мапа:|r Багряний монастир|n|nНевеликі ударні загони темних слідопитів б'ються з військами Багряного ордену на околицях поля бою. Допоможіть їм, і вони приєднаються до ваших сил."
+  },
+  "586": {
+   "en": "Find the Forsaken Ranger strike teams",
+   "uk": "Знайдіть ударні загони слідопитів-Відречених"
+  },
+  "587": {
+   "en": "The Forsaken Rangers have has been slain",
+   "uk": "Слідопити-Відречені загинули"
+  },
+  "588": {
+   "en": "No Forsaken Left Behind",
+   "uk": "Відречені своїх не кидають"
+  },
+  "589": {
+   "en": "|cfffac896Map:|r The Scarlet Monastery|n|nThe Scarlet Crusade has taken several Forsaken soldiers prisoner and are holding them in a nearby barracks. Rescue them so they can join your ranks.",
+   "uk": "|cfffac896Мапа:|r Багряний монастир|n|nБагряний орден узяв у полон кількох солдатів-Відречених і тримає їх у казармі неподалік. Урятуйте їх, і вони стануть до ваших лав."
+  },
+  "590": {
+   "en": "Rescue captured Forsaken soldiers",
+   "uk": "Урятуйте полонених солдатів-Відречених"
+  },
+  "591": {
+   "en": "Ogre Lunch",
+   "uk": "Обід для оґрів"
+  },
+  "592": {
+   "en": "|cfffac896Map:|r Dawn’s Watch|n|nThe Crushridge ogres who occupy the hills have laid siege to the Argent Dawn’s garrison. Rescue the captured Argent Dawn soldiers and repel the ogres’ assault.",
+   "uk": "|cfffac896Мапа:|r Варта Світанку|n|nОґри клану Розтрощеного Хребта, що зайняли пагорби, взяли в облогу гарнізон Сріблястого Світанку. Урятуйте полонених солдатів Сріблястого Світанку й відбийте напад оґрів."
+  },
+  "593": {
+   "en": "Rescue Argent Dawn soldiers",
+   "uk": "Урятуйте солдатів Сріблястого Світанку"
+  },
+  "594": {
+   "en": "Soldiers Rescued",
+   "uk": "солдатів урятовано"
+  },
+  "595": {
+   "en": "Our Land, Our Home",
+   "uk": "Наша земля, наш дім"
+  },
+  "596": {
+   "en": "|cfffac896Tirisfal Glades|r|n|nThough the Undercity is secured, the Forsaken villages across Tirisfal Glades are still vulnerable to the Scarlet Crusade. Lady Sylvanas has tasked you with ensuring their safety.",
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nПідмісто в безпеці, але села Відречених по всьому Тірісфальському переліссю досі вразливі для Багряного ордену. Леді Сільвана доручила вам подбати про їхній захист."
+  },
+  "597": {
+   "en": "Investigate Brill",
+   "uk": "Огляньте Брилль"
+  },
+  "598": {
+   "en": "Investigate Balnir Farmstead",
+   "uk": "Огляньте ферму Балнірів"
+  },
+  "599": {
+   "en": "Investigate Deathknell",
+   "uk": "Огляньте Похоронний Дзвін"
+  },
+  "600": {
+   "en": "Investigate Garren’s Haunt",
+   "uk": "Огляньте ферму Ґаррена"
+  },
+  "601": {
+   "en": "Forward unto Dawn",
+   "uk": "Назустріч Світанку"
+  },
+  "602": {
+   "en": "|cfffac896Dawn’s Watch|r|n|nThe Scarlet Crusade has been forced to withdraw from Tirisfal Glades, though they still gather strength within their stronghold. For now, Leonid has asked that you accompany him as he reports what has happened to the rest of the Argent Dawn.",
+   "uk": "|cfffac896Варта Світанку|r|n|nБагряному ордену довелося відступити з Тірісфальського перелісся, але він і далі збирає сили у своїй твердині. Поки що Леонід просить вас піти разом із ним, щоб доповісти Сріблястому Світанку про останні події."
+  },
+  "603": {
+   "en": "Help Leonid report back to the Argent Dawn",
+   "uk": "Допоможіть Леонідові доповісти Сріблястому Світанку"
+  },
+  "604": {
+   "en": "Blackrock and Roll, Three!",
+   "uk": "Чорний Камінь спотикання, частина третя!"
+  },
+  "605": {
+   "en": "|cfffac896Blackrock Encampment|r|n|nThe clues you uncovered at Balnir Farmstead indicate that the village was raided by Blackrock orcs. You have followed their trail to their encampment, where you will put an end to their raiding once and for all.",
+   "uk": "|cfffac896Табір клану Чорного Каменю|r|n|nСліди на фермі Балнірів свідчать, що на село напали орки Чорного Каменю. Ви вистежили їх до самого табору, і тепер треба раз і назавжди покласти край їхнім набігам."
+  },
+  "606": {
+   "en": "Track the Orcs back to their Encampment",
+   "uk": "Вистежте орків до їхнього табору"
+  },
+  "607": {
+   "en": "Defeat the Blackrock Blademaster",
+   "uk": "Переможіть майстра меча Чорного Каменю"
+  },
+  "608": {
+   "en": "Batting for Brewings",
+   "uk": "Алхімія вимагає жертв"
+  },
+  "609": {
+   "en": "|cfffac896Tirisfal Glades|r|n|nThe Scourge’s blighting of Lordaeron has had long lasting effects on Tirisfal’s wildlife. Putress believes there is alchemical knowledge to be gleaned by studying some of the most transformed creatures and has asked you to provide him with a sample of their blood.",
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nЧума, яку Скара наслала на Лордерон, надовго змінила природу Тірісфалю. Гнилій вважає, що дослідження найбільш спотворених тварин збагатить його алхімічні знання, і просить вас принести зразок їхньої крові."
+  },
+  "610": {
+   "en": "Defeat the Vampire Bat Matriarch",
+   "uk": "Переможіть матріарха кажанів-вампірів"
+  },
+  "611": {
+   "en": "Return the Vial of Blood to Putress",
+   "uk": "Віднесіть фіал із кров'ю Гнилію"
+  },
+  "612": {
+   "en": "Assess the Damage",
+   "uk": "Оцінка збитків"
+  },
+  "613": {
+   "en": "|cfffac896Tirisfal Glades|r|n|nIn the aftermath of the Scarlet Crusade’s attack, the Forsaken villages are in need of repairs. Bernd has asked for your help in determining the state of each village so he can appropriately allocate his resources.",
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nПісля нападу Багряного ордену села Відречених треба відбудовувати. Бернд просить вас з'ясувати, у якому стані кожне село, щоб правильно розподілити ресурси."
+  },
+  "614": {
+   "en": "Talk to Magistrate Sevren in Brill",
+   "uk": "Поговоріть із мировим суддею Севреном у Бриллі"
+  },
+  "615": {
+   "en": "Talk to Executor Arren in Deathknell",
+   "uk": "Поговоріть з екзекутором Арреном у Похоронному Дзвоні"
+  },
+  "616": {
+   "en": "Talk to Sedrick Calston in Garren’s Haunt",
+   "uk": "Поговоріть із Седріком Калстоном на фермі Ґаррена"
+  },
+  "617": {
+   "en": "Return to Bernd",
+   "uk": "Поверніться до Бернда"
+  },
+  "618": {
+   "en": "Scouting Out",
+   "uk": "Геть розвідників"
+  },
+  "619": {
+   "en": "|cfffac896Tirisfal Glades|r|n|nTo spy on the Forsaken, the Scarlet Crusade has occupied several watch towers that were once used by Lordaeron’s scouts. Reclaim the towers to prevent the Crusade from monitoring your movements.",
+   "uk": "|cfffac896Тірісфальське перелісся|r|n|nЩоб шпигувати за Відреченими, Багряний орден зайняв кілька веж, якими колись користувалися розвідники Лордерону. Відбийте ці вежі, щоб Орден більше не міг стежити за вашими пересуваннями."
+  },
+  "620": {
+   "en": "Retake the Scout Towers in the region",
+   "uk": "Відбийте розвідницькі вежі в цій місцевості"
+  },
+  "621": {
+   "en": "Scout Towers Retaken",
+   "uk": "розвідницьких веж відбито"
   },
   "622": {
    "en": "Forsaken Survival",
-   "uk": "Виживання Відрекнутих"
+   "uk": "Виживання Відречених"
   },
   "623": {
    "en": "|cfffac896Map:|r Forgotten Hollow|n|nYou have discovered an ancient and mysterious altar hidden within a deep, dark cavern. Surely no harm can come from touching it.",
-   "uk": "|cfffac896Карта:|r Забута Улоговина|n|nВи виявили стародавній і таємничий вівтар, прихований у глибокій темній печері. Напевно, дотик до нього не завдасть жодної шкоди."
+   "uk": "|cfffac896Мапа:|r Забута печера|n|nУ глибині темної печери ви знайшли таємничий прадавній вівтар. Що ж поганого може статися, якщо до нього доторкнутися?"
   },
   "624": {
    "en": "Activate the altar and complete the challenge",
    "uk": "Активуйте вівтар і пройдіть випробування"
+  },
+  "630": {
+   "en": "Exterminate Pests",
+   "uk": "Боротьба зі шкідниками"
+  },
+  "631": {
+   "en": "|cfffac896Undercity|r|n|nWork on the Undercity has stalled due to several pest infestations. Bernd has asked for your assistance in clearing them out so that construction can continue.",
+   "uk": "|cfffac896Підмісто|r|n|nРозбудова Підміста стала через навалу шкідників. Бернд попросив вас допомогти їх позбутися, щоб роботи могли тривати."
+  },
+  "632": {
+   "en": "Burn the rat nests and defeat all rats",
+   "uk": "Спаліть щурячі гнізда й перебийте всіх щурів"
+  },
+  "633": {
+   "en": "Switch off the pipe valve and defeat all Sludge Monstrosities",
+   "uk": "Перекрийте вентиль і знищте всіх багнистих чудовиськ"
+  },
+  "634": {
+   "en": "Return to Bernd",
+   "uk": "Поверніться до Бернда"
+  },
+  "635": {
+   "en": "Defend The Undercity",
+   "uk": "Захистіть Підмісто"
+  },
+  "636": {
+   "en": "|cfffac896Undercity|r|n|nThe Scarlet Crusade have invaded the Undercity. Defeat the zealots and force their retreat as you secure each city quarter.",
+   "uk": "|cfffac896Підмісто|r|n|nБагряний орден удерся до Підміста. Здолайте фанатиків і змусьте їх відступити, звільняючи квартал за кварталом."
+  },
+  "637": {
+   "en": "Secure the War Quarter",
+   "uk": "Звільніть Квартал війни"
+  },
+  "638": {
+   "en": "Secure the Apothecarium",
+   "uk": "Звільніть Аптекаріум"
+  },
+  "639": {
+   "en": "Secure the Magic Quarter",
+   "uk": "Звільніть Квартал магії"
+  },
+  "640": {
+   "en": "Secure the Rogue Quarter",
+   "uk": "Звільніть Квартал пройдисвітів"
+  },
+  "641": {
+   "en": "Putress must survive",
+   "uk": "Гнилій має вижити"
+  },
+  "642": {
+   "en": "Putress has been slain",
+   "uk": "Гнилій загинув"
+  },
+  "643": {
+   "en": "Garek must survive",
+   "uk": "Ґарек має вижити"
+  },
+  "644": {
+   "en": "Garek has been slain",
+   "uk": "Ґарек загинув"
+  },
+  "645": {
+   "en": "Anya must survive",
+   "uk": "Анія має вижити"
+  },
+  "646": {
+   "en": "Anya has been slain",
+   "uk": "Анія загинула"
+  },
+  "647": {
+   "en": "The Dark Lady Awaits",
+   "uk": "Темна Пані чекає"
+  },
+  "648": {
+   "en": "|cfffac896Undercity|r|n|nThough the Undercity suffered extensive damage in the attack, you have successfully defended it against the Scarlet Crusade. The Forsaken are safe for now. Report to Lady Sylvanas for new orders.",
+   "uk": "|cfffac896Підмісто|r|n|nПідмісто сильно постраждало від нападу, але ви захистили його від Багряного ордену. Поки що Відречені в безпеці. Доповідайте леді Сільвані й отримайте нові накази."
+  },
+  "649": {
+   "en": "Report to Sylvanas",
+   "uk": "Доповідайте Сільвані"
+  },
+  "650": {
+   "en": "Closing the Breach",
+   "uk": "Закрити пролом"
+  },
+  "651": {
+   "en": "|cfffac896Undercity|r|n|nThe Scarlet Crusade uncovered a network of old mining tunnels as they blasted their way into the Undercity. Bernd has asked you to seal off the tunnels to prevent another incursion.",
+   "uk": "|cfffac896Підмісто|r|n|nПробиваючись вибухівкою до Підміста, Багряний орден відкрив мережу старих шахтарських тунелів. Бернд просить вас завалити їх, щоб запобігти новому вторгненню."
+  },
+  "652": {
+   "en": "Collapse the tunnel entrances",
+   "uk": "Обваліть входи до тунелів"
+  },
+  "653": {
+   "en": "Tunnels Collapsed",
+   "uk": "тунелів обвалено"
+  },
+  "654": {
+   "en": "Return to Bernd",
+   "uk": "Поверніться до Бернда"
+  },
+  "655": {
+   "en": "Golem Smash",
+   "uk": "Ґолем трощити"
+  },
+  "656": {
+   "en": "|cfffac896Undercity|r|n|nOne of Putress’s experiments, a deranged flesh golem, escaped from its cell during the chaos of the Scarlet Crusade’s attack. Subdue it with the help of the other experiments and imprison it once more.",
+   "uk": "|cfffac896Підмісто|r|n|nОдин з експериментів Гнилія, навіжений м'ясний ґолем, утік із камери під час нападу Багряного ордену. Приборкайте його за допомогою інших піддослідних і знову замкніть."
+  },
+  "657": {
+   "en": "Subdue the Flesh Golem",
+   "uk": "Приборкайте м'ясного ґолема"
+  },
+  "658": {
+   "en": "The Flesh Golem has been slain",
+   "uk": "М'ясний ґолем загинув"
+  },
+  "659": {
+   "en": "Return to Putress",
+   "uk": "Поверніться до Гнилія"
+  },
+  "660": {
+   "en": "Blessed Silence",
+   "uk": "Благословенна тиша"
+  },
+  "661": {
+   "en": "|cfffac896Undercity|r|n|nA damaged mind control pylon in the Magic Quarter has driven one of the banshees into a frenzy. Protect Lexington and his adepts while they repair the pylon, but try not to slay the banshee in the process.",
+   "uk": "|cfffac896Підмісто|r|n|nПошкоджений пілон контролю над свідомістю у Кварталі магії звів з розуму одну з банші. Захищайте Лексінґтона та його адептів, поки вони лагодять пілон, але постарайтеся не вбити банші."
+  },
+  "662": {
+   "en": "Repair the Pylon",
+   "uk": "Полагодьте пілон"
+  },
+  "663": {
+   "en": "The Banshee must survive",
+   "uk": "Банші має вижити"
+  },
+  "664": {
+   "en": "The Banshee has been slain",
+   "uk": "Банші загинула"
+  },
+  "665": {
+   "en": "Lexington must survive",
+   "uk": "Лексінґтон має вижити"
+  },
+  "666": {
+   "en": "Lexington has been slain",
+   "uk": "Лексінґтон загинув"
+  },
+  "667": {
+   "en": "Return to Varimathras",
+   "uk": "Поверніться до Варіматраса"
+  },
+  "668": {
+   "en": "DISCOVERED",
+   "uk": "ОТРИМАНО"
+  },
+  "669": {
+   "en": "UPDATE",
+   "uk": "ОНОВЛЕНО"
+  },
+  "670": {
+   "en": "COMPLETE",
+   "uk": "ВИКОНАНО"
+  },
+  "671": {
+   "en": "FAILED",
+   "uk": "ПРОВАЛЕНО"
+  },
+  "672": {
+   "en": "MAIN",
+   "uk": "ГОЛОВНЕ"
+  },
+  "673": {
+   "en": "OPTIONAL",
+   "uk": "ДОДАТКОВЕ"
+  },
+  "674": {
+   "en": "MISSION",
+   "uk": "МІСІЯ"
+  },
+  "675": {
+   "en": " QUEST ",
+   "uk": " ЗАВДАННЯ "
+  },
+  "676": {
+   "en": " (Complete)",
+   "uk": " (Завершено)"
+  },
+  "677": {
+   "en": " (Failed)",
+   "uk": " (Провалено)"
+  },
+  "678": {
+   "en": "HINT",
+   "uk": "ПІДКАЗКА"
+  },
+  "680": {
+   "en": "Uncover what happened at Balnir Farmstead",
+   "uk": "З'ясуйте, що сталося на фермі Балнірів"
   }
  }
 }
